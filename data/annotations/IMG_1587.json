@@ -1,19 +1,23 @@
+
 {
   "video_id": "IMG_1587",
   "scenario": "simple_handover",
   "annotation_status": "ANNOTATED",
   "people": [
     {
-      "person_id": "person_A"
+      "person_id": "person_A",
+      "description": "Initial book holder (identify by appearance or starting position after video review)"
     },
     {
-      "person_id": "person_B"
+      "person_id": "person_B",
+      "description": "Book receiver (identify by appearance or starting position after video review)"
     }
   ],
   "objects": [
     {
       "object_id": "object_A",
-      "class_name": "book"
+      "class_name": "book",
+      "description": "Book transferred from person_B to person_A"
     }
   ],
   "possession_intervals": [
@@ -29,7 +33,8 @@
       "holder_id": null,
       "status": "UNKNOWN",
       "start_sec": 2.65,
-      "end_sec": 3.45
+      "end_sec": 3.45,
+      "interaction": "BOTH_TOUCHING"
     },
     {
       "object_id": "object_A",

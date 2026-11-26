@@ -1,0 +1,164 @@
+diff --git a/data/.DS_Store b/data/.DS_Store
+index 418c2d4..c3087d9 100644
+Binary files a/data/.DS_Store and b/data/.DS_Store differ
+diff --git a/data/annotations/IMG_1586.json b/data/annotations/IMG_1586.json
+index 11aea8f..809bc0e 100644
+--- a/data/annotations/IMG_1586.json
++++ b/data/annotations/IMG_1586.json
+@@ -4,16 +4,19 @@
+   "annotation_status": "ANNOTATED",
+   "people": [
+     {
+-      "person_id": "person_A"
++      "person_id": "person_A",
++      "description": "Initial book holder (identify by appearance or starting position after video review)"
+     },
+     {
+-      "person_id": "person_B"
++      "person_id": "person_B",
++      "description": "Book receiver (identify by appearance or starting position after video review)"
+     }
+   ],
+   "objects": [
+     {
+       "object_id": "object_A",
+-      "class_name": "book"
++      "class_name": "book",
++       "description": "Book transferred from person_A to person_B"
+     }
+   ],
+   "possession_intervals": [
+@@ -28,6 +31,7 @@
+       "object_id": "object_A",
+       "holder_id": null,
+       "status": "UNKNOWN",
++      "interaction": "BOTH_TOUCHING",
+       "start_sec": 2.5,
+       "end_sec": 3.5
+     },
+diff --git a/data/annotations/IMG_1587.json b/data/annotations/IMG_1587.json
+index d1124cb..41a9e2b 100644
+--- a/data/annotations/IMG_1587.json
++++ b/data/annotations/IMG_1587.json
+@@ -1,19 +1,23 @@
++
+ {
+   "video_id": "IMG_1587",
+   "scenario": "simple_handover",
+   "annotation_status": "ANNOTATED",
+   "people": [
+     {
+-      "person_id": "person_A"
++      "person_id": "person_A",
++      "description": "Initial book holder (identify by appearance or starting position after video review)"
+     },
+     {
+-      "person_id": "person_B"
++      "person_id": "person_B",
++      "description": "Book receiver (identify by appearance or starting position after video review)"
+     }
+   ],
+   "objects": [
+     {
+       "object_id": "object_A",
+-      "class_name": "book"
++      "class_name": "book",
++      "description": "Book transferred from person_B to person_A"
+     }
+   ],
+   "possession_intervals": [
+@@ -29,7 +33,8 @@
+       "holder_id": null,
+       "status": "UNKNOWN",
+       "start_sec": 2.65,
+-      "end_sec": 3.45
++      "end_sec": 3.45,
++      "interaction": "BOTH_TOUCHING"
+     },
+     {
+       "object_id": "object_A",
+@@ -50,4 +55,4 @@
+     }
+   ],
+   "notes": "Person B initially holds the book. The handover begins at 2.65 seconds. Both people touch the book at approximately 0.8 seconds. Person A takes possession by 3.45 seconds."
+-}
+\ No newline at end of file
++}
+diff --git a/data/annotations/IMG_1606.json b/data/annotations/IMG_1606.json
+index 68a4435..63ea516 100644
+--- a/data/annotations/IMG_1606.json
++++ b/data/annotations/IMG_1606.json
+@@ -1,10 +1,65 @@
++
+ {
+   "video_id": "IMG_1606",
+   "scenario": "brief_occlusion",
+-  "annotation_status": "NOT_ANNOTATED",
+-  "people": null,
+-  "objects": null,
+-  "possession_intervals": null,
+-  "events": null,
+-  "notes": "Watch the ORIGINAL video; enter actual event time intervals. events=[] means confirmed no events."
+-}
+\ No newline at end of file
++  "annotation_status": "ANNOTATED",
++  "people": [
++    {
++      "person_id": "person_A",
++      "description": "Madusha - initial object holder"
++    },
++    {
++      "person_id": "person_C",
++      "description": "Daniel - object receiver"
++    }
++  ],
++  "objects": [
++    {
++      "object_id": "object_A",
++      "class_name": "book",
++      "description": "Object transferred from person_A to person_C"
++    }
++  ],
++  "possession_intervals": [
++    {
++      "object_id": "object_A",
++      "holder_id": null,
++      "status": "UNKNOWN",
++      "start_sec": 0.0,
++      "end_sec": 1.0
++    },
++    {
++      "object_id": "object_A",
++      "holder_id": "person_A",
++      "status": "HELD",
++      "start_sec": 1.0,
++      "end_sec": 2.0
++    },
++    {
++      "object_id": "object_A",
++      "holder_id": null,
++      "status": "UNKNOWN",
++      "start_sec": 2.0,
++      "end_sec": 3.0,
++      "interaction": null
++    },
++    {
++      "object_id": "object_A",
++      "holder_id": "person_C",
++      "status": "HELD",
++      "start_sec": 3.0,
++      "end_sec": 5.0
++    }
++  ],
++  "events": [
++    {
++      "event_type": "HANDOVER",
++      "object_id": "object_A",
++      "from_person_id": "person_A",
++      "to_person_id": "person_C",
++      "start_sec": 2.0,
++      "end_sec": 3.0
++    }
++  ],
++  "notes": "Person A holds the object from 1.0 to 2.0 seconds. The object becomes briefly occluded during the transfer between 2.0 and 3.0 seconds, making possession uncertain. Person C takes possession at 3.0 seconds and holds the object until 5.0 seconds."
++}
