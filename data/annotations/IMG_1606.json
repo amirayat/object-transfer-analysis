@@ -6,18 +6,18 @@
   "people": [
     {
       "person_id": "person_A",
-      "description": "Madusha - initial object holder"
+      "description": "Initial book holder. Person on the right."
     },
     {
-      "person_id": "person_C",
-      "description": "Daniel - object receiver"
+      "person_id": "person_B",
+      "description": "Final book holder. Person on the left."
     }
   ],
   "objects": [
     {
       "object_id": "object_A",
       "class_name": "book",
-      "description": "Object transferred from person_A to person_C"
+      "description": "Blue book transferred from person_A to person_B. Initially behind a pillar."
     }
   ],
   "possession_intervals": [
