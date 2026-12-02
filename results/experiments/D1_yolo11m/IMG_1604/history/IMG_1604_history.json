@@ -1,0 +1,175 @@
+{
+  "video_id": "IMG_1604",
+  "review_required": true,
+  "note": "Events and possession intervals are model-derived; UNKNOWN is not absence of transfer.",
+  "objects": [
+    {
+      "object_id": "object_001",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 147,
+        "HELD:person_001": 5
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 11,
+          "start_sec": 0.0,
+          "end_sec": 0.366667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 12,
+          "last_frame": 16,
+          "start_sec": 0.4,
+          "end_sec": 0.533333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 17,
+          "last_frame": 151,
+          "start_sec": 0.566667,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_002",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 145,
+        "HELD:person_001": 7
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 26,
+          "start_sec": 0.0,
+          "end_sec": 0.866667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 27,
+          "last_frame": 33,
+          "start_sec": 0.9,
+          "end_sec": 1.1
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 34,
+          "last_frame": 151,
+          "start_sec": 1.133333,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_003",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 96,
+        "HELD:person_002": 28,
+        "HELD:person_003": 28
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 80,
+          "start_sec": 0.0,
+          "end_sec": 2.666667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_002",
+          "first_frame": 81,
+          "last_frame": 84,
+          "start_sec": 2.7,
+          "end_sec": 2.8
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 85,
+          "last_frame": 88,
+          "start_sec": 2.833333,
+          "end_sec": 2.933333
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_002",
+          "first_frame": 89,
+          "last_frame": 103,
+          "start_sec": 2.966667,
+          "end_sec": 3.433333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 104,
+          "last_frame": 110,
+          "start_sec": 3.466667,
+          "end_sec": 3.666667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_002",
+          "first_frame": 111,
+          "last_frame": 119,
+          "start_sec": 3.7,
+          "end_sec": 3.966667
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 120,
+          "last_frame": 123,
+          "start_sec": 4.0,
+          "end_sec": 4.1
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_003",
+          "first_frame": 124,
+          "last_frame": 151,
+          "start_sec": 4.133333,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": [
+        {
+          "event_id": "event_001",
+          "video_id": "IMG_1604",
+          "object_id": "object_003",
+          "event_type": "HANDOVER",
+          "from_person_id": "person_002",
+          "to_person_id": "person_003",
+          "start_time_sec": 3.967,
+          "end_time_sec": 4.133,
+          "confidence": 0.7,
+          "validation_status": "PROVISIONAL",
+          "review_required": true,
+          "evidence": {
+            "stable_before_frames": 9,
+            "stable_after_frames": 28,
+            "transition_gap_sec": 0.167,
+            "two_people_near_object": true,
+            "direct_transfer_evidence": false,
+            "method": "temporal_rules"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -44,6 +44,10 @@ def main():
     p.add_argument('--pose-imgsz', type=int, default=640)
     p.add_argument('--max-frames', type=int, default=0)
     p.add_argument('--infer-unheld', action='store_true', help='Experimental provisional PUT_DOWN/PICKUP cue')
+    p.add_argument('--evidence-possession', action='store_true',
+                   help='Experimental Config F1 possession (motion consistency, holder continuity)')
+    p.add_argument('--stitch-max-gap-frames', type=int, default=0,
+                   help='Automatic same-class object-ID stitching; 0 disables it (default)')
     p.add_argument('--force', action='store_true', help='Rerun and overwrite stage outputs')
     p.add_argument('--dry-run', action='store_true', help='Print commands; do not execute')
     p.add_argument('--allow-provisional-test', action='store_true',
@@ -105,11 +109,22 @@ def main():
         if verified_map.exists():
             identity_cmd += ['--identity-map', str(verified_map)]
         commands += [('identity', identity_cmd, entities)]
+        pose_tracks = entities
+        if args.stitch_max_gap_frames > 0:
+            stitched = tracking / f'{video_id}_entities_stitched.jsonl'
+            merge_log = tracking / f'{video_id}_stitch_merges.json'
+            stitch_cmd = [python, 'src/tracking/stitch_object_ids.py', '--input', str(entities),
+                          '--output', str(stitched), '--merge-log', str(merge_log),
+                          '--max-gap-frames', str(args.stitch_max_gap_frames)]
+            commands += [('stitch', stitch_cmd, stitched)]
+            pose_tracks = stitched
         pose_cmd = [python, 'src/interaction/estimate_possession.py', '--video', str(video),
-                    '--tracks', str(entities), '--output-dir', str(interaction),
+                    '--tracks', str(pose_tracks), '--output-dir', str(interaction),
                     '--pose-model', args.pose_model, '--pose-imgsz', str(args.pose_imgsz)]
         if args.infer_unheld:
             pose_cmd += ['--infer-unheld']
+        if args.evidence_possession:
+            pose_cmd += ['--evidence-possession']
         commands += [
             ('possession', pose_cmd, possession),
             ('events', [python, 'src/transfer/detect_transfer.py', '--input', str(possession),

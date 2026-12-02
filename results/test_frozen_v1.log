@@ -1,0 +1,252 @@
+
+[1/6] IMG_1589 (test): data/processed_videos/IMG_1589.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1589.mp4 --output results/test_frozen_v1/IMG_1589/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+Processed 90 frames (3.0s)
+Processed 120 frames (4.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1589/tracking/IMG_1589_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1589/tracking/IMG_1589_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1589/tracking/IMG_1589_summary.json
+Total frames: 136 | FPS: 30.00
+  book_3       frames= 136 path=  802.1px mean_conf=0.70
+  person_1     frames= 136 path=  405.8px mean_conf=0.94
+  person_2     frames= 136 path=  436.2px mean_conf=0.94
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1589/tracking/IMG_1589_tracks.jsonl --output results/test_frozen_v1/IMG_1589/tracking/IMG_1589_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1589/tracking/IMG_1589_entities.jsonl
+IMG_1589: 136 frames; 3 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1589/tracking/IMG_1589_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1589/tracking/IMG_1589_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1589.mp4 --tracks results/test_frozen_v1/IMG_1589/tracking/IMG_1589_entities.jsonl --output-dir results/test_frozen_v1/IMG_1589/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001'], persons=['person_001', 'person_002'], frames_with_requested_object=136
+Processed 136 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1589/interaction/IMG_1589_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1589/interaction/IMG_1589_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1589/interaction/IMG_1589_possession.jsonl --output-dir results/test_frozen_v1/IMG_1589/transfer
+Read 136 frames for IMG_1589
+Events: 1 | by type: {'HANDOVER': 1}
+  object_001: HELD frames by person = {'person_001': 82, 'person_002': 52}; stable HELD runs = 2
+JSON: results/test_frozen_v1/IMG_1589/transfer/IMG_1589_events.json
+CSV:  results/test_frozen_v1/IMG_1589/transfer/IMG_1589_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1589/interaction/IMG_1589_possession.jsonl --events results/test_frozen_v1/IMG_1589/transfer/IMG_1589_events.json --output results/test_frozen_v1/IMG_1589/history/IMG_1589_history.json
+IMG_1589: 1 object histories, 1 detected events -> results/test_frozen_v1/IMG_1589/history/IMG_1589_history.json
+
+[2/6] IMG_1593 (test): data/processed_videos/IMG_1593.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1593.mp4 --output results/test_frozen_v1/IMG_1593/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+Processed 90 frames (3.0s)
+Processed 120 frames (4.0s)
+Processed 150 frames (5.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1593/tracking/IMG_1593_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1593/tracking/IMG_1593_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1593/tracking/IMG_1593_summary.json
+Total frames: 175 | FPS: 30.00
+  book_4       frames=  46 path=  239.4px mean_conf=0.42
+  book_5       frames=  18 path=  247.0px mean_conf=0.41
+  book_7       frames=  25 path=   94.8px mean_conf=0.54
+  person_1     frames= 175 path=  405.5px mean_conf=0.95
+  person_2     frames= 175 path=  283.5px mean_conf=0.95
+  person_3     frames= 175 path=  266.3px mean_conf=0.94
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1593/tracking/IMG_1593_tracks.jsonl --output results/test_frozen_v1/IMG_1593/tracking/IMG_1593_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1593/tracking/IMG_1593_entities.jsonl
+IMG_1593: 175 frames; 6 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1593/tracking/IMG_1593_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1593/tracking/IMG_1593_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1593.mp4 --tracks results/test_frozen_v1/IMG_1593/tracking/IMG_1593_entities.jsonl --output-dir results/test_frozen_v1/IMG_1593/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002', 'object_003'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=89
+Processed 175 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1593/interaction/IMG_1593_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1593/interaction/IMG_1593_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1593/interaction/IMG_1593_possession.jsonl --output-dir results/test_frozen_v1/IMG_1593/transfer
+Read 175 frames for IMG_1593
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_003': 46}; stable HELD runs = 1
+  object_002: HELD frames by person = {'person_001': 12, 'person_003': 2}; stable HELD runs = 1
+  object_003: HELD frames by person = {'person_002': 25}; stable HELD runs = 2
+JSON: results/test_frozen_v1/IMG_1593/transfer/IMG_1593_events.json
+CSV:  results/test_frozen_v1/IMG_1593/transfer/IMG_1593_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1593/interaction/IMG_1593_possession.jsonl --events results/test_frozen_v1/IMG_1593/transfer/IMG_1593_events.json --output results/test_frozen_v1/IMG_1593/history/IMG_1593_history.json
+IMG_1593: 3 object histories, 0 detected events -> results/test_frozen_v1/IMG_1593/history/IMG_1593_history.json
+
+[3/6] IMG_1597 (test): data/processed_videos/IMG_1597.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1597.mp4 --output results/test_frozen_v1/IMG_1597/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+Processed 90 frames (3.0s)
+Processed 120 frames (4.0s)
+Processed 150 frames (5.0s)
+Processed 180 frames (6.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1597/tracking/IMG_1597_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1597/tracking/IMG_1597_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1597/tracking/IMG_1597_summary.json
+Total frames: 194 | FPS: 30.00
+  book_11      frames=  34 path=  173.8px mean_conf=0.52
+  book_12      frames=   2 path=    1.5px mean_conf=0.35
+  book_22      frames=  10 path=    3.6px mean_conf=0.33
+  book_6       frames= 194 path=   37.2px mean_conf=0.76
+  book_7       frames=  44 path=  177.6px mean_conf=0.30
+  book_8       frames=  17 path=   52.9px mean_conf=0.34
+  bottle_27    frames=   3 path=    0.8px mean_conf=0.33
+  bottle_3     frames= 194 path=   39.8px mean_conf=0.89
+  bottle_5     frames= 194 path=   32.9px mean_conf=0.89
+  bottle_9     frames=   5 path=    0.8px mean_conf=0.27
+  cup_11       frames=   4 path=    2.0px mean_conf=0.35
+  person_1     frames= 194 path=  179.2px mean_conf=0.94
+  person_2     frames= 194 path=  187.5px mean_conf=0.93
+  person_4     frames= 194 path=  292.0px mean_conf=0.92
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1597/tracking/IMG_1597_tracks.jsonl --output results/test_frozen_v1/IMG_1597/tracking/IMG_1597_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1597/tracking/IMG_1597_entities.jsonl
+IMG_1597: 194 frames; 12 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1597/tracking/IMG_1597_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1597/tracking/IMG_1597_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1597.mp4 --tracks results/test_frozen_v1/IMG_1597/tracking/IMG_1597_entities.jsonl --output-dir results/test_frozen_v1/IMG_1597/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002', 'object_003', 'object_004', 'object_005', 'object_006', 'object_007', 'object_008', 'object_009'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=194
+Processed 194 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1597/interaction/IMG_1597_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1597/interaction/IMG_1597_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1597/interaction/IMG_1597_possession.jsonl --output-dir results/test_frozen_v1/IMG_1597/transfer
+Read 194 frames for IMG_1597
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_003': 81}; stable HELD runs = 3
+  object_002: HELD frames by person = {'person_002': 55, 'person_003': 1}; stable HELD runs = 1
+  object_003: HELD frames by person = {}; stable HELD runs = 0
+  object_004: HELD frames by person = {'person_003': 44}; stable HELD runs = 2
+  object_005: HELD frames by person = {'person_002': 15}; stable HELD runs = 1
+  object_006: HELD frames by person = {}; stable HELD runs = 0
+  object_007: HELD frames by person = {'person_001': 32, 'person_002': 3}; stable HELD runs = 2
+  object_008: HELD frames by person = {'person_001': 10}; stable HELD runs = 1
+  object_009: HELD frames by person = {}; stable HELD runs = 0
+JSON: results/test_frozen_v1/IMG_1597/transfer/IMG_1597_events.json
+CSV:  results/test_frozen_v1/IMG_1597/transfer/IMG_1597_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1597/interaction/IMG_1597_possession.jsonl --events results/test_frozen_v1/IMG_1597/transfer/IMG_1597_events.json --output results/test_frozen_v1/IMG_1597/history/IMG_1597_history.json
+IMG_1597: 9 object histories, 0 detected events -> results/test_frozen_v1/IMG_1597/history/IMG_1597_history.json
+
+[4/6] IMG_1601 (test): data/processed_videos/IMG_1601.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1601.mp4 --output results/test_frozen_v1/IMG_1601/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1601/tracking/IMG_1601_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1601/tracking/IMG_1601_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1601/tracking/IMG_1601_summary.json
+Total frames: 80 | FPS: 30.00
+  book_3       frames=  36 path=   11.7px mean_conf=0.45
+  book_5       frames=   2 path=   71.6px mean_conf=0.67
+  bottle_1     frames=  80 path=   28.7px mean_conf=0.88
+  person_2     frames=  80 path=  506.2px mean_conf=0.84
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1601/tracking/IMG_1601_tracks.jsonl --output results/test_frozen_v1/IMG_1601/tracking/IMG_1601_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1601/tracking/IMG_1601_entities.jsonl
+IMG_1601: 80 frames; 3 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1601/tracking/IMG_1601_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1601/tracking/IMG_1601_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1601.mp4 --tracks results/test_frozen_v1/IMG_1601/tracking/IMG_1601_entities.jsonl --output-dir results/test_frozen_v1/IMG_1601/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001'], frames_with_requested_object=80
+Processed 80 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1601/interaction/IMG_1601_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1601/interaction/IMG_1601_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1601/interaction/IMG_1601_possession.jsonl --output-dir results/test_frozen_v1/IMG_1601/transfer
+Read 80 frames for IMG_1601
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {}; stable HELD runs = 0
+JSON: results/test_frozen_v1/IMG_1601/transfer/IMG_1601_events.json
+CSV:  results/test_frozen_v1/IMG_1601/transfer/IMG_1601_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1601/interaction/IMG_1601_possession.jsonl --events results/test_frozen_v1/IMG_1601/transfer/IMG_1601_events.json --output results/test_frozen_v1/IMG_1601/history/IMG_1601_history.json
+IMG_1601: 2 object histories, 0 detected events -> results/test_frozen_v1/IMG_1601/history/IMG_1601_history.json
+
+[5/6] IMG_1603 (test): data/processed_videos/IMG_1603.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1603.mp4 --output results/test_frozen_v1/IMG_1603/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+Processed 90 frames (3.0s)
+Processed 120 frames (4.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1603/tracking/IMG_1603_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1603/tracking/IMG_1603_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1603/tracking/IMG_1603_summary.json
+Total frames: 148 | FPS: 30.00
+  book_4       frames= 148 path=   72.0px mean_conf=0.76
+  book_5       frames= 148 path=   67.8px mean_conf=0.55
+  bottle_3     frames= 148 path=   66.4px mean_conf=0.89
+  person_1     frames=  66 path=  936.0px mean_conf=0.90
+  person_2     frames=  40 path=  129.7px mean_conf=0.90
+  person_8     frames= 100 path=  108.8px mean_conf=0.92
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1603/tracking/IMG_1603_tracks.jsonl --output results/test_frozen_v1/IMG_1603/tracking/IMG_1603_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1603/tracking/IMG_1603_entities.jsonl
+IMG_1603: 148 frames; 6 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1603/tracking/IMG_1603_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1603/tracking/IMG_1603_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1603.mp4 --tracks results/test_frozen_v1/IMG_1603/tracking/IMG_1603_entities.jsonl --output-dir results/test_frozen_v1/IMG_1603/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002', 'object_003'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=148
+Processed 148 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1603/interaction/IMG_1603_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1603/interaction/IMG_1603_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1603/interaction/IMG_1603_possession.jsonl --output-dir results/test_frozen_v1/IMG_1603/transfer
+Read 148 frames for IMG_1603
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {}; stable HELD runs = 0
+  object_003: HELD frames by person = {}; stable HELD runs = 0
+JSON: results/test_frozen_v1/IMG_1603/transfer/IMG_1603_events.json
+CSV:  results/test_frozen_v1/IMG_1603/transfer/IMG_1603_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1603/interaction/IMG_1603_possession.jsonl --events results/test_frozen_v1/IMG_1603/transfer/IMG_1603_events.json --output results/test_frozen_v1/IMG_1603/history/IMG_1603_history.json
+IMG_1603: 3 object histories, 0 detected events -> results/test_frozen_v1/IMG_1603/history/IMG_1603_history.json
+
+[6/6] IMG_1606 (test): data/processed_videos/IMG_1606.mp4
+   track : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/run_tracking.py --video data/processed_videos/IMG_1606.mp4 --output results/test_frozen_v1/IMG_1606/tracking --model yolo11s.pt --tracker botsort.yaml --imgsz 960 --conf 0.15 --classes 0 39 41 73 --max-frames 0
+Processed 30 frames (1.0s)
+Processed 60 frames (2.0s)
+Processed 90 frames (3.0s)
+Processed 120 frames (4.0s)
+
+Finished!
+Annotated video: results/test_frozen_v1/IMG_1606/tracking/IMG_1606_tracked.mp4
+Frame tracking JSONL: results/test_frozen_v1/IMG_1606/tracking/IMG_1606_tracks.jsonl
+Tracking summary: results/test_frozen_v1/IMG_1606/tracking/IMG_1606_summary.json
+Total frames: 139 | FPS: 30.00
+  book_6       frames=  49 path=  164.3px mean_conf=0.61
+  person_1     frames= 139 path=   45.2px mean_conf=0.93
+  person_2     frames= 139 path=  326.3px mean_conf=0.90
+  person_7     frames=   2 path=    6.2px mean_conf=0.33
+   identity : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/resolve_identity.py --tracks results/test_frozen_v1/IMG_1606/tracking/IMG_1606_tracks.jsonl --output results/test_frozen_v1/IMG_1606/tracking/IMG_1606_resolved.jsonl --entities-output results/test_frozen_v1/IMG_1606/tracking/IMG_1606_entities.jsonl
+IMG_1606: 139 frames; 3 provisional track identities, 0 verified identities observed
+Entities: results/test_frozen_v1/IMG_1606/tracking/IMG_1606_entities.jsonl
+Identity summary: results/test_frozen_v1/IMG_1606/tracking/IMG_1606_identity_summary.json
+WARNING: automatic raw-track identities do not stitch ID switches.
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1606.mp4 --tracks results/test_frozen_v1/IMG_1606/tracking/IMG_1606_entities.jsonl --output-dir results/test_frozen_v1/IMG_1606/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001'], persons=['person_001', 'person_002'], frames_with_requested_object=49
+Processed 139 frames
+Saved proximity estimates: results/test_frozen_v1/IMG_1606/interaction/IMG_1606_possession.jsonl
+Saved annotated preview: results/test_frozen_v1/IMG_1606/interaction/IMG_1606_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/test_frozen_v1/IMG_1606/interaction/IMG_1606_possession.jsonl --output-dir results/test_frozen_v1/IMG_1606/transfer
+Read 139 frames for IMG_1606
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_002': 49}; stable HELD runs = 1
+JSON: results/test_frozen_v1/IMG_1606/transfer/IMG_1606_events.json
+CSV:  results/test_frozen_v1/IMG_1606/transfer/IMG_1606_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/test_frozen_v1/IMG_1606/interaction/IMG_1606_possession.jsonl --events results/test_frozen_v1/IMG_1606/transfer/IMG_1606_events.json --output results/test_frozen_v1/IMG_1606/history/IMG_1606_history.json
+IMG_1606: 1 object histories, 0 detected events -> results/test_frozen_v1/IMG_1606/history/IMG_1606_history.json
+Batch summary: results/test_frozen_v1/batch_summary.csv
+Batch complete: 6/6 successful or planned; 0 failed
+TEST_EXIT 0
+ALLDONE

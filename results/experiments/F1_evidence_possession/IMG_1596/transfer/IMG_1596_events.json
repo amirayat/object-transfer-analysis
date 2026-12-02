@@ -1,0 +1,92 @@
+{
+  "video_id": "IMG_1596",
+  "method": "temporal_rule_based",
+  "all_events_are_review_required": true,
+  "settings": {
+    "min_held_frames": 5,
+    "min_unheld_frames": 5,
+    "bridge_unknown_frames": 2,
+    "max_transition_sec": 1.2,
+    "cooldown_sec": 0.6
+  },
+  "events": [
+    {
+      "event_id": "event_001",
+      "video_id": "IMG_1596",
+      "object_id": "object_002",
+      "event_type": "HANDOVER",
+      "from_person_id": "person_003",
+      "to_person_id": "person_001",
+      "start_time_sec": 1.4,
+      "end_time_sec": 2.233,
+      "confidence": 0.65,
+      "validation_status": "PROVISIONAL",
+      "review_required": true,
+      "evidence": {
+        "stable_before_frames": 9,
+        "stable_after_frames": 13,
+        "transition_gap_sec": 0.833,
+        "two_people_near_object": false,
+        "direct_transfer_evidence": false,
+        "method": "temporal_rules"
+      }
+    }
+  ],
+  "diagnostics": {
+    "object_001": {
+      "held_frame_counts": {},
+      "unknown_frames": 161,
+      "stable_held_runs": [],
+      "ignored_long_or_ambiguous_transitions": 0
+    },
+    "object_002": {
+      "held_frame_counts": {
+        "person_001": 14,
+        "person_003": 36
+      },
+      "unknown_frames": 111,
+      "stable_held_runs": [
+        {
+          "holder_id": "person_003",
+          "from_sec": 0.133,
+          "to_sec": 0.967,
+          "held_observations": 25
+        },
+        {
+          "holder_id": "person_003",
+          "from_sec": 1.1,
+          "to_sec": 1.4,
+          "held_observations": 9
+        },
+        {
+          "holder_id": "person_001",
+          "from_sec": 2.233,
+          "to_sec": 2.633,
+          "held_observations": 13
+        }
+      ],
+      "ignored_long_or_ambiguous_transitions": 0
+    },
+    "object_003": {
+      "held_frame_counts": {
+        "person_002": 51
+      },
+      "unknown_frames": 110,
+      "stable_held_runs": [
+        {
+          "holder_id": "person_002",
+          "from_sec": 3.467,
+          "to_sec": 4.067,
+          "held_observations": 18
+        },
+        {
+          "holder_id": "person_002",
+          "from_sec": 4.267,
+          "to_sec": 5.333,
+          "held_observations": 33
+        }
+      ],
+      "ignored_long_or_ambiguous_transitions": 0
+    }
+  }
+}

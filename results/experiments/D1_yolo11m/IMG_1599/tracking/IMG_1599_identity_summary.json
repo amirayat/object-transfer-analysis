@@ -1,0 +1,31 @@
+{
+  "video_id": "IMG_1599",
+  "frames": 79,
+  "mapped_detection_counts": {
+    "object_001": 12,
+    "object_002": 19,
+    "person_001": 79
+  },
+  "verified_ids_observed": [],
+  "warning": "Provisional IDs correspond to tracker fragments, not necessarily stable physical identities.",
+  "provisional_tracks": [
+    {
+      "raw_key": "person:1",
+      "object_id": "person_001",
+      "observations": 79,
+      "dominant_class": "person"
+    },
+    {
+      "raw_key": "object:5",
+      "object_id": "object_001",
+      "observations": 12,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "object:6",
+      "object_id": "object_002",
+      "observations": 19,
+      "dominant_class": "book"
+    }
+  ]
+}

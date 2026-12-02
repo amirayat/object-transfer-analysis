@@ -1,0 +1,19 @@
+{
+  "input": "results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities.jsonl",
+  "parameters": {
+    "max_gap_frames": 24,
+    "max_distance_factor": 1.5,
+    "min_margin": 0.25
+  },
+  "candidate_links": 1,
+  "accepted_merges": [
+    {
+      "src": "book_7",
+      "dst": "book_14",
+      "gap": 13,
+      "distance": 224.3,
+      "cost": 0.938
+    }
+  ],
+  "updated_object_references": 18
+}

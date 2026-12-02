@@ -1,0 +1,58 @@
+
+{
+  "video_id": "IMG_1587",
+  "scenario": "simple_handover",
+  "annotation_status": "ANNOTATED",
+  "people": [
+    {
+      "person_id": "person_A",
+      "description": "Initial book holder (identify by appearance or starting position after video review)"
+    },
+    {
+      "person_id": "person_B",
+      "description": "Book receiver (identify by appearance or starting position after video review)"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "object_A",
+      "class_name": "book",
+      "description": "Book transferred from person_B to person_A"
+    }
+  ],
+  "possession_intervals": [
+  {
+    "object_id": "object_A",
+    "holder_id": "person_B",
+    "status": "HELD",
+    "start_sec": 0.0,
+    "end_sec": 2.6
+  },
+  {
+    "object_id": "object_A",
+    "holder_id": null,
+    "status": "UNKNOWN",
+    "interaction": "BOTH_TOUCHING",
+    "start_sec": 2.6,
+    "end_sec": 3.533
+  },
+  {
+    "object_id": "object_A",
+    "holder_id": "person_A",
+    "status": "HELD",
+    "start_sec": 3.533,
+    "end_sec": 5.0
+  }
+],
+"events": [
+  {
+    "event_type": "HANDOVER",
+    "object_id": "object_A",
+    "from_person_id": "person_B",
+    "to_person_id": "person_A",
+    "start_sec": 2.6,
+    "end_sec": 3.533
+  }
+],
+"notes": "Person B initially holds the book from 0.0 to 2.65 seconds. The handover occurs between 2.65 and 3.45 seconds, lasting 0.80 seconds. Person A takes possession at 3.45 seconds and holds the book until the end of the video."
+}

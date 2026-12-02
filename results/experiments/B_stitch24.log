@@ -1,0 +1,289 @@
+
+[1/11] IMG_1586 (development): data/processed_videos/IMG_1586.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_entities.jsonl --output results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_stitch_merges.json --max-gap-frames 24
+Frames: 151; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1586.mp4 --tracks results/experiments/B_stitch24/IMG_1586/tracking/IMG_1586_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1586/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001'], persons=['person_001', 'person_002'], frames_with_requested_object=116
+Processed 151 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1586/interaction/IMG_1586_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1586/interaction/IMG_1586_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1586/interaction/IMG_1586_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1586/transfer
+Read 151 frames for IMG_1586
+Events: 1 | by type: {'HANDOVER': 1}
+  object_001: HELD frames by person = {'person_001': 19, 'person_002': 68}; stable HELD runs = 2
+JSON: results/experiments/B_stitch24/IMG_1586/transfer/IMG_1586_events.json
+CSV:  results/experiments/B_stitch24/IMG_1586/transfer/IMG_1586_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1586/interaction/IMG_1586_possession.jsonl --events results/experiments/B_stitch24/IMG_1586/transfer/IMG_1586_events.json --output results/experiments/B_stitch24/IMG_1586/history/IMG_1586_history.json
+IMG_1586: 1 object histories, 1 detected events -> results/experiments/B_stitch24/IMG_1586/history/IMG_1586_history.json
+
+[2/11] IMG_1587 (development): data/processed_videos/IMG_1587.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_entities.jsonl --output results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_stitch_merges.json --max-gap-frames 24
+Frames: 151; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1587.mp4 --tracks results/experiments/B_stitch24/IMG_1587/tracking/IMG_1587_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1587/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001'], persons=['person_001', 'person_002'], frames_with_requested_object=80
+Processed 151 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1587/interaction/IMG_1587_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1587/interaction/IMG_1587_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1587/interaction/IMG_1587_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1587/transfer
+Read 151 frames for IMG_1587
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_001': 48}; stable HELD runs = 1
+JSON: results/experiments/B_stitch24/IMG_1587/transfer/IMG_1587_events.json
+CSV:  results/experiments/B_stitch24/IMG_1587/transfer/IMG_1587_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1587/interaction/IMG_1587_possession.jsonl --events results/experiments/B_stitch24/IMG_1587/transfer/IMG_1587_events.json --output results/experiments/B_stitch24/IMG_1587/history/IMG_1587_history.json
+IMG_1587: 1 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1587/history/IMG_1587_history.json
+
+[3/11] IMG_1591 (development): data/processed_videos/IMG_1591.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_entities.jsonl --output results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_stitch_merges.json --max-gap-frames 24
+Frames: 179; candidate links: 1; merges: 1
+  book_5 -> book_9 | gap=23 frames, center_distance=14.8px, cost=0.204
+Updated object references: 8
+Merge log: results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1591.mp4 --tracks results/experiments/B_stitch24/IMG_1591/tracking/IMG_1591_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1591/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=110
+Processed 179 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1591/interaction/IMG_1591_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1591/interaction/IMG_1591_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1591/interaction/IMG_1591_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1591/transfer
+Read 179 frames for IMG_1591
+Events: 1 | by type: {'HANDOVER': 1}
+  object_001: HELD frames by person = {'person_001': 28, 'person_002': 46}; stable HELD runs = 2
+  object_002: HELD frames by person = {'person_003': 8}; stable HELD runs = 1
+JSON: results/experiments/B_stitch24/IMG_1591/transfer/IMG_1591_events.json
+CSV:  results/experiments/B_stitch24/IMG_1591/transfer/IMG_1591_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1591/interaction/IMG_1591_possession.jsonl --events results/experiments/B_stitch24/IMG_1591/transfer/IMG_1591_events.json --output results/experiments/B_stitch24/IMG_1591/history/IMG_1591_history.json
+IMG_1591: 2 object histories, 1 detected events -> results/experiments/B_stitch24/IMG_1591/history/IMG_1591_history.json
+
+[4/11] IMG_1592 (development): data/processed_videos/IMG_1592.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities.jsonl --output results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_stitch_merges.json --max-gap-frames 24
+Frames: 194; candidate links: 1; merges: 1
+  book_7 -> book_14 | gap=13 frames, center_distance=224.3px, cost=0.938
+Updated object references: 18
+Merge log: results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1592.mp4 --tracks results/experiments/B_stitch24/IMG_1592/tracking/IMG_1592_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1592/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002', 'object_003'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=70
+Processed 194 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1592/interaction/IMG_1592_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1592/interaction/IMG_1592_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1592/interaction/IMG_1592_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1592/transfer
+Read 194 frames for IMG_1592
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_003': 37}; stable HELD runs = 1
+  object_002: HELD frames by person = {'person_001': 1, 'person_002': 16}; stable HELD runs = 1
+  object_003: HELD frames by person = {'person_001': 11}; stable HELD runs = 2
+JSON: results/experiments/B_stitch24/IMG_1592/transfer/IMG_1592_events.json
+CSV:  results/experiments/B_stitch24/IMG_1592/transfer/IMG_1592_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1592/interaction/IMG_1592_possession.jsonl --events results/experiments/B_stitch24/IMG_1592/transfer/IMG_1592_events.json --output results/experiments/B_stitch24/IMG_1592/history/IMG_1592_history.json
+IMG_1592: 3 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1592/history/IMG_1592_history.json
+
+[5/11] IMG_1594 (development): data/processed_videos/IMG_1594.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_entities.jsonl --output results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_stitch_merges.json --max-gap-frames 24
+Frames: 234; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1594.mp4 --tracks results/experiments/B_stitch24/IMG_1594/tracking/IMG_1594_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1594/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=234
+Processed 234 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1594/interaction/IMG_1594_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1594/interaction/IMG_1594_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1594/interaction/IMG_1594_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1594/transfer
+Read 234 frames for IMG_1594
+Events: 1 | by type: {'HANDOVER': 1}
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {'person_001': 74, 'person_003': 63}; stable HELD runs = 3
+JSON: results/experiments/B_stitch24/IMG_1594/transfer/IMG_1594_events.json
+CSV:  results/experiments/B_stitch24/IMG_1594/transfer/IMG_1594_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1594/interaction/IMG_1594_possession.jsonl --events results/experiments/B_stitch24/IMG_1594/transfer/IMG_1594_events.json --output results/experiments/B_stitch24/IMG_1594/history/IMG_1594_history.json
+IMG_1594: 2 object histories, 1 detected events -> results/experiments/B_stitch24/IMG_1594/history/IMG_1594_history.json
+
+[6/11] IMG_1596 (development): data/processed_videos/IMG_1596.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_entities.jsonl --output results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_stitch_merges.json --max-gap-frames 24
+Frames: 161; candidate links: 1; merges: 1
+  book_5 -> book_14 | gap=16 frames, center_distance=238.2px, cost=1.266
+Updated object references: 60
+Merge log: results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1596.mp4 --tracks results/experiments/B_stitch24/IMG_1596/tracking/IMG_1596_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1596/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=161
+Processed 161 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1596/interaction/IMG_1596_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1596/interaction/IMG_1596_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1596/interaction/IMG_1596_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1596/transfer
+Read 161 frames for IMG_1596
+Events: 2 | by type: {'HANDOVER': 2}
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {'person_001': 29, 'person_002': 48, 'person_003': 29}; stable HELD runs = 6
+JSON: results/experiments/B_stitch24/IMG_1596/transfer/IMG_1596_events.json
+CSV:  results/experiments/B_stitch24/IMG_1596/transfer/IMG_1596_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1596/interaction/IMG_1596_possession.jsonl --events results/experiments/B_stitch24/IMG_1596/transfer/IMG_1596_events.json --output results/experiments/B_stitch24/IMG_1596/history/IMG_1596_history.json
+IMG_1596: 2 object histories, 2 detected events -> results/experiments/B_stitch24/IMG_1596/history/IMG_1596_history.json
+
+[7/11] IMG_1599 (development): data/processed_videos/IMG_1599.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_entities.jsonl --output results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_stitch_merges.json --max-gap-frames 24
+Frames: 79; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1599.mp4 --tracks results/experiments/B_stitch24/IMG_1599/tracking/IMG_1599_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1599/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+WARNING: no tracked object identities. Writing empty possession records rather than inventing transfers.
+Validated candidate identities (may be provisional): objects=[], persons=['person_001'], frames_with_requested_object=0
+Processed 79 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1599/interaction/IMG_1599_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1599/interaction/IMG_1599_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1599/interaction/IMG_1599_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1599/transfer
+WARNING: no objects in possession file; reporting zero events
+Read 79 frames for IMG_1599
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+JSON: results/experiments/B_stitch24/IMG_1599/transfer/IMG_1599_events.json
+CSV:  results/experiments/B_stitch24/IMG_1599/transfer/IMG_1599_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1599/interaction/IMG_1599_possession.jsonl --events results/experiments/B_stitch24/IMG_1599/transfer/IMG_1599_events.json --output results/experiments/B_stitch24/IMG_1599/history/IMG_1599_history.json
+IMG_1599: 0 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1599/history/IMG_1599_history.json
+
+[8/11] IMG_1600 (development): data/processed_videos/IMG_1600.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_entities.jsonl --output results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_stitch_merges.json --max-gap-frames 24
+Frames: 113; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1600.mp4 --tracks results/experiments/B_stitch24/IMG_1600/tracking/IMG_1600_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1600/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001'], frames_with_requested_object=69
+Processed 113 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1600/interaction/IMG_1600_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1600/interaction/IMG_1600_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1600/interaction/IMG_1600_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1600/transfer
+Read 113 frames for IMG_1600
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {'person_001': 16}; stable HELD runs = 1
+JSON: results/experiments/B_stitch24/IMG_1600/transfer/IMG_1600_events.json
+CSV:  results/experiments/B_stitch24/IMG_1600/transfer/IMG_1600_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1600/interaction/IMG_1600_possession.jsonl --events results/experiments/B_stitch24/IMG_1600/transfer/IMG_1600_events.json --output results/experiments/B_stitch24/IMG_1600/history/IMG_1600_history.json
+IMG_1600: 2 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1600/history/IMG_1600_history.json
+
+[9/11] IMG_1602 (development): data/processed_videos/IMG_1602.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_entities.jsonl --output results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_stitch_merges.json --max-gap-frames 24
+Frames: 199; candidate links: 0; merges: 0
+Updated object references: 0
+Merge log: results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1602.mp4 --tracks results/experiments/B_stitch24/IMG_1602/tracking/IMG_1602_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1602/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002', 'object_003'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=199
+Processed 199 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1602/interaction/IMG_1602_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1602/interaction/IMG_1602_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1602/interaction/IMG_1602_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1602/transfer
+Read 199 frames for IMG_1602
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {}; stable HELD runs = 0
+  object_002: HELD frames by person = {}; stable HELD runs = 0
+  object_003: HELD frames by person = {}; stable HELD runs = 0
+JSON: results/experiments/B_stitch24/IMG_1602/transfer/IMG_1602_events.json
+CSV:  results/experiments/B_stitch24/IMG_1602/transfer/IMG_1602_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1602/interaction/IMG_1602_possession.jsonl --events results/experiments/B_stitch24/IMG_1602/transfer/IMG_1602_events.json --output results/experiments/B_stitch24/IMG_1602/history/IMG_1602_history.json
+IMG_1602: 3 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1602/history/IMG_1602_history.json
+
+[10/11] IMG_1604 (development): data/processed_videos/IMG_1604.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_entities.jsonl --output results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_stitch_merges.json --max-gap-frames 24
+Frames: 152; candidate links: 1; merges: 1
+  book_7 -> book_8 | gap=17 frames, center_distance=43.4px, cost=0.425
+Updated object references: 23
+Merge log: results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1604.mp4 --tracks results/experiments/B_stitch24/IMG_1604/tracking/IMG_1604_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1604/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=33
+Processed 152 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1604/interaction/IMG_1604_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1604/interaction/IMG_1604_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1604/interaction/IMG_1604_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1604/transfer
+Read 152 frames for IMG_1604
+Events: 0 | by type: {}
+No supported holder transition found; this is NOT evidence that no transfer occurred.
+  object_001: HELD frames by person = {'person_001': 4}; stable HELD runs = 0
+  object_002: HELD frames by person = {'person_002': 4, 'person_003': 23}; stable HELD runs = 1
+JSON: results/experiments/B_stitch24/IMG_1604/transfer/IMG_1604_events.json
+CSV:  results/experiments/B_stitch24/IMG_1604/transfer/IMG_1604_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1604/interaction/IMG_1604_possession.jsonl --events results/experiments/B_stitch24/IMG_1604/transfer/IMG_1604_events.json --output results/experiments/B_stitch24/IMG_1604/history/IMG_1604_history.json
+IMG_1604: 2 object histories, 0 detected events -> results/experiments/B_stitch24/IMG_1604/history/IMG_1604_history.json
+
+[11/11] IMG_1605 (development): data/processed_videos/IMG_1605.mp4
+  SKIP track (exists): results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_tracks.jsonl
+  SKIP identity (exists): results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_entities.jsonl
+   stitch : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/tracking/stitch_object_ids.py --input results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_entities.jsonl --output results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_entities_stitched.jsonl --merge-log results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_stitch_merges.json --max-gap-frames 24
+Frames: 136; candidate links: 1; merges: 1
+  book_5 -> book_8 | gap=14 frames, center_distance=44.3px, cost=0.283
+Updated object references: 30
+Merge log: results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_stitch_merges.json
+Output: results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_entities_stitched.jsonl
+CAUTION: auto-stitches are provisional, not verified identities
+   possession : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/interaction/estimate_possession.py --video data/processed_videos/IMG_1605.mp4 --tracks results/experiments/B_stitch24/IMG_1605/tracking/IMG_1605_entities_stitched.jsonl --output-dir results/experiments/B_stitch24/IMG_1605/interaction --pose-model yolo11n-pose.pt --pose-imgsz 640
+Validated candidate identities (may be provisional): objects=['object_001', 'object_002'], persons=['person_001', 'person_002', 'person_003'], frames_with_requested_object=41
+Processed 136 frames
+Saved proximity estimates: results/experiments/B_stitch24/IMG_1605/interaction/IMG_1605_possession.jsonl
+Saved annotated preview: results/experiments/B_stitch24/IMG_1605/interaction/IMG_1605_possession_preview.mp4
+CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.
+   events : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/transfer/detect_transfer.py --input results/experiments/B_stitch24/IMG_1605/interaction/IMG_1605_possession.jsonl --output-dir results/experiments/B_stitch24/IMG_1605/transfer
+Read 136 frames for IMG_1605
+Events: 1 | by type: {'HANDOVER': 1}
+  object_001: HELD frames by person = {'person_002': 8}; stable HELD runs = 1
+  object_002: HELD frames by person = {'person_001': 9, 'person_003': 22}; stable HELD runs = 2
+JSON: results/experiments/B_stitch24/IMG_1605/transfer/IMG_1605_events.json
+CSV:  results/experiments/B_stitch24/IMG_1605/transfer/IMG_1605_events.csv
+   history : /Users/madushaj/Documents/Sem1/P170M109 Computational Intelligence and Decision Making/Group Project/Project2/.venv/bin/python src/history/build_history.py --possession results/experiments/B_stitch24/IMG_1605/interaction/IMG_1605_possession.jsonl --events results/experiments/B_stitch24/IMG_1605/transfer/IMG_1605_events.json --output results/experiments/B_stitch24/IMG_1605/history/IMG_1605_history.json
+IMG_1605: 2 object histories, 1 detected events -> results/experiments/B_stitch24/IMG_1605/history/IMG_1605_history.json
+Batch summary: results/experiments/B_stitch24/batch_summary.csv
+Batch complete: 11/11 successful or planned; 0 failed
+B_EXIT 0

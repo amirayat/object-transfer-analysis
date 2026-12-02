@@ -1,0 +1,84 @@
+{
+  "video_id": "IMG_1600",
+  "review_required": true,
+  "note": "Events and possession intervals are model-derived; UNKNOWN is not absence of transfer.",
+  "objects": [
+    {
+      "object_id": "object_001",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 113
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 112,
+          "start_sec": 0.0,
+          "end_sec": 3.733333
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_002",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 95,
+        "HELD:person_001": 18
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 89,
+          "start_sec": 0.0,
+          "end_sec": 2.966667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 90,
+          "last_frame": 94,
+          "start_sec": 3.0,
+          "end_sec": 3.133333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 95,
+          "last_frame": 95,
+          "start_sec": 3.166667,
+          "end_sec": 3.166667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 96,
+          "last_frame": 96,
+          "start_sec": 3.2,
+          "end_sec": 3.2
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 97,
+          "last_frame": 100,
+          "start_sec": 3.233333,
+          "end_sec": 3.333333
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 101,
+          "last_frame": 112,
+          "start_sec": 3.366667,
+          "end_sec": 3.733333
+        }
+      ],
+      "detected_events": []
+    }
+  ]
+}

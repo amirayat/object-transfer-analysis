@@ -1,0 +1,7 @@
+video_id,filename,scenario,split,status,events,error
+IMG_1589,IMG_1589.MOV,simple_handover,test,DONE,1,
+IMG_1593,IMG_1593.MOV,chain_a_b_c,test,DONE,0,
+IMG_1597,IMG_1597.MOV,two_objects,test,DONE,0,
+IMG_1601,IMG_1601.MOV,put_down_pick_up,test,DONE,0,
+IMG_1603,IMG_1603.MOV,no_transfer,test,DONE,0,
+IMG_1606,IMG_1606.MOV,brief_occlusion,test,DONE,0,

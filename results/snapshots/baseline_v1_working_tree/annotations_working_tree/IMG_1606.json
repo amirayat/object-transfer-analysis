@@ -1,0 +1,56 @@
+{
+  "video_id": "IMG_1606",
+  "scenario": "brief_occlusion",
+  "annotation_status": "ANNOTATED",
+  "people": [
+    {
+      "person_id": "person_A",
+      "description": "Initial book holder. Person on the right."
+    },
+    {
+      "person_id": "person_B",
+      "description": "Final book holder. Person on the left."
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "object_A",
+      "class_name": "book",
+      "description": "Blue book transferred from person_A to person_B. Initially behind a pillar."
+    }
+  ],
+  "possession_intervals": [
+    {
+      "object_id": "object_A",
+      "holder_id": "person_A",
+      "status": "HELD",
+      "start_sec": 0.0,
+      "end_sec": 2.4
+    },
+    {
+      "object_id": "object_A",
+      "holder_id": null,
+      "status": "UNKNOWN",
+      "start_sec": 2.4,
+      "end_sec": 3.0
+    },
+    {
+      "object_id": "object_A",
+      "holder_id": "person_B",
+      "status": "HELD",
+      "start_sec": 3.0,
+      "end_sec": 4.6
+    }
+  ],
+  "events": [
+    {
+      "event_type": "HANDOVER",
+      "object_id": "object_A",
+      "from_person_id": "person_A",
+      "to_person_id": "person_B",
+      "start_sec": 2.4,
+      "end_sec": 3.0
+    }
+  ],
+  "notes": "Two person stay close to a pillar. person_A, on the right, hands over the object_A to person_B, on the left. The book is hidden behind the pillar, from second 0.1 until second 1.2, when it reappears and gets transfered."
+}

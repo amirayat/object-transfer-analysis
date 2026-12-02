@@ -1,0 +1,65 @@
+
+{
+  "video_id": "IMG_1606",
+  "scenario": "brief_occlusion",
+  "annotation_status": "ANNOTATED",
+  "people": [
+    {
+      "person_id": "person_A",
+      "description": "Initial book holder. Person on the right."
+    },
+    {
+      "person_id": "person_B",
+      "description": "Final book holder. Person on the left."
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "object_A",
+      "class_name": "book",
+      "description": "Blue book transferred from person_A to person_B. Initially behind a pillar."
+    }
+  ],
+  "possession_intervals": [
+    {
+      "object_id": "object_A",
+      "holder_id": null,
+      "status": "UNKNOWN",
+      "start_sec": 0.0,
+      "end_sec": 1.0
+    },
+    {
+      "object_id": "object_A",
+      "holder_id": "person_A",
+      "status": "HELD",
+      "start_sec": 1.0,
+      "end_sec": 2.0
+    },
+    {
+      "object_id": "object_A",
+      "holder_id": null,
+      "status": "UNKNOWN",
+      "start_sec": 2.0,
+      "end_sec": 3.0,
+      "interaction": null
+    },
+    {
+      "object_id": "object_A",
+      "holder_id": "person_C",
+      "status": "HELD",
+      "start_sec": 3.0,
+      "end_sec": 5.0
+    }
+  ],
+  "events": [
+    {
+      "event_type": "HANDOVER",
+      "object_id": "object_A",
+      "from_person_id": "person_A",
+      "to_person_id": "person_C",
+      "start_sec": 2.0,
+      "end_sec": 3.0
+    }
+  ],
+  "notes": "Person A holds the object from 1.0 to 2.0 seconds. The object becomes briefly occluded during the transfer between 2.0 and 3.0 seconds, making possession uncertain. Person C takes possession at 3.0 seconds and holds the object until 5.0 seconds."
+}

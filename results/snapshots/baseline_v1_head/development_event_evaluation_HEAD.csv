@@ -1,0 +1,6 @@
+video_id,scenario,TP,FP,FN
+IMG_1586,simple_handover,0,0,1
+IMG_1587,simple_handover,0,0,1
+IMG_1591,chain_a_b_c,1,0,1
+IMG_1592,chain_a_b_c,1,0,1
+IMG_1602,no_transfer,0,0,1

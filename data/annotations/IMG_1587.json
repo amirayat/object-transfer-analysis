@@ -21,38 +21,38 @@
     }
   ],
   "possession_intervals": [
-    {
-      "object_id": "object_A",
-      "holder_id": "person_B",
-      "status": "HELD",
-      "start_sec": 0.0,
-      "end_sec": 2.65
-    },
-    {
-      "object_id": "object_A",
-      "holder_id": null,
-      "status": "UNKNOWN",
-      "start_sec": 2.65,
-      "end_sec": 3.45,
-      "interaction": "BOTH_TOUCHING"
-    },
-    {
-      "object_id": "object_A",
-      "holder_id": "person_A",
-      "status": "HELD",
-      "start_sec": 3.45,
-      "end_sec": 5.0
-    }
-  ],
-  "events": [
-    {
-      "event_type": "HANDOVER",
-      "object_id": "object_A",
-      "from_person_id": "person_B",
-      "to_person_id": "person_A",
-      "start_sec": 2.65,
-      "end_sec": 3.45
-    }
-  ],
-  "notes": "Person B initially holds the book. The handover begins at 2.65 seconds. Both people touch the book at approximately 0.8 seconds. Person A takes possession by 3.45 seconds."
+  {
+    "object_id": "object_A",
+    "holder_id": "person_B",
+    "status": "HELD",
+    "start_sec": 0.0,
+    "end_sec": 2.6
+  },
+  {
+    "object_id": "object_A",
+    "holder_id": null,
+    "status": "UNKNOWN",
+    "interaction": "BOTH_TOUCHING",
+    "start_sec": 2.6,
+    "end_sec": 3.533
+  },
+  {
+    "object_id": "object_A",
+    "holder_id": "person_A",
+    "status": "HELD",
+    "start_sec": 3.533,
+    "end_sec": 5.0
+  }
+],
+"events": [
+  {
+    "event_type": "HANDOVER",
+    "object_id": "object_A",
+    "from_person_id": "person_B",
+    "to_person_id": "person_A",
+    "start_sec": 2.6,
+    "end_sec": 3.533
+  }
+],
+"notes": "Person B initially holds the book from 0.0 to 2.65 seconds. The handover occurs between 2.65 and 3.45 seconds, lasting 0.80 seconds. Person A takes possession at 3.45 seconds and holds the book until the end of the video."
 }

@@ -1,0 +1,74 @@
+{
+  "video_id": "IMG_1593",
+  "fps": 30.0,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 175,
+  "duration_sec": 5.833,
+  "model": "yolo11s.pt",
+  "tracker": "botsort.yaml",
+  "imgsz": 960,
+  "conf": 0.15,
+  "target_classes": [
+    0,
+    39,
+    41,
+    73
+  ],
+  "tracks": [
+    {
+      "track_id": "book_4",
+      "class_name": "book",
+      "first_frame": 0,
+      "last_frame": 48,
+      "frames_detected": 46,
+      "mean_confidence": 0.425,
+      "path_length_px": 239.4
+    },
+    {
+      "track_id": "book_5",
+      "class_name": "book",
+      "first_frame": 70,
+      "last_frame": 88,
+      "frames_detected": 18,
+      "mean_confidence": 0.406,
+      "path_length_px": 247.0
+    },
+    {
+      "track_id": "book_7",
+      "class_name": "book",
+      "first_frame": 145,
+      "last_frame": 174,
+      "frames_detected": 25,
+      "mean_confidence": 0.541,
+      "path_length_px": 94.8
+    },
+    {
+      "track_id": "person_1",
+      "class_name": "person",
+      "first_frame": 0,
+      "last_frame": 174,
+      "frames_detected": 175,
+      "mean_confidence": 0.95,
+      "path_length_px": 405.5
+    },
+    {
+      "track_id": "person_2",
+      "class_name": "person",
+      "first_frame": 0,
+      "last_frame": 174,
+      "frames_detected": 175,
+      "mean_confidence": 0.946,
+      "path_length_px": 283.5
+    },
+    {
+      "track_id": "person_3",
+      "class_name": "person",
+      "first_frame": 0,
+      "last_frame": 174,
+      "frames_detected": 175,
+      "mean_confidence": 0.945,
+      "path_length_px": 266.3
+    }
+  ]
+}

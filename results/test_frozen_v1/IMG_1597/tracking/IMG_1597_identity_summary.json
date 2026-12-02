@@ -1,0 +1,94 @@
+{
+  "video_id": "IMG_1597",
+  "frames": 194,
+  "mapped_detection_counts": {
+    "object_001": 194,
+    "object_002": 194,
+    "object_003": 194,
+    "object_004": 44,
+    "object_005": 17,
+    "object_006": 5,
+    "object_007": 38,
+    "object_008": 10,
+    "object_009": 3,
+    "person_001": 194,
+    "person_002": 194,
+    "person_003": 194
+  },
+  "verified_ids_observed": [],
+  "warning": "Provisional IDs correspond to tracker fragments, not necessarily stable physical identities.",
+  "provisional_tracks": [
+    {
+      "raw_key": "object:3",
+      "object_id": "object_001",
+      "observations": 194,
+      "dominant_class": "bottle"
+    },
+    {
+      "raw_key": "object:5",
+      "object_id": "object_002",
+      "observations": 194,
+      "dominant_class": "bottle"
+    },
+    {
+      "raw_key": "object:6",
+      "object_id": "object_003",
+      "observations": 194,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "object:7",
+      "object_id": "object_004",
+      "observations": 44,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "person:1",
+      "object_id": "person_001",
+      "observations": 194,
+      "dominant_class": "person"
+    },
+    {
+      "raw_key": "person:2",
+      "object_id": "person_002",
+      "observations": 194,
+      "dominant_class": "person"
+    },
+    {
+      "raw_key": "person:4",
+      "object_id": "person_003",
+      "observations": 194,
+      "dominant_class": "person"
+    },
+    {
+      "raw_key": "object:8",
+      "object_id": "object_005",
+      "observations": 17,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "object:9",
+      "object_id": "object_006",
+      "observations": 5,
+      "dominant_class": "bottle"
+    },
+    {
+      "raw_key": "object:11",
+      "object_id": "object_007",
+      "observations": 38,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "object:22",
+      "object_id": "object_008",
+      "observations": 10,
+      "dominant_class": "book"
+    },
+    {
+      "raw_key": "object:27",
+      "object_id": "object_009",
+      "observations": 3,
+      "dominant_class": "bottle"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "video_id": "IMG_1605",
+  "review_required": true,
+  "note": "Events and possession intervals are model-derived; UNKNOWN is not absence of transfer.",
+  "objects": [
+    {
+      "object_id": "object_001",
+      "class_name": "book",
+      "observation_counts": {
+        "HELD:person_002": 8,
+        "UNKNOWN": 128
+      },
+      "possession_intervals": [
+        {
+          "status": "HELD",
+          "holder_id": "person_002",
+          "first_frame": 0,
+          "last_frame": 7,
+          "start_sec": 0.0,
+          "end_sec": 0.233333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 8,
+          "last_frame": 135,
+          "start_sec": 0.266667,
+          "end_sec": 4.5
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_002",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 109,
+        "HELD:person_003": 25,
+        "HELD:person_001": 2
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 23,
+          "start_sec": 0.0,
+          "end_sec": 0.766667
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_003",
+          "first_frame": 24,
+          "last_frame": 26,
+          "start_sec": 0.8,
+          "end_sec": 0.866667
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 27,
+          "last_frame": 40,
+          "start_sec": 0.9,
+          "end_sec": 1.333333
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_003",
+          "first_frame": 41,
+          "last_frame": 62,
+          "start_sec": 1.366667,
+          "end_sec": 2.066667
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 63,
+          "last_frame": 67,
+          "start_sec": 2.1,
+          "end_sec": 2.233333
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_001",
+          "first_frame": 68,
+          "last_frame": 69,
+          "start_sec": 2.266667,
+          "end_sec": 2.3
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 70,
+          "last_frame": 135,
+          "start_sec": 2.333333,
+          "end_sec": 4.5
+        }
+      ],
+      "detected_events": []
+    }
+  ]
+}

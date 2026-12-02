@@ -1,0 +1,42 @@
+{
+  "video_id": "IMG_1606",
+  "review_required": true,
+  "note": "Events and possession intervals are model-derived; UNKNOWN is not absence of transfer.",
+  "objects": [
+    {
+      "object_id": "object_001",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 90,
+        "HELD:person_002": 49
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 57,
+          "start_sec": 0.0,
+          "end_sec": 1.9
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_002",
+          "first_frame": 58,
+          "last_frame": 106,
+          "start_sec": 1.933333,
+          "end_sec": 3.533333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 107,
+          "last_frame": 138,
+          "start_sec": 3.566667,
+          "end_sec": 4.6
+        }
+      ],
+      "detected_events": []
+    }
+  ]
+}

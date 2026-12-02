@@ -1,0 +1,58 @@
+{
+  "video_id": "IMG_1596",
+  "method": "temporal_rule_based",
+  "all_events_are_review_required": true,
+  "settings": {
+    "min_held_frames": 5,
+    "min_unheld_frames": 5,
+    "bridge_unknown_frames": 2,
+    "max_transition_sec": 1.2,
+    "cooldown_sec": 0.6
+  },
+  "events": [],
+  "diagnostics": {
+    "object_001": {
+      "held_frame_counts": {},
+      "unknown_frames": 161,
+      "stable_held_runs": [],
+      "ignored_long_or_ambiguous_transitions": 0
+    },
+    "object_002": {
+      "held_frame_counts": {
+        "person_001": 13,
+        "person_003": 20
+      },
+      "unknown_frames": 128,
+      "stable_held_runs": [
+        {
+          "holder_id": "person_003",
+          "from_sec": 0.0,
+          "to_sec": 0.667,
+          "held_observations": 20
+        },
+        {
+          "holder_id": "person_001",
+          "from_sec": 2.233,
+          "to_sec": 2.633,
+          "held_observations": 13
+        }
+      ],
+      "ignored_long_or_ambiguous_transitions": 1
+    },
+    "object_003": {
+      "held_frame_counts": {
+        "person_002": 24
+      },
+      "unknown_frames": 137,
+      "stable_held_runs": [
+        {
+          "holder_id": "person_002",
+          "from_sec": 4.567,
+          "to_sec": 5.333,
+          "held_observations": 24
+        }
+      ],
+      "ignored_long_or_ambiguous_transitions": 0
+    }
+  }
+}

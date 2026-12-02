@@ -1,0 +1,56 @@
+{
+  "video_id": "IMG_1606",
+  "fps": 30.0,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 139,
+  "duration_sec": 4.633,
+  "model": "yolo11s.pt",
+  "tracker": "botsort.yaml",
+  "imgsz": 960,
+  "conf": 0.15,
+  "target_classes": [
+    0,
+    39,
+    41,
+    73
+  ],
+  "tracks": [
+    {
+      "track_id": "book_6",
+      "class_name": "book",
+      "first_frame": 58,
+      "last_frame": 106,
+      "frames_detected": 49,
+      "mean_confidence": 0.609,
+      "path_length_px": 164.3
+    },
+    {
+      "track_id": "person_1",
+      "class_name": "person",
+      "first_frame": 0,
+      "last_frame": 138,
+      "frames_detected": 139,
+      "mean_confidence": 0.933,
+      "path_length_px": 45.2
+    },
+    {
+      "track_id": "person_2",
+      "class_name": "person",
+      "first_frame": 0,
+      "last_frame": 138,
+      "frames_detected": 139,
+      "mean_confidence": 0.903,
+      "path_length_px": 326.3
+    },
+    {
+      "track_id": "person_7",
+      "class_name": "person",
+      "first_frame": 100,
+      "last_frame": 101,
+      "frames_detected": 2,
+      "mean_confidence": 0.326,
+      "path_length_px": 6.2
+    }
+  ]
+}

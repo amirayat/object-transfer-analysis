@@ -37,6 +37,12 @@ def gap_to_box(x, y, box):
     return math.hypot(max(x1 - x, 0., x - x2), max(y1 - y, 0., y - y2))
 
 
+def weighted_gap(wrist, obj_box, confidence_weight=0.0):
+    """Wrist-to-box gap, inflated for low-confidence keypoints (0 weight = raw gap)."""
+    conf = 1.0 if wrist["confidence"] is None else wrist["confidence"]
+    return gap_to_box(wrist["x"], wrist["y"], obj_box) * (1.0 + confidence_weight * (1.0 - conf))
+
+
 def assign_pose_to_people(people, result, min_iou=0.15):
     """Match independent pose results to person identities using one-to-one IoU."""
     if result.boxes is None or result.keypoints is None or len(result.boxes) == 0:
@@ -72,10 +78,10 @@ def assign_pose_to_people(people, result, min_iou=0.15):
     return out
 
 
-def estimate(obj_box, people, person_wrists, hand_gap_ratio=0.10,
-             min_wrist_conf=0.35, ambiguity_margin=0.25):
-    """Return a provisional spatial holder, or UNKNOWN if ambiguous/too far."""
-    candidates = []
+def person_gaps(obj_box, people, person_wrists, hand_gap_ratio=0.10,
+                min_wrist_conf=0.35, confidence_weight=0.0):
+    """Per-person nearest usable wrist, keyed by stable person ID."""
+    gaps = {}
     for p in people:
         stable_id = p["object_id"]
         height = float(p["bbox"]["y2"] - p["bbox"]["y1"])
@@ -84,11 +90,27 @@ def estimate(obj_box, people, person_wrists, hand_gap_ratio=0.10,
                   if w["confidence"] is None or w["confidence"] >= min_wrist_conf]
         if not wrists:
             continue
-        best = min(gap_to_box(w["x"], w["y"], obj_box) for w in wrists)
-        candidates.append({"person_id": stable_id,
-                           "wrist_gap_px": round(best, 2),
-                           "relative_gap": round(best / max_gap, 3)})
+        best = min(wrists, key=lambda w: weighted_gap(w, obj_box, confidence_weight))
+        raw_gap = gap_to_box(best["x"], best["y"], obj_box)
+        weighted = weighted_gap(best, obj_box, confidence_weight)
+        gaps[stable_id] = {"wrist_gap_px": round(raw_gap, 2),
+                           "relative_gap": round(weighted / max_gap, 3),
+                           "wrist_xy": (best["x"], best["y"])}
+    return gaps
+
+
+def ranked_candidates(gaps):
+    candidates = [{"person_id": pid, "wrist_gap_px": g["wrist_gap_px"],
+                   "relative_gap": g["relative_gap"]} for pid, g in gaps.items()]
     candidates.sort(key=lambda c: c["relative_gap"])
+    return candidates
+
+
+def estimate(obj_box, people, person_wrists, hand_gap_ratio=0.10,
+             min_wrist_conf=0.35, ambiguity_margin=0.25, confidence_weight=0.0):
+    """Return a provisional spatial holder, or UNKNOWN if ambiguous/too far."""
+    candidates = ranked_candidates(person_gaps(
+        obj_box, people, person_wrists, hand_gap_ratio, min_wrist_conf, confidence_weight))
 
     if not candidates:
         return None, "UNKNOWN", "no_visible_wrist", candidates
@@ -99,6 +121,139 @@ def estimate(obj_box, people, person_wrists, hand_gap_ratio=0.10,
             and candidates[1]["relative_gap"] - first["relative_gap"] < ambiguity_margin):
         return None, "UNKNOWN", "ambiguous_two_people", candidates
     return first["person_id"], "HELD", "wrist_proximity_only", candidates
+
+
+def motion_label(history, motion_px=12.0, consistency_ratio=0.5):
+    """Compare object and wrist displacement over a window of (frame, center, wrist) samples."""
+    if len(history) < 2:
+        return None
+    (_, c0, w0), (_, c1, w1) = history[0], history[-1]
+    obj_dx, obj_dy = c1[0] - c0[0], c1[1] - c0[1]
+    obj_disp = math.hypot(obj_dx, obj_dy)
+    if obj_disp < motion_px:
+        return "static"
+    residual = math.hypot(obj_dx - (w1[0] - w0[0]), obj_dy - (w1[1] - w0[1]))
+    return "carried" if residual <= consistency_ratio * obj_disp else "inconsistent"
+
+
+def box_center(box):
+    return ((box[0] + box[2]) / 2, (box[1] + box[3]) / 2)
+
+
+class EvidencePossession:
+    """Stateful possession for Config F1 (only used with --evidence-possession).
+
+    Acquisition needs either object motion that follows the wrist or sustained
+    proximity. Changing holder needs motion for the new candidate. The holder is
+    kept through ambiguous frames and short pose dropouts. None of this infers
+    contact from proximity alone.
+    """
+
+    def __init__(self, hand_gap_ratio=0.10, min_wrist_conf=0.35, ambiguity_margin=0.25,
+                 confidence_weight=1.0, motion_window=6, motion_px=12.0,
+                 consistency_ratio=0.5, acquire_frames=5, change_frames=3, grace_frames=5):
+        self.hand_gap_ratio = hand_gap_ratio
+        self.min_wrist_conf = min_wrist_conf
+        self.ambiguity_margin = ambiguity_margin
+        self.confidence_weight = confidence_weight
+        self.motion_window = motion_window
+        self.motion_px = motion_px
+        self.consistency_ratio = consistency_ratio
+        self.acquire_frames = acquire_frames
+        self.change_frames = change_frames
+        self.grace_frames = grace_frames
+        self.holder = {}
+        self.unobserved = {}
+        self.tracks = {}
+
+    def observe_missing(self, object_id):
+        """The object was not detected; drop its per-person near-run state."""
+        for key in [k for k in self.tracks if k[0] == object_id]:
+            del self.tracks[key]
+
+    def _advance_tracks(self, object_id, frame_index, center, gaps, near_ids):
+        for key in [k for k in self.tracks if k[0] == object_id and k[1] not in near_ids]:
+            del self.tracks[key]
+        for pid in near_ids:
+            key = (object_id, pid)
+            state = self.tracks.get(key)
+            if state is None or state["last"] != frame_index - 1:
+                state = {"last": frame_index, "streak": 0, "carry": 0, "motion": None, "hist": []}
+                self.tracks[key] = state
+            state["last"] = frame_index
+            state["streak"] += 1
+            state["hist"].append((frame_index, center, gaps[pid]["wrist_xy"]))
+            del state["hist"][:-(self.motion_window + 1)]
+            state["motion"] = motion_label(state["hist"], self.motion_px, self.consistency_ratio)
+            state["carry"] = state["carry"] + 1 if state["motion"] == "carried" else 0
+
+    def _occluded_carry(self, holder, object_id, center, people, gaps, near_ids):
+        """Keep a holder whose wrists dropped out, only while the object sits in their body box."""
+        if near_ids or holder in gaps or self.unobserved.get(object_id, 0) >= self.grace_frames:
+            return False
+        person = next((p for p in people if p["object_id"] == holder), None)
+        if person is None:
+            return False
+        b = person["bbox"]
+        return b["x1"] <= center[0] <= b["x2"] and b["y1"] <= center[1] <= b["y2"]
+
+    def update(self, frame_index, object_id, box, people, person_wrists):
+        """Return (holder_id, status, reason, candidates, evidence) for one visible object."""
+        gaps = person_gaps(box, people, person_wrists, self.hand_gap_ratio,
+                           self.min_wrist_conf, self.confidence_weight)
+        candidates = ranked_candidates(gaps)
+        near = [c for c in candidates if c["relative_gap"] <= 1.0]
+        near_ids = {c["person_id"] for c in near}
+        center = box_center(box)
+        self._advance_tracks(object_id, frame_index, center, gaps, near_ids)
+
+        previous = self.holder.get(object_id)
+        top = near[0] if near else None
+        top_state = self.tracks.get((object_id, top["person_id"])) if top else None
+        if previous in gaps:
+            self.unobserved[object_id] = 0
+
+        holder, status, reason = None, "UNKNOWN", None
+        if len(near) > 1 and near[1]["relative_gap"] - near[0]["relative_gap"] < self.ambiguity_margin:
+            holder, reason = previous, "ambiguous_two_people"
+        elif previous is not None and previous in near_ids:
+            if top["person_id"] == previous:
+                holder, status, reason = previous, "HELD", "holder_continuity"
+            elif top_state["carry"] >= self.change_frames:
+                holder, status, reason = top["person_id"], "HELD", "holder_change_confirmed"
+            else:
+                holder, status, reason = previous, "HELD", "holder_continuity_contested"
+        elif previous is not None and self._occluded_carry(previous, object_id, center, people,
+                                                          gaps, near_ids):
+            self.unobserved[object_id] = self.unobserved.get(object_id, 0) + 1
+            holder, status, reason = previous, "HELD", "temporary_occlusion_carry"
+        else:
+            if previous is None:
+                if top is None:
+                    reason = "no_visible_wrist" if not candidates else "wrists_not_near_object"
+                elif top_state["carry"] >= 1:
+                    holder, status, reason = top["person_id"], "HELD", "motion_consistent_acquire"
+                elif top_state["streak"] >= self.acquire_frames:
+                    holder, status, reason = top["person_id"], "HELD", "sustained_proximity_acquire"
+                else:
+                    reason = "acquisition_pending"
+            else:
+                if top is None:
+                    reason = "wrists_not_near_object"
+                elif top_state["carry"] >= self.change_frames:
+                    holder, status, reason = top["person_id"], "HELD", "holder_change_confirmed"
+                else:
+                    reason = "holder_change_pending"
+
+        if holder is None:
+            self.holder.pop(object_id, None)
+        else:
+            self.holder[object_id] = holder
+        evidence = {"motion": top_state["motion"] if top_state else None,
+                    "near_frames": top_state["streak"] if top_state else 0,
+                    "carry_frames": top_state["carry"] if top_state else 0,
+                    "unobserved_frames": self.unobserved.get(object_id, 0)}
+        return holder if status == "HELD" else None, status, reason, candidates, evidence
 
 
 def main():
@@ -119,6 +274,11 @@ def main():
                    help="Experimental: treat a stationary object outside person boxes, away from visible wrists, as UNHELD")
     p.add_argument("--unheld-min-frames", type=int, default=8)
     p.add_argument("--unheld-motion-px", type=float, default=12.0)
+    p.add_argument("--evidence-possession", action="store_true",
+                   help="Experimental Config F1: motion-consistency acquisition, holder continuity "
+                        "and short occlusion carry (stateful). Default off = Config A behaviour.")
+    p.add_argument("--wrist-conf-weight", type=float, default=1.0,
+                   help="Evidence mode only: inflate wrist gaps by (1 + w*(1-confidence))")
     args = p.parse_args()
 
     import cv2
@@ -195,14 +355,18 @@ def main():
     writer = cv2.VideoWriter(str(out_video), cv2.VideoWriter_fourcc(*"mp4v"),
                              fps, (width, height))
     if not writer.isOpened():
-        cap.release()
-        raise RuntimeError("Could not open output VideoWriter")
+        # The preview is for inspection only; JSONL results do not depend on it.
+        print(f"WARNING: could not open preview writer for {out_video}; skipping preview")
+        writer = None
 
     model = None
     if detected_people and detected_objects:
         from ultralytics import YOLO
         model = YOLO(args.pose_model)
     recent_centers = {}
+    evidence_tracker = (EvidencePossession(args.hand_gap_ratio, args.min_wrist_conf,
+                                           confidence_weight=args.wrist_conf_weight)
+                        if args.evidence_possession else None)
     count = 0
     try:
         with args.tracks.open("r", encoding="utf-8") as src, \
@@ -216,6 +380,11 @@ def main():
                     raise RuntimeError("Video ended before the tracking JSONL")
                 if tracked["frame_index"] != count:
                     raise ValueError(f"Expected frame {count}, got {tracked['frame_index']}")
+                ts = tracked.get("timestamp_sec")
+                if ts is not None and abs(ts - count / fps) > 0.5 / fps:
+                    raise ValueError(
+                        f"Tracking timestamp {ts:.3f}s does not match video frame time "
+                        f"{count / fps:.3f}s; tracks and video must be the same (proxy) stream")
                 people = [t for t in tracked["tracks"]
                           if t["class_name"] == "person" and t.get("object_id")]
                 objects = {t["object_id"]: t for t in tracked["tracks"]
@@ -241,6 +410,8 @@ def main():
                 records = []
                 for oid in sorted(object_ids):
                     if oid not in objects:
+                        if evidence_tracker is not None:
+                            evidence_tracker.observe_missing(oid)
                         records.append({"object_id": oid, "holder_id": None,
                                         "class_name": None,
                                         "status": "UNKNOWN", "confidence": None,
@@ -250,8 +421,13 @@ def main():
                         continue
                     obj = objects[oid]
                     box = xyxy(obj["bbox"])
-                    holder, status, reason, candidates = estimate(
-                        box, people, wrists, args.hand_gap_ratio, args.min_wrist_conf)
+                    evidence = None
+                    if evidence_tracker is not None:
+                        holder, status, reason, candidates, evidence = evidence_tracker.update(
+                            count, oid, box, people, wrists)
+                    else:
+                        holder, status, reason, candidates = estimate(
+                            box, people, wrists, args.hand_gap_ratio, args.min_wrist_conf)
                     center = ((box[0] + box[2]) / 2, (box[1] + box[3]) / 2)
                     history = recent_centers.setdefault(oid, [])
                     history.append((count, center))
@@ -272,6 +448,8 @@ def main():
                                     "status": status, "confidence": None,
                                     "object_detected": True,
                                     "reason": reason, "candidates": candidates})
+                    if evidence is not None:
+                        records[-1]["evidence"] = evidence
                     a,b,c,d = map(round, box)
                     cv2.rectangle(frame, (a,b), (c,d), (80,220,80), 2)
                     cv2.putText(frame, f"{oid}: {holder or 'UNKNOWN'} (provisional)",
@@ -287,14 +465,17 @@ def main():
                     "possessions": records,
                     "provisional": True
                 }) + "\n")
-                writer.write(frame)
+                if writer is not None:
+                    writer.write(frame)
                 count += 1
     finally:
         cap.release()
-        writer.release()
+        if writer is not None:
+            writer.release()
     print(f"Processed {count} frames")
     print(f"Saved proximity estimates: {out_jsonl}")
-    print(f"Saved annotated preview: {out_video}")
+    if writer is not None:
+        print(f"Saved annotated preview: {out_video}")
     print("CAUTION: HELD and optional UNHELD are only geometric hypotheses; review all events.")
 
 

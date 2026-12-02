@@ -1,0 +1,7 @@
+video_id,scenario,TP,FP,FN,mean_abs_midpoint_error_sec
+IMG_1589,simple_handover,1,0,0,0.650
+IMG_1593,chain_a_b_c,0,0,2,
+IMG_1597,two_objects,0,0,2,
+IMG_1601,put_down_pick_up,0,0,1,
+IMG_1603,no_transfer,0,0,0,
+IMG_1606,brief_occlusion,0,0,1,
