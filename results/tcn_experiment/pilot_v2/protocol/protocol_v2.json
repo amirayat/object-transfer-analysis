@@ -1,0 +1,214 @@
+{
+  "schema": "tcn-pilot-protocol-v2",
+  "frozen_before_training": true,
+  "parent": "pilot_v1 (results/tcn_experiment/pilot_v1)",
+  "change_from_v1": "inner validation recording selection only. The causal TCN architecture, DEFAULT_CONFIG, masked class-balanced loss, features, optimiser, early-stopping rule, final-model rule, thresholds and events are unchanged.",
+  "outer_evaluation": "leave-one-recording-out over the training-ready development recordings. A held-out recording is never used for training, inner validation or thresholds.",
+  "inner_validation_rule": "for the held-out recording, scan the other recordings in sorted cyclic order starting after it; choose the first with at least min_class_frames supervised HELD frames and at least min_class_frames supervised NOT_HELD frames",
+  "min_class_frames": 10,
+  "support_source": "supervised frames (weight > 0) per recording from the pilot_v1 dataset",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "dataset_manifest_sha256": "07801673fb368116624735210d322a7ad6a385c1ec864978b371b68d6081f0a4",
+  "recordings": [
+    "IMG_1586",
+    "IMG_1587",
+    "IMG_1591",
+    "IMG_1592",
+    "IMG_1594",
+    "IMG_1596",
+    "IMG_1600",
+    "IMG_1602",
+    "IMG_1604",
+    "IMG_1605"
+  ],
+  "supports": {
+    "IMG_1586": {
+      "positive": 12,
+      "negative": 11
+    },
+    "IMG_1587": {
+      "positive": 49,
+      "negative": 7
+    },
+    "IMG_1591": {
+      "positive": 77,
+      "negative": 80
+    },
+    "IMG_1592": {
+      "positive": 48,
+      "negative": 118
+    },
+    "IMG_1594": {
+      "positive": 108,
+      "negative": 252
+    },
+    "IMG_1596": {
+      "positive": 87,
+      "negative": 192
+    },
+    "IMG_1600": {
+      "positive": 16,
+      "negative": 43
+    },
+    "IMG_1602": {
+      "positive": 0,
+      "negative": 1782
+    },
+    "IMG_1604": {
+      "positive": 33,
+      "negative": 14
+    },
+    "IMG_1605": {
+      "positive": 11,
+      "negative": 22
+    }
+  },
+  "folds": [
+    {
+      "held_out": "IMG_1586",
+      "inner_validation": "IMG_1591",
+      "train": [
+        "IMG_1587",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1587",
+      "inner_validation": "IMG_1591",
+      "train": [
+        "IMG_1586",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1591",
+      "inner_validation": "IMG_1592",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1592",
+      "inner_validation": "IMG_1594",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1594",
+      "inner_validation": "IMG_1596",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1596",
+      "inner_validation": "IMG_1600",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1600",
+      "inner_validation": "IMG_1604",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1602",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1602",
+      "inner_validation": "IMG_1604",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1605"
+      ]
+    },
+    {
+      "held_out": "IMG_1604",
+      "inner_validation": "IMG_1605",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602"
+      ]
+    },
+    {
+      "held_out": "IMG_1605",
+      "inner_validation": "IMG_1586",
+      "train": [
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604"
+      ]
+    }
+  ]
+}

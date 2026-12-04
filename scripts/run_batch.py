@@ -46,6 +46,11 @@ def main():
     p.add_argument('--infer-unheld', action='store_true', help='Experimental provisional PUT_DOWN/PICKUP cue')
     p.add_argument('--evidence-possession', action='store_true',
                    help='Experimental Config F1 possession (motion consistency, holder continuity)')
+    p.add_argument('--possession-mode', choices=['rules', 'tcn', 'hybrid'], default='rules',
+                   help='rules = Config A geometric possession (default). tcn/hybrid = learned possession; '
+                        'requires --tcn-checkpoint and has no fallback to rules')
+    p.add_argument('--tcn-checkpoint', type=Path, default=None,
+                   help='Trained possession TCN checkpoint (.pt) for tcn/hybrid modes')
     p.add_argument('--stitch-max-gap-frames', type=int, default=0,
                    help='Automatic same-class object-ID stitching; 0 disables it (default)')
     p.add_argument('--force', action='store_true', help='Rerun and overwrite stage outputs')
@@ -57,6 +62,10 @@ def main():
         p.error('Manifest missing. First run python src/dataset/prepare_dataset.py')
     if args.limit < 0 or args.max_frames < 0:
         p.error('--limit and --max-frames must be >= 0')
+    if args.possession_mode != 'rules':
+        if args.tcn_checkpoint is None or not args.tcn_checkpoint.is_file():
+            p.error(f'--possession-mode {args.possession_mode} needs an existing --tcn-checkpoint; '
+                    'no fallback to rules is performed')
     with args.manifest.open(newline='', encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
     if args.split != 'all':
@@ -125,11 +134,18 @@ def main():
             pose_cmd += ['--infer-unheld']
         if args.evidence_possession:
             pose_cmd += ['--evidence-possession']
-        commands += [
-            ('possession', pose_cmd, possession),
-            ('events', [python, 'src/transfer/detect_transfer.py', '--input', str(possession),
+        learned_cmds = []
+        events_source = possession
+        if args.possession_mode != 'rules':
+            events_source = interaction / f'{video_id}_possession_{args.possession_mode}.jsonl'
+            learned_cmds = [('learned_possession', [python, 'src/interaction/learned_possession.py',
+                             '--entities', str(pose_tracks), '--possession', str(possession),
+                             '--mode', args.possession_mode, '--checkpoint', str(args.tcn_checkpoint),
+                             '--output', str(events_source)], events_source)]
+        commands += [('possession', pose_cmd, possession), *learned_cmds,
+            ('events', [python, 'src/transfer/detect_transfer.py', '--input', str(events_source),
                         '--output-dir', str(transfer)], event_json),
-            ('history', [python, 'src/history/build_history.py', '--possession', str(possession),
+            ('history', [python, 'src/history/build_history.py', '--possession', str(events_source),
                          '--events', str(event_json), '--output', str(history_json)], history_json),
         ]
         try:

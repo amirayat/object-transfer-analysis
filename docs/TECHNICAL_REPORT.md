@@ -144,12 +144,13 @@ All six clips completed without errors (`results/test_frozen_v1.log`).
 
 - Improve possession coverage: detect the object more often, and use per-frame hand-to-object geometry instead of wrist proximity alone.
 - Model PICKUP and PUT_DOWN explicitly from UNKNOWN-tolerant transitions, and validate on more put-down clips.
-- Verify identity with per-video identity maps, and add strict identity-aware evaluation.
+- Verify identity with per-video identity maps, and add strict identity-aware evaluation. Identity decisions are recorded for the 11 development clips by one reviewer; they are not independently verified and have not been applied to the held-out clips.
 - Evaluate stitching on clips with verified ID switches before enabling it.
+- Learned possession: the TCN and hybrid pilots (see [TCN_EXPERIMENT.md](TCN_EXPERIMENT.md)) did not improve event F1 over rules on the development scope. Next steps would be more verified positive examples for the weak recordings, such as IMG_1600, and a held-out evaluation of the learned modes, which has not been run.
 
 ## 10. Conclusion
 
-The pipeline runs end to end on all 17 clips and reproduces the historical development baseline. It produces precise but low-recall HANDOVER events. On the held-out test set it found one of seven ground-truth events, with no false positives. The system does not yet detect PICKUP or PUT_DOWN reliably, and identity correctness is unverified. These results are reported as they were measured.
+The pipeline runs end to end on all 17 clips and reproduces the historical development baseline. It produces precise but low-recall HANDOVER events. On the held-out test set it found one of seven ground-truth events, with no false positives. The system does not yet detect PICKUP or PUT_DOWN reliably, and identity correctness is unverified. A learned possession estimator (TCN) and a hybrid mode were trained on development recordings only; neither improved event F1 over the rules baseline (0.571 vs 0.421 and 0.500 on the same 10-recording scope). These results are reported as they were measured.
 
 ## Appendix: reproduction
 

@@ -100,12 +100,33 @@ Per clip: IMG_1589 (simple handover) matched one HANDOVER. IMG_1603 (no transfer
 
 The test set is not clean. IMG_1606 was reviewed by a team member and its ground truth was revised after that review (see the provenance document). Identity correctness was not verified on any test clip, so no identity accuracy is reported.
 
+### Learned possession (development only, out-of-fold)
+
+These are the only learned-mode results. They come from leave-one-recording-out predictions on the 10 development recordings with usable supervision. IMG_1599 is excluded because it has no object track. The rules row uses the same 10 recordings and 15 GT events, so it is **not** the 0.545 figure above, which covers all 11 recordings and 16 events.
+
+| Mode | TP | FN | Event precision | Event recall | Event F1 |
+|---|---|---|---|---|---|
+| A: Rules | 6 | 9 | 1.000 | 0.400 | 0.571 |
+| B1: TCN v1 (one run) | 4 | 11 | 1.000 | 0.267 | 0.421 |
+| B2: TCN v2 (5 seeds) | 3.8 ± 0.45 | 11.2 ± 0.45 | 1.000 | 0.253 ± 0.030 | 0.404 ± 0.039 |
+| C1: Hybrid v1 (one run) | 5 | 10 | 1.000 | 0.333 | 0.500 |
+| C2: Hybrid v2 (5 seeds) | 4.8 ± 0.45 | 10.2 ± 0.45 | 1.000 | 0.320 ± 0.030 | 0.484 ± 0.035 |
+
+The TCN does not improve event F1 over the rules baseline. The differences are small and come from very few events, so they should not be read as evidence that one mode is better. Possession-level results and per-recording tables are in [docs/TCN_EXPERIMENT.md](docs/TCN_EXPERIMENT.md).
+
+**Comparison dashboard.** The interactive comparison of Rules, TCN v1, TCN v2, Hybrid v1 and Hybrid v2 uses only the out-of-fold outputs. Launch it with:
+
+```
+.venv/bin/streamlit run src/dashboard/comparison_app.py
+```
+
 ## Limitations
 
 - **Recall is low.** Only `HANDOVER` events are produced. No `PICKUP` or `PUT_DOWN` events are found, in any configuration tested. Possession is mostly `UNKNOWN` because the object is often not detected.
-- **Identity is not verified.** No per-video identity maps exist. Event matching checks type and time only, not who handed the object to whom.
+- **Identity.** Person and object mappings for the 11 development recordings were confirmed by one reviewer in `data/verified_annotations/`. The proposed map file (`config/identity_verification/dev_identity_map.json`) is still marked unconfirmed. Identity was not verified on the held-out clips, so the held-out results do not report identity accuracy. Event matching for the frozen Config A result checks type and time only.
 - **Ground-truth revisions.** `IMG_1587`, `IMG_1591` and `IMG_1606` were revised by human review. `IMG_1606` was revised after a team member viewed a held-out test clip, so the test set is not fully held out. See the provenance document.
 - **Confidence scores are heuristic,** not calibrated probabilities.
+- **Learned possession did not improve event F1.** Two development pilots were trained (`pilot_v1`, `pilot_v2`, five seeds for v2). Their out-of-fold event F1 is below the rules baseline. `--possession-mode tcn` and `hybrid` require a checkpoint and stop with an error without one. Default `rules` is unchanged. Held-out videos were not evaluated with learned modes. See [docs/TCN_EXPERIMENT.md](docs/TCN_EXPERIMENT.md).
 - **Preview videos** are not written for some clips (mpeg4 encoder failures). The JSON outputs do not depend on them.
 
 ## Repository layout

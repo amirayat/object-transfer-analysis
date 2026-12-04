@@ -1,0 +1,1196 @@
+{
+  "cross_checks_passed": 143,
+  "cross_checks_total": 143,
+  "event_sets": [
+    "protected_gt",
+    "verified_v2"
+  ],
+  "groups": {
+    "rules": {
+      "FN": {
+        "mean": 10,
+        "sd": null
+      },
+      "FP": {
+        "mean": 0,
+        "sd": null
+      },
+      "TP": {
+        "mean": 6,
+        "sd": null
+      },
+      "event_f1": {
+        "mean": 0.545,
+        "sd": null
+      },
+      "runs": 1
+    },
+    "v1_hybrid": {
+      "FN": {
+        "mean": 10,
+        "sd": null
+      },
+      "FP": {
+        "mean": 0,
+        "sd": null
+      },
+      "TP": {
+        "mean": 5,
+        "sd": null
+      },
+      "event_f1": {
+        "mean": 0.5,
+        "sd": null
+      },
+      "runs": 1
+    },
+    "v1_tcn": {
+      "FN": {
+        "mean": 11,
+        "sd": null
+      },
+      "FP": {
+        "mean": 0,
+        "sd": null
+      },
+      "TP": {
+        "mean": 4,
+        "sd": null
+      },
+      "event_f1": {
+        "mean": 0.421,
+        "sd": null
+      },
+      "runs": 1
+    },
+    "v2_hybrid": {
+      "FN": {
+        "mean": 10.2,
+        "sd": 0.447
+      },
+      "FP": {
+        "mean": 0,
+        "sd": 0.0
+      },
+      "TP": {
+        "mean": 4.8,
+        "sd": 0.447
+      },
+      "event_f1": {
+        "mean": 0.484,
+        "sd": 0.035
+      },
+      "runs": 5
+    },
+    "v2_tcn": {
+      "FN": {
+        "mean": 11.2,
+        "sd": 0.447
+      },
+      "FP": {
+        "mean": 0,
+        "sd": 0.0
+      },
+      "TP": {
+        "mean": 3.8,
+        "sd": 0.447
+      },
+      "event_f1": {
+        "mean": 0.404,
+        "sd": 0.039
+      },
+      "runs": 5
+    }
+  },
+  "replay_verified_runs": 13,
+  "runs": [
+    {
+      "candidate_outcomes": {
+        "accepted": 6,
+        "same_holder_resumed": 5
+      },
+      "f1": 0.5454545454545454,
+      "family": "rules",
+      "group": "rules",
+      "mode": "rules",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1599": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.375,
+      "run_label": "rules",
+      "seed": null,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 6
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1599",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.42105263157894735,
+      "family": "v1",
+      "group": "v1_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v1_tcn",
+      "seed": null,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 5,
+        "same_holder_resumed": 3
+      },
+      "f1": 0.5,
+      "family": "v1",
+      "group": "v1_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "run_label": "v1_hybrid",
+      "seed": null,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 5
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.42105263157894735,
+      "family": "v2",
+      "group": "v2_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v2_tcn_s0",
+      "seed": 0,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 5,
+        "same_holder_resumed": 3
+      },
+      "f1": 0.5,
+      "family": "v2",
+      "group": "v2_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "run_label": "v2_hybrid_s0",
+      "seed": 0,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 5
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.42105263157894735,
+      "family": "v2",
+      "group": "v2_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v2_tcn_s1",
+      "seed": 1,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 3
+      },
+      "f1": 0.42105263157894735,
+      "family": "v2",
+      "group": "v2_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v2_hybrid_s1",
+      "seed": 1,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.42105263157894735,
+      "family": "v2",
+      "group": "v2_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v2_tcn_s2",
+      "seed": 2,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 5,
+        "same_holder_resumed": 3
+      },
+      "f1": 0.5,
+      "family": "v2",
+      "group": "v2_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 2
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "run_label": "v2_hybrid_s2",
+      "seed": 2,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 5
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 3,
+        "gap_out_of_range": 1,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.3333333333333333,
+      "family": "v2",
+      "group": "v2_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.2,
+      "run_label": "v2_tcn_s3",
+      "seed": 3,
+      "totals_protected_gt": {
+        "FN": 12,
+        "FP": 0,
+        "TP": 3
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 5,
+        "same_holder_resumed": 2
+      },
+      "f1": 0.5,
+      "family": "v2",
+      "group": "v2_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "run_label": "v2_hybrid_s3",
+      "seed": 3,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 5
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 4,
+        "same_holder_resumed": 1
+      },
+      "f1": 0.42105263157894735,
+      "family": "v2",
+      "group": "v2_tcn",
+      "mode": "tcn",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.26666666666666666,
+      "run_label": "v2_tcn_s4",
+      "seed": 4,
+      "totals_protected_gt": {
+        "FN": 11,
+        "FP": 0,
+        "TP": 4
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    },
+    {
+      "candidate_outcomes": {
+        "accepted": 5,
+        "same_holder_resumed": 3
+      },
+      "f1": 0.5,
+      "family": "v2",
+      "group": "v2_hybrid",
+      "mode": "hybrid",
+      "per_video": {
+        "IMG_1586": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1587": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1591": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1592": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1594": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1596": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 1
+        },
+        "IMG_1600": {
+          "FN": 1,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1602": {
+          "FN": 0,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1604": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        },
+        "IMG_1605": {
+          "FN": 2,
+          "FP": 0,
+          "TP": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "run_label": "v2_hybrid_s4",
+      "seed": 4,
+      "totals_protected_gt": {
+        "FN": 10,
+        "FP": 0,
+        "TP": 5
+      },
+      "videos": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ]
+    }
+  ],
+  "tolerance_sec": 1.0,
+  "unknown_share_threshold": 0.5
+}

@@ -4,6 +4,13 @@
   const DATA = window.DEMO_DATA;
   const SVG_NS = 'http://www.w3.org/2000/svg';
   const SPLIT_LABEL = { development: 'Development', held_out: 'Held-out' };
+  const MODE_LABEL = {
+    rules: 'A: Rules (geometric)',
+    tcn_v1: 'B1: TCN v1 (learned)',
+    tcn_v2: 'B2: TCN v2 (learned)',
+    hybrid_v1: 'C1: Hybrid v1',
+    hybrid_v2: 'C2: Hybrid v2',
+  };
   const $ = (id) => document.getElementById(id);
 
   function el(tag, props, children) {
@@ -25,6 +32,12 @@
   }
 
   const num = (x, digits = 3) => (x === null || x === undefined ? 'n/a' : Number(x).toFixed(digits));
+  // Plain numbers are formatted directly. {mean, std} objects (v2 seed statistics) become "mean ± std".
+  const fmtStat = (value, digits = 3) => {
+    if (value === null || value === undefined) return 'n/a';
+    if (typeof value === 'object') return `${num(value.mean, digits)} ± ${num(value.std, digits)}`;
+    return Number.isInteger(value) ? String(value) : num(value, digits);
+  };
   const sec = (x) => `${Number(x).toFixed(2)} s`;
 
   function renderSummary() {
@@ -256,6 +269,50 @@
     );
   }
 
+  function renderModeSelector() {
+    const modes = DATA.possession_modes;
+    const select = $('poss-mode');
+    select.replaceChildren(...Object.entries(MODE_LABEL).map(([key, label]) => {
+      const option = el('option', { value: key, text: modes[key].available ? label : `${label} (unavailable)` });
+      option.disabled = !modes[key].available;
+      return option;
+    }));
+    select.value = 'rules';
+    const reasons = [...new Set(Object.keys(MODE_LABEL)
+      .filter((key) => !modes[key].available)
+      .map((key) => modes[key].reason))];
+    $('mode-note').textContent = reasons.join(' ');
+  }
+
+  function renderLearnedEvaluation() {
+    const learned = DATA.learned_evaluation;
+    $('oof-protocol').textContent = `${learned.protocol} ${learned.statistics}`;
+    const headers = [
+      'Mode', 'HELD precision', 'HELD recall', 'HELD F1', 'NOT_HELD F1', 'UNKNOWN predictions',
+      'Event TP', 'Event FP', 'Event FN', 'Event precision', 'Event recall', 'Event F1', 'Midpoint error (s)',
+    ];
+    const rows = learned.rows.map((row) => {
+      const p = row.possession;
+      const e = row.events;
+      return [
+        MODE_LABEL[row.mode],
+        fmtStat(p.precision_HELD),
+        fmtStat(p.recall_HELD),
+        fmtStat(p.F1_HELD),
+        fmtStat(p.F1_NOT_HELD),
+        fmtStat(p.UNKNOWN_predictions, 1),
+        fmtStat(e.TP, 1),
+        fmtStat(e.FP, 1),
+        fmtStat(e.FN, 1),
+        fmtStat(e.precision),
+        fmtStat(e.recall),
+        fmtStat(e.f1),
+        fmtStat(e.mean_abs_midpoint_error_sec),
+      ];
+    });
+    $('oof-table').replaceChildren(dataTable(headers, rows));
+  }
+
   function route() {
     const id = decodeURIComponent(location.hash.replace(/^#/, ''));
     const clip = DATA.clips.find((c) => c.video_id === id);
@@ -270,6 +327,8 @@
   $('config').textContent = DATA.config;
   $('settings').textContent = JSON.stringify(DATA.settings);
   renderSummary();
+  renderLearnedEvaluation();
+  renderModeSelector();
   renderFilters();
   renderTable();
   window.addEventListener('hashchange', route);

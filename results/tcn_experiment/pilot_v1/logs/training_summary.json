@@ -1,0 +1,362 @@
+{
+  "schema": "tcn-pilot-training-v1",
+  "seed": 0,
+  "config": {
+    "channels": 32,
+    "kernel_size": 3,
+    "dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "max_epochs": 300,
+    "patience": 25,
+    "min_delta": 0.0001
+  },
+  "recordings": [
+    "IMG_1586",
+    "IMG_1587",
+    "IMG_1591",
+    "IMG_1592",
+    "IMG_1594",
+    "IMG_1596",
+    "IMG_1600",
+    "IMG_1602",
+    "IMG_1604",
+    "IMG_1605"
+  ],
+  "dataset_manifest_sha256": "07801673fb368116624735210d322a7ad6a385c1ec864978b371b68d6081f0a4",
+  "folds": [
+    {
+      "fold": "fold_IMG_1586",
+      "held_out": "IMG_1586",
+      "inner_validation": "IMG_1587",
+      "train": [
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1586.pt",
+      "checkpoint_sha256": "e3d716a9ae5338826e975baa325b872ad35d1967aaf50d20b4dfc4256455d941",
+      "epochs_run": 35,
+      "best_epoch": 10,
+      "best_val_loss": 0.5327807664871216,
+      "early_stopped": true,
+      "runtime_sec": 1.262,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 380,
+        "negative": 2503
+      },
+      "validation_support": {
+        "positive": 49,
+        "negative": 7
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1587",
+      "held_out": "IMG_1587",
+      "inner_validation": "IMG_1591",
+      "train": [
+        "IMG_1586",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1587.pt",
+      "checkpoint_sha256": "12f7147688d1146e3443c813523c28bdafd261452db22549249311ee39609b16",
+      "epochs_run": 35,
+      "best_epoch": 10,
+      "best_val_loss": 0.1747560352087021,
+      "early_stopped": true,
+      "runtime_sec": 1.149,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 315,
+        "negative": 2434
+      },
+      "validation_support": {
+        "positive": 77,
+        "negative": 80
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1591",
+      "held_out": "IMG_1591",
+      "inner_validation": "IMG_1592",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1591.pt",
+      "checkpoint_sha256": "184b871b37503379137325865beabb2116c838495e9033e7fb3bcfd07b63f8cd",
+      "epochs_run": 123,
+      "best_epoch": 98,
+      "best_val_loss": 0.013603541068732738,
+      "early_stopped": true,
+      "runtime_sec": 3.538,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 316,
+        "negative": 2323
+      },
+      "validation_support": {
+        "positive": 48,
+        "negative": 118
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1592",
+      "held_out": "IMG_1592",
+      "inner_validation": "IMG_1594",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1592.pt",
+      "checkpoint_sha256": "7aebb93d60c0af2460fcacea12cb1a1ef82c3f168e57c1cbd5be7a9f5b3c5735",
+      "epochs_run": 134,
+      "best_epoch": 109,
+      "best_val_loss": 0.0032445411197841167,
+      "early_stopped": true,
+      "runtime_sec": 4.022,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 285,
+        "negative": 2151
+      },
+      "validation_support": {
+        "positive": 108,
+        "negative": 252
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1594",
+      "held_out": "IMG_1594",
+      "inner_validation": "IMG_1596",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1594.pt",
+      "checkpoint_sha256": "c41880b6ff53d1edf9c141d703d8d56cfa7aed344f0b3e95185402e0ec43b1e4",
+      "epochs_run": 82,
+      "best_epoch": 57,
+      "best_val_loss": 0.05918299779295921,
+      "early_stopped": true,
+      "runtime_sec": 2.713,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 246,
+        "negative": 2077
+      },
+      "validation_support": {
+        "positive": 87,
+        "negative": 192
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1596",
+      "held_out": "IMG_1596",
+      "inner_validation": "IMG_1600",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1596.pt",
+      "checkpoint_sha256": "905467073c5deb16b127820a70cc7c55278266b3a53b74f0052a8d462312d7cf",
+      "epochs_run": 48,
+      "best_epoch": 23,
+      "best_val_loss": 0.23022760450839996,
+      "early_stopped": true,
+      "runtime_sec": 1.599,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 338,
+        "negative": 2286
+      },
+      "validation_support": {
+        "positive": 16,
+        "negative": 43
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1600",
+      "held_out": "IMG_1600",
+      "inner_validation": "IMG_1602",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1600.pt",
+      "checkpoint_sha256": "e73246363e43de54c441171944553ccfd5094cabf68a4f0cdb07dba89ba094af",
+      "epochs_run": 70,
+      "best_epoch": 45,
+      "best_val_loss": 0.0005072695785202086,
+      "early_stopped": true,
+      "runtime_sec": 2.248,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 425,
+        "negative": 696
+      },
+      "validation_support": {
+        "positive": 0,
+        "negative": 1782
+      },
+      "validation_single_class": true
+    },
+    {
+      "fold": "fold_IMG_1602",
+      "held_out": "IMG_1602",
+      "inner_validation": "IMG_1604",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1605"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1602.pt",
+      "checkpoint_sha256": "124be09c1e8725b7eb06eba484e0d9ff4be7c9c314c86f833ef2c69a182380d0",
+      "epochs_run": 55,
+      "best_epoch": 30,
+      "best_val_loss": 0.2263927310705185,
+      "early_stopped": true,
+      "runtime_sec": 1.602,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 408,
+        "negative": 725
+      },
+      "validation_support": {
+        "positive": 33,
+        "negative": 14
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1604",
+      "held_out": "IMG_1604",
+      "inner_validation": "IMG_1605",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1604.pt",
+      "checkpoint_sha256": "1b357c8637ace299925bc049aa3efe666cadff12442d2ba85682ce1ff9986660",
+      "epochs_run": 45,
+      "best_epoch": 20,
+      "best_val_loss": 0.3628710210323334,
+      "early_stopped": true,
+      "runtime_sec": 1.39,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 397,
+        "negative": 2485
+      },
+      "validation_support": {
+        "positive": 11,
+        "negative": 22
+      },
+      "validation_single_class": false
+    },
+    {
+      "fold": "fold_IMG_1605",
+      "held_out": "IMG_1605",
+      "inner_validation": "IMG_1586",
+      "train": [
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604"
+      ],
+      "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/fold_IMG_1605.pt",
+      "checkpoint_sha256": "3dede34fbc66d1e40e0eb90695522818dad1b063fd2cfee6204a45a7121ccc74",
+      "epochs_run": 83,
+      "best_epoch": 58,
+      "best_val_loss": 0.00032750569516792893,
+      "early_stopped": true,
+      "runtime_sec": 2.732,
+      "parameter_count": 23233,
+      "train_support": {
+        "positive": 418,
+        "negative": 2488
+      },
+      "validation_support": {
+        "positive": 12,
+        "negative": 11
+      },
+      "validation_single_class": false
+    }
+  ],
+  "final_model": {
+    "checkpoint": "results/tcn_experiment/pilot_v1/checkpoints/final_all_dev.pt",
+    "checkpoint_sha256": "4585a7ab8945a5b747917124ac34de2f3cb4889a435bc24a394d0b5c4a9c262b",
+    "fixed_epochs": 37,
+    "runtime_sec": 1.409,
+    "parameter_count": 23233
+  },
+  "total_training_runtime_sec": 23.664
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Development identity review</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 24px; max-width: 1200px; }
+img { width: 100%; border: 1px solid #ccc; }
+table { border-collapse: collapse; margin: 8px 0 20px; }
+td, th { border: 1px solid #bbb; padding: 4px 10px; text-align: left; }
+section { border-top: 2px solid #333; padding-top: 12px; margin-top: 24px; }
+.status { font-weight: bold; color: #a00; }
+</style></head>
+<body>
+<h1>Development identity review</h1>
+<p class="status">Status: NOT CONFIRMED: assistant-proposed mapping, awaiting human review</p>
+<p>Source: <code>config/identity_verification/dev_identity_map.json</code>.
+Sheets show evenly spaced frames with tracker boxes (persons blue, objects yellow) and
+wrist points (red). Only the 11 development recordings are included.</p>
+
+<section>
+  <h2>IMG_1586</h2>
+  <p>Initial holder A on the right; receiver B on the left.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1586_sheet.jpg" alt="contact sheet for IMG_1586">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_002</td></tr><tr><td>person_B</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_3</td><td>0 to 116</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1587</h2>
+  <p>GT timeline and notes say B (right, white T-shirt) holds first; GT person description says A is the initial holder. Timeline followed. Book is untracked 0-70 frames (GT B HELD 0-2.6 s), so those frames are masked.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1587_sheet.jpg" alt="contact sheet for IMG_1587">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_001</td></tr><tr><td>person_B</td><td>person_002</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_4</td><td>71 to 150</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1591</h2>
+  <p>Fragment identity of book_5 and book_9 with book_4 is tentative (same blue-cover book assumed). Frames 92-137 and 148-170 are untracked and masked.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1591_sheet.jpg" alt="contact sheet for IMG_1591">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_002</td></tr><tr><td>person_B</td><td>person_003</td></tr><tr><td>person_C</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_4</td><td>0 to 91</td></tr><tr><td>object_A</td><td>object_002</td><td>book_5</td><td>138 to 147</td></tr><tr><td>object_A</td><td>object_003</td><td>book_9</td><td>171 to 178</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1592</h2>
+  <p>Fragment identity is tentative. object_003 changes class from book to cup inside the fragment (tracker label noise).</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1592_sheet.jpg" alt="contact sheet for IMG_1592">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_003</td></tr><tr><td>person_B</td><td>person_002</td></tr><tr><td>person_C</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_4</td><td>0 to 36</td></tr><tr><td>object_A</td><td>object_002</td><td>book_7</td><td>105 to 108</td></tr><tr><td>object_A</td><td>object_003</td><td>book_14 + cup_14</td><td>122 to 157</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1594</h2>
+  <p>object_002 changes class mid-clip (book, cup, bottle), and the tracker merge is the tracker&#x27;s own. The book is untracked at frames 171-233 while person_C holds (GT HELD 6.1-7.7 s), so those frames are masked. object_C (black bottle) has no GT intervals, so it is masked, never negative. object_D (black book) is not tracked.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1594_sheet.jpg" alt="contact sheet for IMG_1594">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_003</td></tr><tr><td>person_B</td><td>person_001</td></tr><tr><td>person_C</td><td>person_002</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_B</td><td>object_002</td><td>book_14 + cup_14 + bottle_14</td><td>18 to 170</td></tr><tr><td>object_C</td><td>object_001</td><td>bottle_4</td><td>0 to 233</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1596</h2>
+  <p>Contact sheet shows the same blue-cover book passing C (right) to B (middle) to A (left), so book_5 and book_14 are mapped to object_B. The black book (object_D) is a separate object and is not tracked. object_C has no GT intervals, so it is masked.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1596_sheet.jpg" alt="contact sheet for IMG_1596">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_002</td></tr><tr><td>person_B</td><td>person_001</td></tr><tr><td>person_C</td><td>person_003</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_B</td><td>object_002</td><td>book_5</td><td>0 to 79</td></tr><tr><td>object_B</td><td>object_003</td><td>book_14</td><td>96 to 160</td></tr><tr><td>object_C</td><td>object_001</td><td>bottle_4</td><td>0 to 160</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1599</h2>
+  <p>The book is never tracked, so no fragments exist and no labels can be attached. Visual pickup appears near 1.2-1.4 s while GT HELD starts at 0.9 s.</p>
+  <p>Training eligible: <strong>no</strong></p>
+  <img src="sheets/IMG_1599_sheet.jpg" alt="contact sheet for IMG_1599">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr></table>
+</section>
+<section>
+  <h2>IMG_1600</h2>
+  <p>book_2 has gaps inside 0-61. The GT HELD period (2.3-3.8 s) is covered only partly by book_5.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1600_sheet.jpg" alt="contact sheet for IMG_1600">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_2</td><td>0 to 61</td></tr><tr><td>object_A</td><td>object_002</td><td>book_5</td><td>91 to 112</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1602</h2>
+  <p>Two books are tracked. Assignment between object_A and object_B is not verified. Every GT interval is UNHELD, so both labels are NOT_HELD and the assignment does not change any label.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1602_sheet.jpg" alt="contact sheet for IMG_1602">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_003</td></tr><tr><td>person_B</td><td>person_001</td></tr><tr><td>person_C</td><td>person_002</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_002</td><td>book_5</td><td>0 to end</td></tr><tr><td>object_B</td><td>object_003</td><td>book_6</td><td>0 to end</td></tr><tr><td>object_C</td><td>object_001</td><td>bottle_4</td><td>0 to end</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1604</h2>
+  <p>Corrected from frames: C (right, hoodie) initial, B (middle) intermediate, A (left) final. Tracked fragments are short, so most GT HELD frames are masked.</p>
+  <p>Training eligible: <strong>yes</strong></p>
+  <img src="sheets/IMG_1604_sheet.jpg" alt="contact sheet for IMG_1604">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_003</td></tr><tr><td>person_B</td><td>person_002</td></tr><tr><td>person_C</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_4</td><td>13 to 17</td></tr><tr><td>object_A</td><td>object_002</td><td>book_7</td><td>103 to 107</td></tr><tr><td>object_A</td><td>object_003</td><td>book_8</td><td>125 to 148</td></tr></table>
+</section>
+<section>
+  <h2>IMG_1605</h2>
+  <p>Excluded from training. GT is internally inconsistent: the HANDOVER event list (1.3-1.9 s and 4.1-5.1 s) does not match the holder timeline (A 0-1.3, C 1.8-3.3, B 3.6-4.5 s), the notes say A hands to C while the event list says A to B, and the clip is ~4.5 s long while the last event ends at 5.1 s.</p>
+  <p>Training eligible: <strong>no</strong></p>
+  <img src="sheets/IMG_1605_sheet.jpg" alt="contact sheet for IMG_1605">
+  <table><caption>Person mapping</caption>
+    <tr><th>GT person</th><th>Tracker person</th></tr><tr><td>person_A</td><td>person_002</td></tr><tr><td>person_B</td><td>person_003</td></tr><tr><td>person_C</td><td>person_001</td></tr></table>
+  <table><caption>Object fragments (inclusive frames, 30 fps)</caption>
+    <tr><th>GT object</th><th>Tracker object</th><th>Source track</th><th>Frames</th></tr><tr><td>object_A</td><td>object_001</td><td>book_4</td><td>0 to 7</td></tr><tr><td>object_A</td><td>object_002</td><td>book_5</td><td>24 to 26</td></tr><tr><td>object_A</td><td>object_003</td><td>book_8</td><td>41 to 70</td></tr></table>
+</section>
+</body></html>

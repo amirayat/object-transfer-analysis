@@ -2,6 +2,408 @@
 window.DEMO_DATA = {
   "config": "Config A (frozen)",
   "match_tolerance_sec": 1.0,
+  "possession_modes": {
+    "rules": {
+      "available": true,
+      "reason": "Original geometric estimator (Config A)."
+    },
+    "tcn_v1": {
+      "available": false,
+      "reason": "Learned possession outputs are out-of-fold and exist only for the development recordings. They are shown in the Streamlit comparison dashboard (src/dashboard/comparison_app.py). This static page shows the aggregated out-of-fold table instead of per-clip learned timelines."
+    },
+    "tcn_v2": {
+      "available": false,
+      "reason": "Learned possession outputs are out-of-fold and exist only for the development recordings. They are shown in the Streamlit comparison dashboard (src/dashboard/comparison_app.py). This static page shows the aggregated out-of-fold table instead of per-clip learned timelines."
+    },
+    "hybrid_v1": {
+      "available": false,
+      "reason": "Learned possession outputs are out-of-fold and exist only for the development recordings. They are shown in the Streamlit comparison dashboard (src/dashboard/comparison_app.py). This static page shows the aggregated out-of-fold table instead of per-clip learned timelines."
+    },
+    "hybrid_v2": {
+      "available": false,
+      "reason": "Learned possession outputs are out-of-fold and exist only for the development recordings. They are shown in the Streamlit comparison dashboard (src/dashboard/comparison_app.py). This static page shows the aggregated out-of-fold table instead of per-clip learned timelines."
+    }
+  },
+  "learned_evaluation": {
+    "protocol": "Out-of-fold predictions only: leave-one-recording-out over the 10 development recordings with usable verified supervision (IMG_1599 has no tracked object fragments and is excluded). Held-out clips were not used for training, validation or thresholds. Final models fitted on all development recordings are in-sample and are not reported.",
+    "statistics": "v1 values are one run. v2 values are mean ± sample standard deviation over seeds 0-4.",
+    "rows": [
+      {
+        "mode": "rules",
+        "label": "A: original geometric possession (Config A)",
+        "source": "v1",
+        "possession": {
+          "precision_HELD": 0.9829268292682927,
+          "recall_HELD": 0.9138321995464853,
+          "F1_HELD": 0.9471210340775558,
+          "F1_NOT_HELD": 0.9911295091661738,
+          "UNKNOWN_predictions": 1922
+        },
+        "events": {
+          "TP": 6,
+          "FP": 0,
+          "FN": 9,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714,
+          "mean_abs_midpoint_error_sec": 0.404,
+          "identity_correct": 5
+        }
+      },
+      {
+        "mode": "tcn_v1",
+        "label": "B1: TCN v1 possession (out-of-fold)",
+        "source": "v1",
+        "possession": {
+          "precision_HELD": 0.9843342036553525,
+          "recall_HELD": 0.854875283446712,
+          "F1_HELD": 0.9150485436893204,
+          "F1_NOT_HELD": 0.9862745098039216,
+          "UNKNOWN_predictions": 1990
+        },
+        "events": {
+          "TP": 4,
+          "FP": 0,
+          "FN": 11,
+          "precision": 1.0,
+          "recall": 0.26666666666666666,
+          "f1": 0.42105263157894735,
+          "mean_abs_midpoint_error_sec": 0.188,
+          "identity_correct": 4
+        }
+      },
+      {
+        "mode": "tcn_v2",
+        "label": "B2: TCN v2 possession (out-of-fold, seed 0)",
+        "source": "v2",
+        "possession": {
+          "precision_HELD": {
+            "mean": 0.9855408447243331,
+            "std": 0.004012240293787029,
+            "n": 5,
+            "per_seed": [
+              0.9844961240310077,
+              0.9869451697127938,
+              0.9791666666666666,
+              0.9896907216494846,
+              0.9874055415617129
+            ]
+          },
+          "recall_HELD": {
+            "mean": 0.8666666666666666,
+            "std": 0.014197256999998657,
+            "n": 5,
+            "per_seed": [
+              0.8639455782312925,
+              0.8571428571428571,
+              0.8526077097505669,
+              0.8707482993197279,
+              0.8888888888888888
+            ]
+          },
+          "F1_HELD": {
+            "mean": 0.9222517928514385,
+            "std": 0.009170860693978718,
+            "n": 5,
+            "per_seed": [
+              0.9202898550724637,
+              0.9174757281553398,
+              0.9115151515151515,
+              0.9264173703256936,
+              0.9355608591885441
+            ]
+          },
+          "F1_NOT_HELD": {
+            "mean": 0.9873617793013639,
+            "std": 0.001407559974022601,
+            "n": 5,
+            "per_seed": [
+              0.9870486656200942,
+              0.9866666666666667,
+              0.9856834673465386,
+              0.9880274779195289,
+              0.9893826189539914
+            ]
+          },
+          "UNKNOWN_predictions": null
+        },
+        "events": {
+          "TP": {
+            "mean": 3.8,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              4,
+              4,
+              4,
+              3,
+              4
+            ]
+          },
+          "FP": {
+            "mean": 0,
+            "std": 0.0,
+            "n": 5,
+            "per_seed": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "FN": {
+            "mean": 11.2,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              11,
+              11,
+              11,
+              12,
+              11
+            ]
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "n": 5,
+            "per_seed": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "recall": {
+            "mean": 0.25333333333333335,
+            "std": 0.029814239699997188,
+            "n": 5,
+            "per_seed": [
+              0.26666666666666666,
+              0.26666666666666666,
+              0.26666666666666666,
+              0.2,
+              0.26666666666666666
+            ]
+          },
+          "f1": {
+            "mean": 0.40350877192982454,
+            "std": 0.0392292627631542,
+            "n": 5,
+            "per_seed": [
+              0.42105263157894735,
+              0.42105263157894735,
+              0.42105263157894735,
+              0.3333333333333333,
+              0.42105263157894735
+            ]
+          },
+          "mean_abs_midpoint_error_sec": {
+            "mean": 0.195,
+            "std": 0.03586084215408221,
+            "n": 5,
+            "per_seed": [
+              0.167,
+              0.221,
+              0.167,
+              0.245,
+              0.175
+            ]
+          },
+          "identity_correct": {
+            "mean": 3.8,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              4,
+              4,
+              4,
+              3,
+              4
+            ]
+          }
+        }
+      },
+      {
+        "mode": "hybrid_v1",
+        "label": "C1: hybrid possession v1 (out-of-fold)",
+        "source": "v1",
+        "possession": {
+          "precision_HELD": 0.9879227053140096,
+          "recall_HELD": 0.927437641723356,
+          "F1_HELD": 0.9567251461988304,
+          "F1_NOT_HELD": 0.9927007299270073,
+          "UNKNOWN_predictions": 1925
+        },
+        "events": {
+          "TP": 5,
+          "FP": 0,
+          "FN": 10,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "mean_abs_midpoint_error_sec": 0.178,
+          "identity_correct": 5
+        }
+      },
+      {
+        "mode": "hybrid_v2",
+        "label": "C2: hybrid possession v2 (out-of-fold, seed 0)",
+        "source": "v2",
+        "possession": {
+          "precision_HELD": {
+            "mean": 0.9878473526424215,
+            "std": 0.0017171023713506764,
+            "n": 5,
+            "per_seed": [
+              0.9879227053140096,
+              0.9878640776699029,
+              0.9878640776699029,
+              0.9853658536585366,
+              0.9902200488997555
+            ]
+          },
+          "recall_HELD": {
+            "mean": 0.9215419501133787,
+            "std": 0.004420314895604958,
+            "n": 5,
+            "per_seed": [
+              0.927437641723356,
+              0.9229024943310657,
+              0.9229024943310657,
+              0.9160997732426304,
+              0.9183673469387755
+            ]
+          },
+          "F1_HELD": {
+            "mean": 0.9535391126981702,
+            "std": 0.0026528794890017687,
+            "n": 5,
+            "per_seed": [
+              0.9567251461988304,
+              0.9542790152403282,
+              0.9542790152403282,
+              0.9494712103407755,
+              0.9529411764705882
+            ]
+          },
+          "F1_NOT_HELD": {
+            "mean": 0.9921919149648487,
+            "std": 0.0004296830261739375,
+            "n": 5,
+            "per_seed": [
+              0.9927007299270073,
+              0.9923092092289489,
+              0.9923092092289489,
+              0.9915237532032328,
+              0.9921166732361056
+            ]
+          },
+          "UNKNOWN_predictions": null
+        },
+        "events": {
+          "TP": {
+            "mean": 4.8,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              5,
+              4,
+              5,
+              5,
+              5
+            ]
+          },
+          "FP": {
+            "mean": 0,
+            "std": 0.0,
+            "n": 5,
+            "per_seed": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "FN": {
+            "mean": 10.2,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              10,
+              11,
+              10,
+              10,
+              10
+            ]
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "n": 5,
+            "per_seed": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "recall": {
+            "mean": 0.32,
+            "std": 0.029814239699997188,
+            "n": 5,
+            "per_seed": [
+              0.3333333333333333,
+              0.26666666666666666,
+              0.3333333333333333,
+              0.3333333333333333,
+              0.3333333333333333
+            ]
+          },
+          "f1": {
+            "mean": 0.4842105263157895,
+            "std": 0.03530633648683879,
+            "n": 5,
+            "per_seed": [
+              0.5,
+              0.42105263157894735,
+              0.5,
+              0.5,
+              0.5
+            ]
+          },
+          "mean_abs_midpoint_error_sec": {
+            "mean": 0.18639999999999998,
+            "std": 0.03657594838141589,
+            "n": 5,
+            "per_seed": [
+              0.155,
+              0.204,
+              0.177,
+              0.241,
+              0.155
+            ]
+          },
+          "identity_correct": {
+            "mean": 4.8,
+            "std": 0.4472135954999579,
+            "n": 5,
+            "per_seed": [
+              5,
+              4,
+              5,
+              5,
+              5
+            ]
+          }
+        }
+      }
+    ]
+  },
   "settings": {
     "min_held_frames": 5,
     "min_unheld_frames": 5,

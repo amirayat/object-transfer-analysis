@@ -366,11 +366,25 @@ The lecturer asked for subsystem-level evaluation. The status of each subsystem 
 |---|---|---|---|
 | Detection | Fraction of frames with a detection at or above 0.15 confidence, yolo11s vs yolo11m | See section 9, item 2 | Measured on seven development clips (provenance log) |
 | Tracking | Track fragmentation, indirectly through E2 and B | Fragmentation confirmed; no per-track metric | Not measured quantitatively |
-| Identity (object and person) | None | – | **Not verified.** No per-video identity maps exist. |
+| Identity (object and person) | Manual review of the 11 development recordings, recorded in `data/verified_annotations/` by one reviewer | Used for the development TCN pilot and for identity-correct counts on matched events | **Single reviewer, not independently double-checked. Not verified on the held-out clips.** |
 | Possession | Only indirectly, through events | Not compared with GT `possession_intervals` | **Not measured.** The ground truth contains `possession_intervals`, so a frame-level possession evaluation is possible, but it has not been done. |
 | Events | Precision, recall, F1, midpoint error | Section 8 | Measured |
 | Timing | Midpoint error over matches | 0.404 s (dev), 0.650 s (held-out) | Measured on few matches |
 | Processing time | None systematically | – | **Not measured** |
+
+**Learned possession (TCN and hybrid, optional experiment).** A causal dilated TCN and a hybrid mode were implemented, trained in two development-only pilots (`pilot_v1`, and `pilot_v2` with five seeds), and evaluated out-of-fold on 10 development recordings. The TCN did **not** improve event F1 over the original rules. Event F1 was 0.571 for rules, 0.421 for TCN v1, 0.500 for hybrid v1, 0.404 ± 0.039 for TCN v2 and 0.484 ± 0.035 for hybrid v2. The rules value is on the same 10-recording, 15-event scope as the learned modes, so it differs from the 0.545 Config A development figure. The learned modes were not evaluated on the six held-out clips. Details and the per-recording tables: [TCN_EXPERIMENT.md](TCN_EXPERIMENT.md). The rules mode remains the default and produces the results above.
+
+**Rules vs TCN vs Hybrid (out-of-fold, development only).** Event scope: 10 recordings, 15 ground-truth events, IMG_1599 excluded. Possession scope: pooled verified cells, out-of-fold. v1 is a single run and v2 is the mean ± standard deviation over seeds 0–4. Rules is deterministic.
+
+| Mode | Event F1 | Possession HELD F1 |
+|---|---|---|
+| A: Rules | 0.571 | 0.947 |
+| B1: TCN v1 (single run) | 0.421 | 0.915 |
+| B2: TCN v2 | 0.404 ± 0.039 | 0.922 ± 0.009 |
+| C1: Hybrid v1 (single run) | 0.500 | 0.957 |
+| C2: Hybrid v2 | 0.484 ± 0.035 | 0.954 ± 0.003 |
+
+The learned possession gains are small and come from one fold partition, with no significance test. They do not carry over to event F1, where rules is highest.
 
 **Strict event evaluation is not implemented.** The lecturer asked for event matching that also checks the object and the giver and receiver, through verified per-video identity maps. The current evaluator matches only type and time. The results above are therefore weaker than strict evaluation would be, and must be described that way.
 
@@ -384,7 +398,7 @@ The lecturer asked for subsystem-level evaluation. The status of each subsystem 
 - **Reproducible.** The pipeline reproduces the historical baseline from the proxy frame stream. The timestamp guard prevents the silent failure that caused zero events earlier.
 - **Interpretable.** Each event can be traced to stable HELD runs, wrist distances and thresholds. The evidence fields and the validation status make the reasons visible.
 - **Honest protocol.** The held-out set was run once. Negative results are kept, including those that were worse. The ground-truth revisions are disclosed.
-- **Tested.** 25 unit tests pass.
+- **Tested.** 117 automated tests pass (`.venv/bin/python -m pytest tests`).
 
 ### 12.2 Limitations
 
@@ -399,6 +413,7 @@ The lecturer asked for subsystem-level evaluation. The status of each subsystem 
 - **Preview videos are missing for some clips.** The mp4 writer failed on IMG_1594, IMG_1596, IMG_1599, IMG_1600 and IMG_1602 (provenance log). The JSON and CSV outputs do not depend on them.
 - **Camera motion.** Camera motion can make a stationary object appear to move. BoT-SORT's camera-motion compensation is used, but its effect on possession was not measured.
 - **Raw-timeline sensitivity.** Running on raw 120 fps videos gives different timing and no events unless the matching proxy is passed.
+- **Learned possession is small-data and weakly supervised.** The TCN pilots use 10 development recordings, with 15 events in the event scope. One recording (IMG_1600) gives the TCN no correct possession, and one (IMG_1602) is negative-only. Possession labels are human-annotated and uncertain at the boundaries. The learned modes were not evaluated on the held-out set, so nothing is known about their generalisation. Seed variation is reported, but five seeds on this data do not establish statistical significance.
 
 ### 12.3 What the results mean
 
@@ -414,6 +429,7 @@ The system is a precise but conservative detector of handovers. It is suitable f
 4. PICKUP and PUT_DOWN are not detected in any configuration.
 5. Identity correctness and stitch safety are not verified, so the report makes no claim about them.
 6. The results are reported as measured, including the negative results and the ground-truth revisions.
+7. The TCN did not improve event F1 over the original rules. On the same 10-recording development scope, rules scored 0.571, TCN v1 0.421, hybrid v1 0.500, TCN v2 0.404 ± 0.039 and hybrid v2 0.484 ± 0.035. The learned modes were not run on the held-out clips, so no claim is made about their held-out performance.
 
 ---
 
@@ -421,7 +437,7 @@ The system is a precise but conservative detector of handovers. It is suitable f
 
 Listed in priority order for the next iteration.
 
-1. **Frame-level possession evaluation** against the GT `possession_intervals`. This would show whether the possession stage or the event rules are the main source of missed transfers.
+1. **Frame-level possession evaluation** is done for the development pilots (see [TCN_EXPERIMENT.md](TCN_EXPERIMENT.md)). Extend it to the held-out clips with verified labels, and check whether the possession stage or the event rules cause most missed transfers.
 2. **Improve possession coverage.** Use per-frame hand-to-object geometry, not wrist proximity alone, and test a hand detector.
 3. **Model PICKUP and PUT_DOWN explicitly**, allowing UNKNOWN frames between UNHELD and HELD runs, and add put-down clips for validation.
 4. **Verify identity.** Create per-video identity maps by visual review and add strict giver and receiver evaluation.

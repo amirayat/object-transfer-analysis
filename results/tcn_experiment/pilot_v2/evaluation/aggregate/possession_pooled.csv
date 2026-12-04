@@ -1,0 +1,11 @@
+mode,class,precision_mean_std,recall_mean_std,f1_mean_std
+rules,HELD,0.9829 ± 0.0000,0.9138 ± 0.0000,0.9471 ± 0.0000
+rules,NOT_HELD,0.9851 ± 0.0000,0.9972 ± 0.0000,0.9911 ± 0.0000
+tcn,HELD,0.9855 ± 0.0040,0.8667 ± 0.0142,0.9223 ± 0.0092
+tcn,NOT_HELD,0.9772 ± 0.0024,0.9978 ± 0.0006,0.9874 ± 0.0014
+hybrid,HELD,0.9878 ± 0.0017,0.9215 ± 0.0044,0.9535 ± 0.0027
+hybrid,NOT_HELD,0.9864 ± 0.0008,0.9980 ± 0.0003,0.9922 ± 0.0004
+"tcn (pilot_v1, single run)",HELD,0.9843,0.8549,0.9150
+"tcn (pilot_v1, single run)",NOT_HELD,0.9752,0.9976,0.9863
+"hybrid (pilot_v1, single run)",HELD,0.9879,0.9274,0.9567
+"hybrid (pilot_v1, single run)",NOT_HELD,0.9874,0.9980,0.9927

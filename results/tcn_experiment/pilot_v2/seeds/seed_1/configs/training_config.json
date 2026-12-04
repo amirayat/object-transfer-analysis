@@ -1,0 +1,216 @@
+{
+  "protocol": "v2",
+  "seed": 1,
+  "config": {
+    "channels": 32,
+    "kernel_size": 3,
+    "dilations": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "max_epochs": 300,
+    "patience": 25,
+    "min_delta": 0.0001
+  },
+  "fold_plan": [
+    {
+      "held_out": "IMG_1586",
+      "inner_validation": "IMG_1591",
+      "train": [
+        "IMG_1587",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 77,
+        "negative": 80
+      }
+    },
+    {
+      "held_out": "IMG_1587",
+      "inner_validation": "IMG_1591",
+      "train": [
+        "IMG_1586",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 77,
+        "negative": 80
+      }
+    },
+    {
+      "held_out": "IMG_1591",
+      "inner_validation": "IMG_1592",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 48,
+        "negative": 118
+      }
+    },
+    {
+      "held_out": "IMG_1592",
+      "inner_validation": "IMG_1594",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 108,
+        "negative": 252
+      }
+    },
+    {
+      "held_out": "IMG_1594",
+      "inner_validation": "IMG_1596",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 87,
+        "negative": 192
+      }
+    },
+    {
+      "held_out": "IMG_1596",
+      "inner_validation": "IMG_1600",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1602",
+        "IMG_1604",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 16,
+        "negative": 43
+      }
+    },
+    {
+      "held_out": "IMG_1600",
+      "inner_validation": "IMG_1604",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1602",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 33,
+        "negative": 14
+      }
+    },
+    {
+      "held_out": "IMG_1602",
+      "inner_validation": "IMG_1604",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1605"
+      ],
+      "inner_validation_support": {
+        "positive": 33,
+        "negative": 14
+      }
+    },
+    {
+      "held_out": "IMG_1604",
+      "inner_validation": "IMG_1605",
+      "train": [
+        "IMG_1586",
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602"
+      ],
+      "inner_validation_support": {
+        "positive": 11,
+        "negative": 22
+      }
+    },
+    {
+      "held_out": "IMG_1605",
+      "inner_validation": "IMG_1586",
+      "train": [
+        "IMG_1587",
+        "IMG_1591",
+        "IMG_1592",
+        "IMG_1594",
+        "IMG_1596",
+        "IMG_1600",
+        "IMG_1602",
+        "IMG_1604"
+      ],
+      "inner_validation_support": {
+        "positive": 12,
+        "negative": 11
+      }
+    }
+  ],
+  "recordings": [
+    "IMG_1586",
+    "IMG_1587",
+    "IMG_1591",
+    "IMG_1592",
+    "IMG_1594",
+    "IMG_1596",
+    "IMG_1600",
+    "IMG_1602",
+    "IMG_1604",
+    "IMG_1605"
+  ],
+  "device": "cpu",
+  "optimizer": "Adam",
+  "loss": "masked class-balanced BCE per recording"
+}

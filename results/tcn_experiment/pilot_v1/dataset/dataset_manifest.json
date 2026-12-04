@@ -1,0 +1,588 @@
+{
+  "schema": "tcn-pilot-dataset-v1",
+  "recordings_used": [
+    "IMG_1586",
+    "IMG_1587",
+    "IMG_1591",
+    "IMG_1592",
+    "IMG_1594",
+    "IMG_1596",
+    "IMG_1600",
+    "IMG_1602",
+    "IMG_1604",
+    "IMG_1605"
+  ],
+  "recordings_skipped": {
+    "IMG_1599": "reviewer exclusion: object has no tracked fragments (MISSING_OBJECT_TRACK)"
+  },
+  "held_out_excluded": [
+    "IMG_1589",
+    "IMG_1593",
+    "IMG_1597",
+    "IMG_1601",
+    "IMG_1603",
+    "IMG_1606"
+  ],
+  "feature_version": "pair-features-v1",
+  "min_wrist_confidence": 0.35,
+  "label_semantics": "HELD=1 positive, NOT_HELD=0 negative, UNKNOWN/untracked/unverified/shared/collision=masked",
+  "totals": {
+    "positive": 441,
+    "negative": 2521,
+    "masked": 6027
+  },
+  "recordings": {
+    "IMG_1586": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1586.npz",
+      "n_frames": 151,
+      "n_pairs": 2,
+      "positive": 12,
+      "negative": 11,
+      "masked": 279,
+      "class_weight": {
+        "1": 0.9583333333333334,
+        "0": 1.0454545454545454
+      },
+      "masked_by_source": {
+        "masked_shared_holding": 148,
+        "masked_untracked_object": 2,
+        "masked_unknown_interval": 60,
+        "masked_no_interval": 1,
+        "masked_no_verified_fragment": 68
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 12,
+          "negative": 11
+        }
+      },
+      "readiness_positive": 12,
+      "readiness_negative": 11,
+      "matches_readiness": true,
+      "pairs_with_positive": 1,
+      "pairs_negative_only": 1,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1586.json",
+          "sha256": "0cd476987d0276bcaa00d8b2460490322c93aba619960c54ae840b3213ded67a"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1586.json",
+          "sha256": "27aca396efda429d9329170c75302d938a2e5d6dca829c8693e2cd758426b949"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1586/tracking/IMG_1586_entities.jsonl",
+          "sha256": "dcf930ec9d73c03c334cc6dec1dc166206d073f059601ef28477ec109bd9187d"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1586/interaction/IMG_1586_possession.jsonl",
+          "sha256": "248514df5a4a61ca3a6581e1eeedf22bb092c9378596120aff92ef2e4237aa19"
+        }
+      }
+    },
+    "IMG_1587": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1587.npz",
+      "n_frames": 151,
+      "n_pairs": 2,
+      "positive": 49,
+      "negative": 7,
+      "masked": 246,
+      "class_weight": {
+        "1": 0.5714285714285714,
+        "0": 4.0
+      },
+      "masked_by_source": {
+        "masked_no_verified_fragment": 142,
+        "masked_unknown_interval": 60,
+        "masked_no_interval": 44
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 49,
+          "negative": 7
+        }
+      },
+      "readiness_positive": 49,
+      "readiness_negative": 7,
+      "matches_readiness": true,
+      "pairs_with_positive": 2,
+      "pairs_negative_only": 0,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1587.json",
+          "sha256": "6ddecc6781daf2f45d26051763b2b9da6bd0c4a7f6d72efb3a6d27a436f3c8b0"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1587.json",
+          "sha256": "63458f03c567c7cbeb272b64561fccce749319259719a9b1f0c24ab4303dbfea"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1587/tracking/IMG_1587_entities.jsonl",
+          "sha256": "de655804dc56e1edb2d3f3151353c0779a0fa0e7b0a93a3df5c5bb41b77b4100"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1587/interaction/IMG_1587_possession.jsonl",
+          "sha256": "0bb12a06ef4f45e7596dafc32f06bcab6b9ee695ea86bc8bc7d58ca9b3c66dea"
+        }
+      }
+    },
+    "IMG_1591": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1591.npz",
+      "n_frames": 179,
+      "n_pairs": 6,
+      "positive": 77,
+      "negative": 80,
+      "masked": 917,
+      "class_weight": {
+        "1": 1.0194805194805194,
+        "0": 0.98125
+      },
+      "masked_by_source": {
+        "masked_no_interval": 173,
+        "masked_no_verified_fragment": 207
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 77,
+          "negative": 80
+        }
+      },
+      "readiness_positive": 77,
+      "readiness_negative": 80,
+      "matches_readiness": true,
+      "pairs_with_positive": 3,
+      "pairs_negative_only": 3,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1591.json",
+          "sha256": "8b687158d2d282aaaa16bd108c7de14d79702905abbb48fb97411c2ba6992a2d"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1591.json",
+          "sha256": "52725d4f5906b83242cea11808282dbdbdba93265b82c5ddc36f641f8a55a44b"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1591/tracking/IMG_1591_entities.jsonl",
+          "sha256": "ad22c734377226954af6e36da437fadf62a6f3e792abda69ce3b6fb50549125f"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1591/interaction/IMG_1591_possession.jsonl",
+          "sha256": "17ab200f58ff3500cf9d7bb94a7cf6e9cf3bc4aa6119db27dfe052b838d30753"
+        }
+      }
+    },
+    "IMG_1592": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1592.npz",
+      "n_frames": 194,
+      "n_pairs": 9,
+      "positive": 48,
+      "negative": 118,
+      "masked": 1580,
+      "class_weight": {
+        "1": 1.7291666666666667,
+        "0": 0.7033898305084746
+      },
+      "masked_by_source": {
+        "masked_no_verified_fragment": 351,
+        "masked_unknown_interval": 44,
+        "masked_untracked_object": 21
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 48,
+          "negative": 118
+        }
+      },
+      "readiness_positive": 48,
+      "readiness_negative": 118,
+      "matches_readiness": true,
+      "pairs_with_positive": 3,
+      "pairs_negative_only": 6,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1592.json",
+          "sha256": "031d77a3a82119cd41dab139d2bcd20b5d5c096ee8a41efd1765557dc7f65a88"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1592.json",
+          "sha256": "0baf6513a579cb0bba6183a3ed6e3e624d07ca32d5eebe096a2f87012386c834"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1592/tracking/IMG_1592_entities.jsonl",
+          "sha256": "29385f211c67ba7a6f10b06df1956d1dd153040a12065fa9b8c9dc24aa524286"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1592/interaction/IMG_1592_possession.jsonl",
+          "sha256": "7c71fcf85c99e64d2a45744491878a98909eaa4400235f64801bca954c1c3f2c"
+        }
+      }
+    },
+    "IMG_1594": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1594.npz",
+      "n_frames": 234,
+      "n_pairs": 3,
+      "positive": 108,
+      "negative": 252,
+      "masked": 342,
+      "class_weight": {
+        "1": 1.6666666666666667,
+        "0": 0.7142857142857143
+      },
+      "masked_by_source": {
+        "masked_no_verified_fragment": 945,
+        "masked_no_interval": 702,
+        "masked_untracked_object": 27,
+        "masked_unknown_interval": 72
+      },
+      "by_object": {
+        "object_B": {
+          "positive": 108,
+          "negative": 252
+        }
+      },
+      "readiness_positive": 108,
+      "readiness_negative": 252,
+      "matches_readiness": true,
+      "pairs_with_positive": 2,
+      "pairs_negative_only": 1,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1594.json",
+          "sha256": "7d0f37f7d4f996539b90c4665647d0133c983db90569873d3a6bbc04a853178c"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1594.json",
+          "sha256": "69e0bd66d4e3d9131e2a68b51582f155a443c59baaf05df77725087caba6b9f6"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1594/tracking/IMG_1594_entities.jsonl",
+          "sha256": "92d6bb47f441eae9cd5ead4a886ac73cceb124fff154c8b981cdcad5d16289cf"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1594/interaction/IMG_1594_possession.jsonl",
+          "sha256": "0c788d2c5b252b994a0e21577f186dd4a448bc14707c7cc3512e215877bbd6dd"
+        }
+      }
+    },
+    "IMG_1596": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1596.npz",
+      "n_frames": 161,
+      "n_pairs": 6,
+      "positive": 87,
+      "negative": 192,
+      "masked": 687,
+      "class_weight": {
+        "1": 1.603448275862069,
+        "0": 0.7265625
+      },
+      "masked_by_source": {
+        "masked_no_interval": 498,
+        "masked_no_verified_fragment": 531,
+        "masked_untracked_object": 81,
+        "masked_unknown_interval": 60
+      },
+      "by_object": {
+        "object_B": {
+          "positive": 87,
+          "negative": 192
+        }
+      },
+      "readiness_positive": 87,
+      "readiness_negative": 192,
+      "matches_readiness": true,
+      "pairs_with_positive": 4,
+      "pairs_negative_only": 2,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1596.json",
+          "sha256": "3917bd28700c019f45bf2c7485c9a8ac34a704a0483eda0b71bc651b573dabf2"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1596.json",
+          "sha256": "6c2741a08a28621581cef3fc33c4a41ba95825bee8ccc20ddd807e01c0072e86"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1596/tracking/IMG_1596_entities.jsonl",
+          "sha256": "6ae37631c475ef46efccf90c1ef3f3200f6f1f71021c89acf9f612e0b8cf9fc1"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1596/interaction/IMG_1596_possession.jsonl",
+          "sha256": "b97e866b408009597824323a743246af4dfcb0c7d03eb440352ceaa715aa36b5"
+        }
+      }
+    },
+    "IMG_1600": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1600.npz",
+      "n_frames": 113,
+      "n_pairs": 2,
+      "positive": 16,
+      "negative": 43,
+      "masked": 167,
+      "class_weight": {
+        "1": 1.84375,
+        "0": 0.686046511627907
+      },
+      "masked_by_source": {
+        "masked_untracked_object": 15,
+        "masked_unknown_interval": 10,
+        "masked_no_verified_fragment": 29
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 16,
+          "negative": 43
+        }
+      },
+      "readiness_positive": 16,
+      "readiness_negative": 43,
+      "matches_readiness": true,
+      "pairs_with_positive": 1,
+      "pairs_negative_only": 1,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1600.json",
+          "sha256": "d993cc53c73d19c8d881a05a8cdfe41b19a53ece1a55f5e3ec63c1307c256a0e"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1600.json",
+          "sha256": "11645d4af5c6638936c99dd39fe8ea9456f4a6b4835e91e3be3700c0630e3dc4"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1600/tracking/IMG_1600_entities.jsonl",
+          "sha256": "2ac0154d24f7a4b037acaa8529c6838145b0edec8fadba4e977f3bed92aa859e"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1600/interaction/IMG_1600_possession.jsonl",
+          "sha256": "71472fafc139c0113c5a875862de42627e55525440fb1085ad8533f93542c7c1"
+        }
+      }
+    },
+    "IMG_1602": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1602.npz",
+      "n_frames": 199,
+      "n_pairs": 9,
+      "positive": 0,
+      "negative": 1782,
+      "masked": 9,
+      "class_weight": {
+        "0": 1.0
+      },
+      "masked_by_source": {
+        "masked_no_interval": 9
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 0,
+          "negative": 594
+        },
+        "object_B": {
+          "positive": 0,
+          "negative": 594
+        },
+        "object_C": {
+          "positive": 0,
+          "negative": 594
+        }
+      },
+      "readiness_positive": 0,
+      "readiness_negative": 1782,
+      "matches_readiness": true,
+      "pairs_with_positive": 0,
+      "pairs_negative_only": 9,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1602.json",
+          "sha256": "8173aebefe13101fb74f11493493d451c3cfd4543cda48a5dc582e5d1646e67f"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1602.json",
+          "sha256": "81797dc0bca1c70e3f280c3be7b1c8f07773dbf9e83c0df9fbbfd3257835ebee"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1602/tracking/IMG_1602_entities.jsonl",
+          "sha256": "ab442a38a9f69dcfd1e31d0c4110dca1682278179605181cd6583270473151b5"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1602/interaction/IMG_1602_possession.jsonl",
+          "sha256": "90c329b994e382c72e7b812dde994a604fc807a06e5026c2fa0c11847e21bd6a"
+        }
+      }
+    },
+    "IMG_1604": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1604.npz",
+      "n_frames": 152,
+      "n_pairs": 7,
+      "positive": 33,
+      "negative": 14,
+      "masked": 1017,
+      "class_weight": {
+        "1": 0.7121212121212122,
+        "0": 1.6785714285714286
+      },
+      "masked_by_source": {
+        "masked_no_verified_fragment": 354,
+        "masked_no_interval": 52,
+        "masked_untracked_object": 3
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 33,
+          "negative": 14
+        }
+      },
+      "readiness_positive": 33,
+      "readiness_negative": 14,
+      "matches_readiness": true,
+      "pairs_with_positive": 3,
+      "pairs_negative_only": 4,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1604.json",
+          "sha256": "ab681129e91575a564dc713b51b0405cdb171efbaab60aded9cde3b28265335a"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1604.json",
+          "sha256": "bc8a84be194b5c47e896f0b2d23b5f2d400398252edf9482f52c0abecb250571"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1604/tracking/IMG_1604_entities.jsonl",
+          "sha256": "5f5aedaa2873a3b7b65292159bdebb0c632c33c03a74f6d3db6ad2a3ecca3963"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1604/interaction/IMG_1604_possession.jsonl",
+          "sha256": "df80ea0384fca186878bff99d32e5a5295e9e879bab2dddeef57a4d7c46e9d07"
+        }
+      }
+    },
+    "IMG_1605": {
+      "npz": "results/tcn_experiment/pilot_v1/dataset/IMG_1605.npz",
+      "n_frames": 136,
+      "n_pairs": 6,
+      "positive": 11,
+      "negative": 22,
+      "masked": 783,
+      "class_weight": {
+        "1": 1.5,
+        "0": 0.75
+      },
+      "masked_by_source": {
+        "masked_no_verified_fragment": 285,
+        "masked_no_interval": 90
+      },
+      "by_object": {
+        "object_A": {
+          "positive": 11,
+          "negative": 22
+        }
+      },
+      "readiness_positive": 11,
+      "readiness_negative": 22,
+      "matches_readiness": true,
+      "pairs_with_positive": 2,
+      "pairs_negative_only": 4,
+      "provenance": {
+        "gt_protected": {
+          "path": "data/annotations/IMG_1605.json",
+          "sha256": "6616b7b4c66c0745dbd02a09cc188fa1bbfc7a2676867b5a175fcf90e4327dd4"
+        },
+        "verified_record": {
+          "path": "data/verified_annotations/IMG_1605.json",
+          "sha256": "3f50924a7927d4ecd7af96128734d070675f281a6c804081ffe7b6cd9f4d4434"
+        },
+        "identity_map": {
+          "path": "config/identity_verification/dev_identity_map.json",
+          "sha256": "93aad4aa9a71d8ffd70116da9b60151f50b43c5303acdd5035d3ccf8a5608a45"
+        },
+        "eligibility_decisions": {
+          "path": "data/verified_annotations/eligibility_decisions.json",
+          "sha256": "ade40aa0a5761718b4d27f22fa166d6183eef201fe94a100b1dc7fbbc56250a3"
+        },
+        "entities": {
+          "path": "results/experiments/A_default/IMG_1605/tracking/IMG_1605_entities.jsonl",
+          "sha256": "196f014c8889f66f4be609ff5c29e4677ed4d4f0921fe40c2b9ab3eaf4d4b943"
+        },
+        "rules_possession": {
+          "path": "results/experiments/A_default/IMG_1605/interaction/IMG_1605_possession.jsonl",
+          "sha256": "2a350a3c9afe9c8c8f0795620a6fdc5915f3582e2cc363dcda178bba642c9988"
+        },
+        "event_annotation_version": {
+          "path": "data/verified_annotations/../annotation_versions/IMG_1605/IMG_1605_v2_user_handover_correction.json",
+          "sha256": "87485d2faff1bd73ffdd0222031209b7129bc41069de2bf7edc48fa277e6bf1d"
+        }
+      }
+    }
+  },
+  "readiness_report_sha256": "9bc68a1717cfb74e8f9d2a51a725435807108bbbedf318276e7ab0fa489b3334"
+}

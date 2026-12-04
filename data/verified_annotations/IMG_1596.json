@@ -1,0 +1,293 @@
+{
+  "schema": "dev-verified-annotations-v1",
+  "video_id": "IMG_1596",
+  "identity": {
+    "persons": {
+      "person_A": {
+        "action": "confirmed",
+        "tracker_person_id": "person_002",
+        "proposed_tracker_person_id": "person_002",
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:18:10+00:00"
+      },
+      "person_B": {
+        "action": "confirmed",
+        "tracker_person_id": "person_001",
+        "proposed_tracker_person_id": "person_001",
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:18:13+00:00"
+      },
+      "person_C": {
+        "action": "confirmed",
+        "tracker_person_id": "person_003",
+        "proposed_tracker_person_id": "person_003",
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:18:15+00:00"
+      }
+    },
+    "objects": {
+      "object_D": {
+        "action": "confirmed",
+        "fragments": [],
+        "proposed_fragments": [],
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:19:11+00:00"
+      },
+      "object_C": {
+        "action": "confirmed",
+        "fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 160
+          }
+        ],
+        "proposed_fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 160
+          }
+        ],
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:19:12+00:00"
+      },
+      "object_B": {
+        "action": "confirmed",
+        "fragments": [
+          {
+            "tracker_object_id": "object_002",
+            "first_frame": 0,
+            "last_frame": 79
+          },
+          {
+            "tracker_object_id": "object_003",
+            "first_frame": 96,
+            "last_frame": 160
+          }
+        ],
+        "proposed_fragments": [
+          {
+            "tracker_object_id": "object_002",
+            "first_frame": 0,
+            "last_frame": 79
+          },
+          {
+            "tracker_object_id": "object_003",
+            "first_frame": 96,
+            "last_frame": 160
+          }
+        ],
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:19:13+00:00"
+      }
+    }
+  },
+  "intervals": [
+    {
+      "interval_id": "int-001",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_C",
+      "status": "HELD",
+      "start_sec": 0.0,
+      "end_sec": 1.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:21:29+00:00"
+    },
+    {
+      "interval_id": "int-002",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_A",
+      "status": "NOT_HELD",
+      "start_sec": 0.0,
+      "end_sec": 1.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:21:42+00:00"
+    },
+    {
+      "interval_id": "int-003",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_B",
+      "status": "NOT_HELD",
+      "start_sec": 0.0,
+      "end_sec": 1.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:21:51+00:00"
+    },
+    {
+      "interval_id": "int-004",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_B",
+      "status": "UNKNOWN",
+      "start_sec": 1.07,
+      "end_sec": 1.73,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:22:28+00:00"
+    },
+    {
+      "interval_id": "int-005",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_C",
+      "status": "UNKNOWN",
+      "start_sec": 1.07,
+      "end_sec": 1.73,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:22:38+00:00"
+    },
+    {
+      "interval_id": "int-006",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_B",
+      "status": "HELD",
+      "start_sec": 1.73,
+      "end_sec": 3.47,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:23:26+00:00"
+    },
+    {
+      "interval_id": "int-007",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_A",
+      "status": "NOT_HELD",
+      "start_sec": 1.73,
+      "end_sec": 3.47,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:23:39+00:00"
+    },
+    {
+      "interval_id": "int-008",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_C",
+      "status": "NOT_HELD",
+      "start_sec": 1.73,
+      "end_sec": 3.47,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:23:48+00:00"
+    },
+    {
+      "interval_id": "int-009",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_A",
+      "status": "UNKNOWN",
+      "start_sec": 3.47,
+      "end_sec": 4.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:24:27+00:00"
+    },
+    {
+      "interval_id": "int-010",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_B",
+      "status": "UNKNOWN",
+      "start_sec": 3.47,
+      "end_sec": 4.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:24:37+00:00"
+    },
+    {
+      "interval_id": "int-011",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_C",
+      "status": "NOT_HELD",
+      "start_sec": 3.47,
+      "end_sec": 4.07,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:24:52+00:00"
+    },
+    {
+      "interval_id": "int-012",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_C",
+      "status": "NOT_HELD",
+      "start_sec": 4.07,
+      "end_sec": 5.33,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:25:19+00:00"
+    },
+    {
+      "interval_id": "int-013",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_B",
+      "status": "NOT_HELD",
+      "start_sec": 4.07,
+      "end_sec": 5.33,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:25:30+00:00"
+    },
+    {
+      "interval_id": "int-014",
+      "scope": "pair",
+      "object_id": "object_B",
+      "person_id": "person_A",
+      "status": "HELD",
+      "start_sec": 4.07,
+      "end_sec": 5.33,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Amir",
+      "created_at": "2026-12-03T08:25:42+00:00"
+    }
+  ],
+  "rejected_original_keys": [
+    "object_B|person_A|HELD|4.1|5.3",
+    "object_B|None|UNKNOWN|3.5|4.0",
+    "object_B|person_B|HELD|1.7|3.4",
+    "object_B|None|UNKNOWN|1.2|1.7",
+    "object_B|person_C|HELD|0.0|1.1"
+  ],
+  "review_complete": null,
+  "updated_at": "2026-12-03T08:25:42+00:00"
+}

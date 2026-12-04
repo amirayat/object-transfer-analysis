@@ -1,0 +1,94 @@
+{
+  "video_id": "IMG_1604",
+  "review_required": true,
+  "note": "Events and possession intervals are model-derived; UNKNOWN is not absence of transfer.",
+  "objects": [
+    {
+      "object_id": "object_001",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 152
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 151,
+          "start_sec": 0.0,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_002",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 152
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 151,
+          "start_sec": 0.0,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": []
+    },
+    {
+      "object_id": "object_003",
+      "class_name": "book",
+      "observation_counts": {
+        "UNKNOWN": 135,
+        "HELD:person_003": 17
+      },
+      "possession_intervals": [
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 0,
+          "last_frame": 130,
+          "start_sec": 0.0,
+          "end_sec": 4.333333
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_003",
+          "first_frame": 131,
+          "last_frame": 143,
+          "start_sec": 4.366667,
+          "end_sec": 4.766667
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 144,
+          "last_frame": 144,
+          "start_sec": 4.8,
+          "end_sec": 4.8
+        },
+        {
+          "status": "HELD",
+          "holder_id": "person_003",
+          "first_frame": 145,
+          "last_frame": 148,
+          "start_sec": 4.833333,
+          "end_sec": 4.933333
+        },
+        {
+          "status": "UNKNOWN",
+          "holder_id": null,
+          "first_frame": 149,
+          "last_frame": 151,
+          "start_sec": 4.966667,
+          "end_sec": 5.033333
+        }
+      ],
+      "detected_events": []
+    }
+  ]
+}

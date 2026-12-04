@@ -1,0 +1,124 @@
+{
+  "schema": "dev-identity-map-v1",
+  "split": "development",
+  "status": "proposed_visual_review",
+  "human_confirmed": false,
+  "verified_by": null,
+  "evidence": "Assistant review of results/identity_verification/sheets/<video>_sheet.jpg, cross-checked against GT holder timelines and person descriptions. Not yet confirmed by a human reviewer. Used only as an evaluation/training key; never applied to Config A entities.",
+  "frame_range_convention": "inclusive [first_frame, last_frame] at 30 fps; null means end of clip. Frames outside a fragment range are masked, never negative.",
+  "videos": {
+    "IMG_1586": {
+      "person_map": {"person_A": "person_002", "person_B": "person_001"},
+      "object_map": {
+        "object_A": [{"tracker_object_id": "object_001", "source_track": "book_3", "frames": [0, 116]}]
+      },
+      "training_eligible": true,
+      "notes": "Initial holder A on the right; receiver B on the left."
+    },
+    "IMG_1587": {
+      "person_map": {"person_A": "person_001", "person_B": "person_002"},
+      "object_map": {
+        "object_A": [{"tracker_object_id": "object_001", "source_track": "book_4", "frames": [71, 150]}]
+      },
+      "training_eligible": true,
+      "notes": "GT timeline and notes say B (right, white T-shirt) holds first; GT person description says A is the initial holder. Timeline followed. Book is untracked 0-70 frames (GT B HELD 0-2.6 s), so those frames are masked."
+    },
+    "IMG_1591": {
+      "person_map": {"person_A": "person_002", "person_B": "person_003", "person_C": "person_001"},
+      "object_map": {
+        "object_A": [
+          {"tracker_object_id": "object_001", "source_track": "book_4", "frames": [0, 91]},
+          {"tracker_object_id": "object_002", "source_track": "book_5", "frames": [138, 147]},
+          {"tracker_object_id": "object_003", "source_track": "book_9", "frames": [171, 178]}
+        ]
+      },
+      "training_eligible": true,
+      "notes": "Fragment identity of book_5 and book_9 with book_4 is tentative (same blue-cover book assumed). Frames 92-137 and 148-170 are untracked and masked."
+    },
+    "IMG_1592": {
+      "person_map": {"person_A": "person_003", "person_B": "person_002", "person_C": "person_001"},
+      "object_map": {
+        "object_A": [
+          {"tracker_object_id": "object_001", "source_track": "book_4", "frames": [0, 36]},
+          {"tracker_object_id": "object_002", "source_track": "book_7", "frames": [105, 108]},
+          {"tracker_object_id": "object_003", "source_track": "book_14 + cup_14", "frames": [122, 157]}
+        ]
+      },
+      "training_eligible": true,
+      "notes": "Fragment identity is tentative. object_003 changes class from book to cup inside the fragment (tracker label noise)."
+    },
+    "IMG_1594": {
+      "person_map": {"person_A": "person_003", "person_B": "person_001", "person_C": "person_002"},
+      "object_map": {
+        "object_B": [{"tracker_object_id": "object_002", "source_track": "book_14 + cup_14 + bottle_14", "frames": [18, 170]}],
+        "object_C": [{"tracker_object_id": "object_001", "source_track": "bottle_4", "frames": [0, 233]}]
+      },
+      "training_eligible": true,
+      "notes": "object_002 changes class mid-clip (book, cup, bottle), and the tracker merge is the tracker's own. The book is untracked at frames 171-233 while person_C holds (GT HELD 6.1-7.7 s), so those frames are masked. object_C (black bottle) has no GT intervals, so it is masked, never negative. object_D (black book) is not tracked."
+    },
+    "IMG_1596": {
+      "person_map": {"person_A": "person_002", "person_B": "person_001", "person_C": "person_003"},
+      "object_map": {
+        "object_B": [
+          {"tracker_object_id": "object_002", "source_track": "book_5", "frames": [0, 79]},
+          {"tracker_object_id": "object_003", "source_track": "book_14", "frames": [96, 160]}
+        ],
+        "object_C": [{"tracker_object_id": "object_001", "source_track": "bottle_4", "frames": [0, 160]}]
+      },
+      "training_eligible": true,
+      "notes": "Contact sheet shows the same blue-cover book passing C (right) to B (middle) to A (left), so book_5 and book_14 are mapped to object_B. The black book (object_D) is a separate object and is not tracked. object_C has no GT intervals, so it is masked."
+    },
+    "IMG_1599": {
+      "person_map": {"person_A": "person_001"},
+      "object_map": {},
+      "training_eligible": false,
+      "notes": "The book is never tracked, so no fragments exist and no labels can be attached. Visual pickup appears near 1.2-1.4 s while GT HELD starts at 0.9 s."
+    },
+    "IMG_1600": {
+      "person_map": {"person_A": "person_001"},
+      "object_map": {
+        "object_A": [
+          {"tracker_object_id": "object_001", "source_track": "book_2", "frames": [0, 61]},
+          {"tracker_object_id": "object_002", "source_track": "book_5", "frames": [91, 112]}
+        ]
+      },
+      "training_eligible": true,
+      "notes": "book_2 has gaps inside 0-61. The GT HELD period (2.3-3.8 s) is covered only partly by book_5."
+    },
+    "IMG_1602": {
+      "person_map": {"person_A": "person_003", "person_B": "person_001", "person_C": "person_002"},
+      "object_map": {
+        "object_A": [{"tracker_object_id": "object_002", "source_track": "book_5", "frames": [0, null]}],
+        "object_B": [{"tracker_object_id": "object_003", "source_track": "book_6", "frames": [0, null]}],
+        "object_C": [{"tracker_object_id": "object_001", "source_track": "bottle_4", "frames": [0, null]}]
+      },
+      "training_eligible": true,
+      "assignment_ambiguous": true,
+      "notes": "Two books are tracked. Assignment between object_A and object_B is not verified. Every GT interval is UNHELD, so both labels are NOT_HELD and the assignment does not change any label."
+    },
+    "IMG_1604": {
+      "person_map": {"person_A": "person_003", "person_B": "person_002", "person_C": "person_001"},
+      "object_map": {
+        "object_A": [
+          {"tracker_object_id": "object_001", "source_track": "book_4", "frames": [13, 17]},
+          {"tracker_object_id": "object_002", "source_track": "book_7", "frames": [103, 107]},
+          {"tracker_object_id": "object_003", "source_track": "book_8", "frames": [125, 148]}
+        ]
+      },
+      "training_eligible": true,
+      "notes": "Corrected from frames: C (right, hoodie) initial, B (middle) intermediate, A (left) final. Tracked fragments are short, so most GT HELD frames are masked."
+    },
+    "IMG_1605": {
+      "person_map": {"person_A": "person_002", "person_B": "person_003", "person_C": "person_001"},
+      "object_map": {
+        "object_A": [
+          {"tracker_object_id": "object_001", "source_track": "book_4", "frames": [0, 7]},
+          {"tracker_object_id": "object_002", "source_track": "book_5", "frames": [24, 26]},
+          {"tracker_object_id": "object_003", "source_track": "book_8", "frames": [41, 70]}
+        ]
+      },
+      "training_eligible": false,
+      "notes": "Excluded from training. GT is internally inconsistent: the HANDOVER event list (1.3-1.9 s and 4.1-5.1 s) does not match the holder timeline (A 0-1.3, C 1.8-3.3, B 3.6-4.5 s), the notes say A hands to C while the event list says A to B, and the clip is ~4.5 s long while the last event ends at 5.1 s."
+    }
+  }
+}

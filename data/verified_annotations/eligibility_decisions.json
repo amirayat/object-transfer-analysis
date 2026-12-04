@@ -1,0 +1,23 @@
+{
+  "schema": "eligibility-decisions-v1",
+  "note": "Versioned recording-level training-eligibility decisions. Each decision supersedes only the training_eligible flag in config/identity_verification/dev_identity_map.json, which is not edited. All other readiness checks still apply.",
+  "decisions": {
+    "IMG_1605": {
+      "decision": "eligible",
+      "reviewer": "Madusha",
+      "decided_at": "2026-12-04T03:06:00+00:00",
+      "scope": "Usable supervised frames come only from the reviewer-verified 0.0-1.3 s span in data/verified_annotations/IMG_1605.json (person_002 HELD and person_003/person_001 NOT_HELD for object_A). Frames outside that span stay masked.",
+      "basis": [
+        "Identity verified for person_A->person_002, person_B->person_003, person_C->person_001 (data/verified_annotations/IMG_1605.json).",
+        "HANDOVER events were corrected by the reviewer to A->C (1.3-1.9 s) and C->B (3.6-4.1 s). The corrected version is preserved at data/annotation_versions/IMG_1605/IMG_1605_v2_user_handover_correction.json and is the event annotation checked by the audit.",
+        "Possession intervals are identical in the protected GT and the corrected version, so the training labels do not depend on the event correction.",
+        "Object_A is tracked only in frames 0-7, 24-26 and 41-70. Frames outside those fragments are masked, not negative."
+      ],
+      "event_annotation_version": "../annotation_versions/IMG_1605/IMG_1605_v2_user_handover_correction.json",
+      "known_issues_not_used_for_training": [
+        "The free-text notes in the protected GT still say 'Person B hand the object to person B at 3.6 seconds' and 'Person B holds the object until 5.1 seconds'. These contradict the corrected events and the 4.5 s clip. They are left unchanged for the reviewer to correct.",
+        "The proposed map notes still describe the pre-correction event list. The map is not edited."
+      ]
+    }
+  }
+}

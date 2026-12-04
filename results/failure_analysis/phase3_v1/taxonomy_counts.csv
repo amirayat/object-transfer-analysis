@@ -1,0 +1,1151 @@
+run_label,group,seed,event_set,kind,spec,cause,label,certainty,count
+rules,rules,,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+rules,rules,,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+rules,rules,,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,1
+rules,rules,,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+rules,rules,,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+rules,rules,,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+rules,rules,,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+rules,rules,,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,2
+rules,rules,,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+rules,rules,,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,1
+rules,rules,,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+rules,rules,,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+rules,rules,,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+rules,rules,,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+rules,rules,,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+rules,rules,,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+rules,rules,,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+rules,rules,,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+rules,rules,,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+rules,rules,,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+rules,rules,,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+rules,rules,,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+rules,rules,,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+rules,rules,,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+rules,rules,,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+rules,rules,,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+rules,rules,,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+rules,rules,,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+rules,rules,,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+rules,rules,,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+rules,rules,,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+rules,rules,,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+rules,rules,,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+rules,rules,,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+rules,rules,,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+rules,rules,,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+rules,rules,,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+rules,rules,,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+rules,rules,,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+rules,rules,,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+rules,rules,,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v1_hybrid,v1_hybrid,,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v1_hybrid,v1_hybrid,,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v1_hybrid,v1_hybrid,,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v1_hybrid,v1_hybrid,,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v1_hybrid,v1_hybrid,,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,2
+v1_hybrid,v1_hybrid,,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_hybrid,v1_hybrid,,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v1_hybrid,v1_hybrid,,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v1_hybrid,v1_hybrid,,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_hybrid,v1_hybrid,,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_tcn,v1_tcn,,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v1_tcn,v1_tcn,,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v1_tcn,v1_tcn,,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_tcn,v1_tcn,,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v1_tcn,v1_tcn,,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v1_tcn,v1_tcn,,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v1_tcn,v1_tcn,,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v1_tcn,v1_tcn,,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v1_tcn,v1_tcn,,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_tcn,v1_tcn,,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_tcn,v1_tcn,,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v1_tcn,v1_tcn,,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_tcn,v1_tcn,,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_tcn,v1_tcn,,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v1_tcn,v1_tcn,,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_tcn,v1_tcn,,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v1_tcn,v1_tcn,,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v1_tcn,v1_tcn,,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v1_tcn,v1_tcn,,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v1_tcn,v1_tcn,,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v1_tcn,v1_tcn,,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,2
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s0,v2_hybrid,0,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,4
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,1
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,2
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s1,v2_hybrid,1,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,2
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,1
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,2
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s2,v2_hybrid,2,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,1
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s3,v2_hybrid,3,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,4
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_hybrid_s4,v2_hybrid,4,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s0,v2_tcn,0,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s1,v2_tcn,1,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,3
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,2
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,2
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s2,v2_tcn,2,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,2
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,1
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,2
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,2
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,1
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s3,v2_tcn,3,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,4,track_fragmentation_split,Track fragmentation,confirmed,2
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,6,possession_not_recognised,Incorrect possession classification,probable,3
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,1
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,2
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,1
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,protected_gt,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,2,object_not_detected,Ball/object detection failure,confirmed,1
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,8,possession_ends_early,Premature possession termination,probable,1
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FN,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,1,player_not_detected,Player detection failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,2,object_not_detected,Ball/object detection failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,3,object_no_tracked_fragment,Object tracking failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,4,track_fragmentation_split,Track fragmentation,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,5,identity_unmapped,Identity-resolution failure,unresolved,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,6,event_type_mismatch,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,6,possession_not_recognised,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,6,possession_unknown_dominant,Incorrect possession classification,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,7,possession_arrives_late,Delayed possession recognition,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,8,possession_ends_early,Premature possession termination,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,9,interrupted_gap,Interrupted possession sequence,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,10,spurious_transition,Spurious possession transition,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,11,participant_misattributed,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,11,possession_wrong_holder,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,11,possession_wrong_target,Incorrect participant attribution,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,12,short_possession_run,Insufficient minimum possession duration,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,13,candidate_not_generated,Event candidate generation failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,14,gate_rejection,Event rule rejection,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,15,event_timing_mismatch,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,15,timing_outside_tolerance,Event timing mismatch,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,16,duplicate_prediction,Event matching failure,probable,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,16,greedy_match_conflict,Event matching failure,confirmed,0
+v2_tcn_s4,v2_tcn,4,verified_v2,FP,18,insufficient_evidence,Insufficient diagnostic evidence,unresolved,0

@@ -1,0 +1,118 @@
+{
+  "schema": "dev-verified-annotations-v1",
+  "video_id": "IMG_1586",
+  "identity": {
+    "persons": {
+      "person_A": {
+        "action": "confirmed",
+        "tracker_person_id": "person_002",
+        "proposed_tracker_person_id": "person_002",
+        "reviewer": "Madusha",
+        "decided_at": "2026-12-03T06:04:26+00:00"
+      },
+      "person_B": {
+        "action": "confirmed",
+        "tracker_person_id": "person_001",
+        "proposed_tracker_person_id": "person_001",
+        "reviewer": "Samuel",
+        "decided_at": "2026-12-03T06:33:37+00:00"
+      }
+    },
+    "objects": {
+      "object_A": {
+        "action": "confirmed",
+        "fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 116
+          }
+        ],
+        "proposed_fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 116
+          }
+        ],
+        "reviewer": "Samuel",
+        "decided_at": "2026-12-03T06:33:36+00:00"
+      }
+    }
+  },
+  "intervals": [
+    {
+      "interval_id": "int-001",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "HELD",
+      "start_sec": 0.0,
+      "end_sec": 2.5,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|person_A|HELD|0.0|2.5",
+      "note": "",
+      "reviewer": "Madusha",
+      "created_at": "2026-12-03T06:05:04+00:00"
+    },
+    {
+      "interval_id": "int-002",
+      "scope": "object",
+      "object_id": "object_A",
+      "person_id": null,
+      "status": "UNKNOWN",
+      "start_sec": 2.5,
+      "end_sec": 3.5,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|None|UNKNOWN|2.5|3.5",
+      "note": "",
+      "reviewer": "Madusha",
+      "created_at": "2026-12-03T06:05:39+00:00"
+    },
+    {
+      "interval_id": "int-003",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_B",
+      "status": "HELD",
+      "start_sec": 3.5,
+      "end_sec": 5.0,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|person_B|HELD|3.5|5.0",
+      "note": "",
+      "reviewer": "Madusha",
+      "created_at": "2026-12-03T06:05:44+00:00"
+    },
+    {
+      "interval_id": "int-004",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_B",
+      "status": "HELD",
+      "start_sec": 0.0,
+      "end_sec": 2.5,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Samuel",
+      "created_at": "2026-12-03T06:35:57+00:00"
+    },
+    {
+      "interval_id": "int-005",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "NOT_HELD",
+      "start_sec": 3.5,
+      "end_sec": 3.86,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Samuel",
+      "created_at": "2026-12-03T06:36:50+00:00"
+    }
+  ],
+  "rejected_original_keys": [],
+  "review_complete": null,
+  "updated_at": "2026-12-03T06:36:50+00:00"
+}

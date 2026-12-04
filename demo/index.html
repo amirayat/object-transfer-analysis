@@ -32,6 +32,17 @@
     </section>
 
     <section>
+      <h2>Learned possession: out-of-fold comparison</h2>
+      <p id="oof-protocol" class="note"></p>
+      <div id="oof-table"></div>
+      <p class="note">
+        Rules, TCN and hybrid rows use the same detections, tracks, temporal rules and event matching.
+        These are development-only results. The 6 held-out clips have no learned outputs, and
+        in-sample models are not shown.
+      </p>
+    </section>
+
+    <section>
       <h2>Clips</h2>
       <div class="filters">
         <label>Split
@@ -69,6 +80,12 @@
         The ground truth for IMG_1606 was revised after an earlier team review.
         This is disclosed in the final report (docs/FINAL_REPORT.md).
       </p>
+
+      <div class="mode-select">
+        <label for="poss-mode">Possession mode</label>
+        <select id="poss-mode"></select>
+        <p id="mode-note" class="note"></p>
+      </div>
 
       <div class="videos">
         <figure>

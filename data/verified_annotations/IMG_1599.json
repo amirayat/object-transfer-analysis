@@ -1,0 +1,88 @@
+{
+  "schema": "dev-verified-annotations-v1",
+  "video_id": "IMG_1599",
+  "identity": {
+    "persons": {
+      "person_A": {
+        "action": "confirmed",
+        "tracker_person_id": "person_001",
+        "proposed_tracker_person_id": "person_001",
+        "reviewer": "Denial",
+        "decided_at": "2026-12-04T02:14:50+00:00"
+      }
+    },
+    "objects": {
+      "object_A": {
+        "action": "confirmed",
+        "fragments": [],
+        "proposed_fragments": [],
+        "reviewer": "Denial",
+        "decided_at": "2026-12-03T06:20:44+00:00"
+      }
+    }
+  },
+  "intervals": [
+    {
+      "interval_id": "int-001",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "HELD",
+      "start_sec": 1.133333,
+      "end_sec": 2.6,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Denial",
+      "created_at": "2026-12-04T02:08:08+00:00"
+    },
+    {
+      "interval_id": "int-003",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "NOT_HELD",
+      "start_sec": 0.0,
+      "end_sec": 0.8,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Denial",
+      "created_at": "2026-12-04T02:10:05+00:00"
+    },
+    {
+      "interval_id": "int-004",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "UNKNOWN",
+      "start_sec": 0.8,
+      "end_sec": 1.13,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Denial",
+      "created_at": "2026-12-04T02:11:08+00:00"
+    },
+    {
+      "interval_id": "int-005",
+      "scope": "object",
+      "object_id": "object_A",
+      "person_id": null,
+      "status": "UNHELD",
+      "start_sec": 0.0,
+      "end_sec": 0.8,
+      "source": "manual_verification",
+      "original_key": null,
+      "note": "",
+      "reviewer": "Denial",
+      "created_at": "2026-12-04T02:11:44+00:00"
+    }
+  ],
+  "rejected_original_keys": [
+    "object_A|None|UNHELD|0.0|0.9",
+    "object_A|person_A|HELD|0.9|2.4"
+  ],
+  "review_complete": null,
+  "updated_at": "2026-12-04T02:14:50+00:00"
+}

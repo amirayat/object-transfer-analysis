@@ -1,0 +1,93 @@
+{
+  "schema": "dev-verified-annotations-v1",
+  "video_id": "IMG_1600",
+  "identity": {
+    "persons": {
+      "person_A": {
+        "action": "confirmed",
+        "tracker_person_id": "person_001",
+        "proposed_tracker_person_id": "person_001",
+        "reviewer": "Samuel",
+        "decided_at": "2026-12-03T06:21:44+00:00"
+      }
+    },
+    "objects": {
+      "object_A": {
+        "action": "confirmed",
+        "fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 61
+          },
+          {
+            "tracker_object_id": "object_002",
+            "first_frame": 91,
+            "last_frame": 112
+          }
+        ],
+        "proposed_fragments": [
+          {
+            "tracker_object_id": "object_001",
+            "first_frame": 0,
+            "last_frame": 61
+          },
+          {
+            "tracker_object_id": "object_002",
+            "first_frame": 91,
+            "last_frame": 112
+          }
+        ],
+        "reviewer": "Samuel",
+        "decided_at": "2026-12-03T06:21:48+00:00"
+      }
+    }
+  },
+  "intervals": [
+    {
+      "interval_id": "int-001",
+      "scope": "object",
+      "object_id": "object_A",
+      "person_id": null,
+      "status": "UNHELD",
+      "start_sec": 0.0,
+      "end_sec": 1.6,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|None|UNHELD|0.0|1.6",
+      "note": "",
+      "reviewer": "Samuel",
+      "created_at": "2026-12-03T06:21:56+00:00"
+    },
+    {
+      "interval_id": "int-002",
+      "scope": "object",
+      "object_id": "object_A",
+      "person_id": null,
+      "status": "UNKNOWN",
+      "start_sec": 1.6,
+      "end_sec": 2.3,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|None|UNKNOWN|1.6|2.3",
+      "note": "",
+      "reviewer": "Samuel",
+      "created_at": "2026-12-03T06:21:59+00:00"
+    },
+    {
+      "interval_id": "int-003",
+      "scope": "pair",
+      "object_id": "object_A",
+      "person_id": "person_A",
+      "status": "HELD",
+      "start_sec": 2.3,
+      "end_sec": 3.8,
+      "source": "accepted_original_gt",
+      "original_key": "object_A|person_A|HELD|2.3|3.8",
+      "note": "",
+      "reviewer": "Samuel",
+      "created_at": "2026-12-03T06:22:00+00:00"
+    }
+  ],
+  "rejected_original_keys": [],
+  "review_complete": null,
+  "updated_at": "2026-12-03T06:22:00+00:00"
+}

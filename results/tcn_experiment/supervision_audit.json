@@ -1,0 +1,313 @@
+{
+  "summary": {
+    "split": "development",
+    "recordings": 11,
+    "identity_map": "config/identity_verification/dev_identity_map.json",
+    "identity_map_human_confirmed": false,
+    "recordings_with_verified_held": 9,
+    "recordings_with_verified_unheld": 2,
+    "recordings_with_both_verified_classes": 1,
+    "label_counts_total": {
+      "verified_held": 594,
+      "masked_unknown_interval": 457,
+      "inferred_exclusive_holder": 1006,
+      "masked_no_interval": 2444,
+      "verified_unheld": 633
+    },
+    "note": "Cells are (frame, tracked object, tracked person) inside a mapped fragment. verified_held and verified_unheld are explicit GT statements. inferred_exclusive_holder comes from one-holder-per-HELD-interval semantics and is excluded from the pilot loss. Frames without a mapped fragment are masked, never negative."
+  },
+  "per_recording": [
+    {
+      "video_id": "IMG_1586",
+      "scenario": "simple_handover",
+      "training_eligible": true,
+      "frames": 151,
+      "held_intervals": 2,
+      "unknown_intervals": 1,
+      "verified_held_cells": 87,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 87,
+      "masked_cells": 60,
+      "label_counts": {
+        "verified_held": 87,
+        "masked_unknown_interval": 60,
+        "inferred_exclusive_holder": 87
+      },
+      "per_gt_object": {
+        "object_A": {
+          "verified_held": 87,
+          "masked_unknown_interval": 60,
+          "inferred_exclusive_holder": 87
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1587",
+      "scenario": "simple_handover",
+      "training_eligible": true,
+      "frames": 151,
+      "held_intervals": 2,
+      "unknown_intervals": 1,
+      "verified_held_cells": 51,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 51,
+      "masked_cells": 58,
+      "label_counts": {
+        "inferred_exclusive_holder": 51,
+        "masked_unknown_interval": 56,
+        "verified_held": 51,
+        "masked_no_interval": 2
+      },
+      "per_gt_object": {
+        "object_A": {
+          "inferred_exclusive_holder": 51,
+          "masked_unknown_interval": 56,
+          "verified_held": 51,
+          "masked_no_interval": 2
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1591",
+      "scenario": "chain_a_b_c",
+      "training_eligible": true,
+      "frames": 179,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 84,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 168,
+      "masked_cells": 78,
+      "label_counts": {
+        "inferred_exclusive_holder": 168,
+        "masked_unknown_interval": 78,
+        "verified_held": 84
+      },
+      "per_gt_object": {
+        "object_A": {
+          "inferred_exclusive_holder": 168,
+          "masked_unknown_interval": 78,
+          "verified_held": 84
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1592",
+      "scenario": "chain_a_b_c",
+      "training_eligible": true,
+      "frames": 194,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 61,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 122,
+      "masked_cells": 48,
+      "label_counts": {
+        "verified_held": 61,
+        "inferred_exclusive_holder": 122,
+        "masked_unknown_interval": 48
+      },
+      "per_gt_object": {
+        "object_A": {
+          "verified_held": 61,
+          "inferred_exclusive_holder": 122,
+          "masked_unknown_interval": 48
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1594",
+      "scenario": "two_objects",
+      "training_eligible": true,
+      "frames": 234,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 123,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 246,
+      "masked_cells": 792,
+      "label_counts": {
+        "verified_held": 123,
+        "masked_no_interval": 720,
+        "masked_unknown_interval": 72,
+        "inferred_exclusive_holder": 246
+      },
+      "per_gt_object": {
+        "object_B": {
+          "verified_held": 123,
+          "masked_no_interval": 18,
+          "masked_unknown_interval": 72,
+          "inferred_exclusive_holder": 246
+        },
+        "object_C": {
+          "masked_no_interval": 702
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1596",
+      "scenario": "two_objects",
+      "training_eligible": true,
+      "frames": 161,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 104,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 208,
+      "masked_cells": 606,
+      "label_counts": {
+        "inferred_exclusive_holder": 208,
+        "masked_no_interval": 516,
+        "masked_unknown_interval": 90,
+        "verified_held": 104
+      },
+      "per_gt_object": {
+        "object_B": {
+          "inferred_exclusive_holder": 208,
+          "masked_no_interval": 33,
+          "masked_unknown_interval": 90,
+          "verified_held": 104
+        },
+        "object_C": {
+          "masked_no_interval": 483
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1599",
+      "scenario": "put_down_pick_up",
+      "training_eligible": false,
+      "frames": 79,
+      "held_intervals": 1,
+      "unknown_intervals": 0,
+      "verified_held_cells": 0,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 0,
+      "masked_cells": 0,
+      "label_counts": {},
+      "per_gt_object": {},
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1600",
+      "scenario": "put_down_pick_up",
+      "training_eligible": true,
+      "frames": 113,
+      "held_intervals": 1,
+      "unknown_intervals": 1,
+      "verified_held_cells": 22,
+      "verified_unheld_cells": 48,
+      "inferred_not_held_cells": 0,
+      "masked_cells": 14,
+      "label_counts": {
+        "verified_unheld": 48,
+        "masked_unknown_interval": 14,
+        "verified_held": 22
+      },
+      "per_gt_object": {
+        "object_A": {
+          "verified_unheld": 48,
+          "masked_unknown_interval": 14,
+          "verified_held": 22
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1602",
+      "scenario": "no_transfer",
+      "training_eligible": true,
+      "frames": 199,
+      "held_intervals": 0,
+      "unknown_intervals": 0,
+      "verified_held_cells": 0,
+      "verified_unheld_cells": 585,
+      "inferred_not_held_cells": 0,
+      "masked_cells": 1206,
+      "label_counts": {
+        "verified_unheld": 585,
+        "masked_no_interval": 1206
+      },
+      "per_gt_object": {
+        "object_A": {
+          "verified_unheld": 99,
+          "masked_no_interval": 498
+        },
+        "object_B": {
+          "verified_unheld": 243,
+          "masked_no_interval": 354
+        },
+        "object_C": {
+          "verified_unheld": 243,
+          "masked_no_interval": 354
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1604",
+      "scenario": "brief_occlusion",
+      "training_eligible": true,
+      "frames": 152,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 34,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 68,
+      "masked_cells": 0,
+      "label_counts": {
+        "inferred_exclusive_holder": 68,
+        "verified_held": 34
+      },
+      "per_gt_object": {
+        "object_A": {
+          "inferred_exclusive_holder": 68,
+          "verified_held": 34
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    },
+    {
+      "video_id": "IMG_1605",
+      "scenario": "brief_occlusion",
+      "training_eligible": false,
+      "frames": 136,
+      "held_intervals": 3,
+      "unknown_intervals": 2,
+      "verified_held_cells": 28,
+      "verified_unheld_cells": 0,
+      "inferred_not_held_cells": 56,
+      "masked_cells": 39,
+      "label_counts": {
+        "verified_held": 28,
+        "inferred_exclusive_holder": 56,
+        "masked_unknown_interval": 39
+      },
+      "per_gt_object": {
+        "object_A": {
+          "verified_held": 28,
+          "inferred_exclusive_holder": 56,
+          "masked_unknown_interval": 39
+        }
+      },
+      "unmapped_tracked_objects": [],
+      "unmapped_tracked_persons": []
+    }
+  ]
+}

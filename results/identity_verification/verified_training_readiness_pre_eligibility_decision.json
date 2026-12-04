@@ -1,0 +1,466 @@
+{
+  "schema": "dev-training-readiness-v1",
+  "generated_at": "2026-12-04T03:03:10+00:00",
+  "note": "Data-sufficiency audit of reviewer-verified annotations for development recordings. It does not train, fit or evaluate any model. Missing or pending labels are never NOT_HELD.",
+  "training_ready_recordings": [
+    "IMG_1586",
+    "IMG_1587",
+    "IMG_1591",
+    "IMG_1592",
+    "IMG_1594",
+    "IMG_1596",
+    "IMG_1600",
+    "IMG_1604"
+  ],
+  "recordings": {
+    "IMG_1586": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 116,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 12,
+        "negative": 11,
+        "masked": 279
+      },
+      "gt_intervals": {
+        "accepted": 3,
+        "rejected": 0,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 5,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 1,
+      "verified_seconds": {
+        "object_A|HELD": 6.5,
+        "object_A|NOT_HELD": 0.36,
+        "object_A|UNKNOWN": 1.0
+      },
+      "review_flags": [
+        "GT HELD object_A 3.5-5.0s: 33 frame(s) not covered by tracked fragments",
+        "object_A: shared holding: person_A and person_B both HELD (0.0-2.5s, masked)"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1587": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 80,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 49,
+        "negative": 7,
+        "masked": 246
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 2,
+        "pending": 1,
+        "masked": 0
+      },
+      "verified_intervals": 5,
+      "verified_held_intervals": 2,
+      "verified_negative_intervals": 1,
+      "verified_seconds": {
+        "object_A|HELD": 4.0,
+        "object_A|NOT_HELD": 2.6,
+        "object_A|UNKNOWN": 2.0
+      },
+      "review_flags": [
+        "1 original GT interval(s) pending review",
+        "GT HELD object_A 0.0-2.6s: 71 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1591": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 110,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 77,
+        "negative": 80,
+        "masked": 380
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 5,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 7,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 4,
+      "verified_seconds": {
+        "object_A|HELD": 3.4,
+        "object_A|NOT_HELD": 2.8
+      },
+      "review_flags": [
+        "object_A has 3 track fragments",
+        "GT HELD object_A 1.833-3.833s: 23 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 4.633-5.958s: 23 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1592": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 70,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 48,
+        "negative": 118,
+        "masked": 416
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 5,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 15,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 8,
+      "verified_seconds": {
+        "object_A|HELD": 4.69,
+        "object_A|NOT_HELD": 11.12,
+        "object_A|UNKNOWN": 3.48
+      },
+      "review_flags": [
+        "object_A has 3 track fragments",
+        "GT HELD object_A 0.0-1.85s: 19 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 2.5-4.65s: 43 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 5.2-6.46s: 36 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1594": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_B": {
+          "action": "confirmed",
+          "usable_frames": 144,
+          "status": "confirmed"
+        },
+        "object_C": {
+          "action": "confirmed",
+          "usable_frames": 234,
+          "status": "confirmed"
+        },
+        "object_D": {
+          "action": "confirmed",
+          "usable_frames": 0,
+          "status": "reviewed_not_tracked"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 108,
+        "negative": 252,
+        "masked": 1746
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 5,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 15,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 8,
+      "verified_seconds": {
+        "object_B|HELD": 6.14,
+        "object_B|NOT_HELD": 13.91,
+        "object_B|UNKNOWN": 3.26
+      },
+      "review_flags": [
+        "no tracked fragment for object_D",
+        "GT HELD object_B 0.0-3.4s: 18 frame(s) not covered by tracked fragments",
+        "GT HELD object_B 6.1-7.7s: 48 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1596": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_B": {
+          "action": "confirmed",
+          "usable_frames": 118,
+          "status": "confirmed"
+        },
+        "object_C": {
+          "action": "confirmed",
+          "usable_frames": 161,
+          "status": "confirmed"
+        },
+        "object_D": {
+          "action": "confirmed",
+          "usable_frames": 0,
+          "status": "reviewed_not_tracked"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 87,
+        "negative": 192,
+        "masked": 1170
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 5,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 14,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 7,
+      "verified_seconds": {
+        "object_B|HELD": 4.07,
+        "object_B|NOT_HELD": 8.74,
+        "object_B|UNKNOWN": 2.52
+      },
+      "review_flags": [
+        "object_B has 2 track fragments",
+        "no tracked fragment for object_D",
+        "GT HELD object_B 1.7-3.4s: 16 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1599": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 0,
+          "status": "reviewed_not_tracked"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 0,
+        "negative": 0,
+        "masked": 79
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 2,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 4,
+      "verified_held_intervals": 1,
+      "verified_negative_intervals": 2,
+      "verified_seconds": {
+        "object_A|HELD": 1.467,
+        "object_A|NOT_HELD": 0.8,
+        "object_A|UNHELD": 0.8,
+        "object_A|UNKNOWN": 0.33
+      },
+      "review_flags": [
+        "map: training_eligible is false",
+        "no tracked fragment for object_A",
+        "GT HELD object_A 0.9-2.4s: 45 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": false,
+      "readiness_reasons": [
+        "MISSING_OBJECT_TRACK",
+        "map marks recording training-ineligible",
+        "no usable positive HELD frame",
+        "no usable negative frame"
+      ]
+    },
+    "IMG_1600": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 69,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 16,
+        "negative": 43,
+        "masked": 54
+      },
+      "gt_intervals": {
+        "accepted": 3,
+        "rejected": 0,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 3,
+      "verified_held_intervals": 1,
+      "verified_negative_intervals": 1,
+      "verified_seconds": {
+        "object_A|HELD": 1.5,
+        "object_A|UNHELD": 1.6,
+        "object_A|UNKNOWN": 0.7
+      },
+      "review_flags": [
+        "object_A has 2 track fragments",
+        "GT HELD object_A 2.3-3.8s: 22 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1602": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 199,
+          "status": "confirmed"
+        },
+        "object_B": {
+          "action": "confirmed",
+          "usable_frames": 199,
+          "status": "confirmed"
+        },
+        "object_C": {
+          "action": "confirmed",
+          "usable_frames": 199,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 0,
+        "negative": 1782,
+        "masked": 9
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 0,
+        "pending": 3,
+        "masked": 0
+      },
+      "verified_intervals": 12,
+      "verified_held_intervals": 0,
+      "verified_negative_intervals": 12,
+      "verified_seconds": {
+        "object_A|NOT_HELD": 19.8,
+        "object_A|UNHELD": 6.6,
+        "object_B|NOT_HELD": 19.8,
+        "object_B|UNHELD": 6.6,
+        "object_C|NOT_HELD": 19.8,
+        "object_C|UNHELD": 6.6
+      },
+      "review_flags": [
+        "map: identity assignment is ambiguous",
+        "3 original GT interval(s) pending review"
+      ],
+      "training_ready": false,
+      "readiness_reasons": [
+        "no verified HELD interval"
+      ]
+    },
+    "IMG_1604": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 33,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 33,
+        "negative": 14,
+        "masked": 409
+      },
+      "gt_intervals": {
+        "accepted": 5,
+        "rejected": 0,
+        "pending": 0,
+        "masked": 0
+      },
+      "verified_intervals": 9,
+      "verified_held_intervals": 3,
+      "verified_negative_intervals": 4,
+      "verified_seconds": {
+        "object_A|HELD": 4.0,
+        "object_A|NOT_HELD": 5.533,
+        "object_A|UNKNOWN": 1.1
+      },
+      "review_flags": [
+        "object_A has 3 track fragments",
+        "GT HELD object_A 0.0-1.3s: 34 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 1.9-3.6s: 46 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 4.1-5.1s: 5 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": true,
+      "readiness_reasons": []
+    },
+    "IMG_1605": {
+      "identity_verified": true,
+      "unverified_identities": [],
+      "object_tracking": {
+        "object_A": {
+          "action": "confirmed",
+          "usable_frames": 41,
+          "status": "confirmed"
+        }
+      },
+      "usable_training_frames": {
+        "positive": 11,
+        "negative": 22,
+        "masked": 375
+      },
+      "gt_intervals": {
+        "accepted": 0,
+        "rejected": 0,
+        "pending": 5,
+        "masked": 0
+      },
+      "verified_intervals": 3,
+      "verified_held_intervals": 1,
+      "verified_negative_intervals": 2,
+      "verified_seconds": {
+        "object_A|HELD": 1.3,
+        "object_A|NOT_HELD": 2.6
+      },
+      "review_flags": [
+        "map: training_eligible is false",
+        "object_A has 3 track fragments",
+        "5 original GT interval(s) pending review",
+        "GT HELD object_A 0.0-1.3s: 28 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 1.8-3.3s: 28 frame(s) not covered by tracked fragments",
+        "GT HELD object_A 3.6-4.5s: 27 frame(s) not covered by tracked fragments"
+      ],
+      "training_ready": false,
+      "readiness_reasons": [
+        "map marks recording training-ineligible"
+      ]
+    }
+  }
+}

@@ -59,6 +59,8 @@ tr.clickable { cursor: pointer; }
 tr.clickable:hover, tr.clickable:focus { background: #ebf8ff; outline: none; }
 
 .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+.mode-select { margin: 12px 0; }
+.mode-select label { font-weight: 600; margin-right: 8px; }
 figure { margin: 0; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-bottom: 4px; }
 video { width: 100%; background: #000; border-radius: 4px; }

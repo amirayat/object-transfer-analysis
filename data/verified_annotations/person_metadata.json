@@ -1,0 +1,24 @@
+{
+  "schema": "person-metadata-v1",
+  "note": "Display-only corrections to original GT person descriptions. data/annotations/*.json is not edited. Labels never read these descriptions.",
+  "videos": {
+    "IMG_1587": {
+      "person_A": {
+        "description": "Receiver (left person, cream shirt, tracked as person_001). Takes the book from person_B at about 2.6-3.5 s and holds it until the end.",
+        "original_gt_description": "Initial book holder (identify by appearance or starting position after video review)",
+        "reason": "The original text contradicts the GT possession timeline, where person_B is the first HELD holder (0.0-2.6 s). Visual check of results/identity_verification/sheets/IMG_1587_sheet.jpg: the book is in the right-hand person's hand at frame 0 and passes to the left person around frames 82-109.",
+        "status": "reviewer_correction_display_only",
+        "requested_by": "Madusha",
+        "recorded_by": "Copilot assistant, following the reviewer's instruction"
+      },
+      "person_B": {
+        "description": "Initial holder (right person, white T-shirt, tracked as person_002). Holds the book from 0.0 to 2.6 s, then hands it to person_A.",
+        "original_gt_description": "Book receiver (identify by appearance or starting position after video review)",
+        "reason": "The original text contradicts the GT possession timeline and the contact sheet, as described for person_A.",
+        "status": "reviewer_correction_display_only",
+        "requested_by": "Madusha",
+        "recorded_by": "Copilot assistant, following the reviewer's instruction"
+      }
+    }
+  }
+}

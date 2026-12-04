@@ -1,0 +1,556 @@
+{
+  "runs": {
+    "rules": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1599": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v1_tcn": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v1_hybrid": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_tcn_s0": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_hybrid_s0": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_tcn_s1": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_hybrid_s1": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_tcn_s2": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_hybrid_s2": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_tcn_s3": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_hybrid_s3": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_tcn_s4": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    },
+    "v2_hybrid_s4": {
+      "IMG_1586": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1587": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1591": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1592": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1594": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1596": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1600": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1602": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1604": {
+        "exact": true,
+        "mismatches": []
+      },
+      "IMG_1605": {
+        "exact": true,
+        "mismatches": []
+      }
+    }
+  },
+  "all_exact": true,
+  "problems": []
+}

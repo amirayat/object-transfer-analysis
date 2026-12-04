@@ -1,8 +1,9 @@
 """Build demo/data.js, the data file for the static demo page.
 
 Reads existing outputs only: the split manifest, the ground-truth annotations,
-the frozen Config A development run, the single held-out run and the two
-evaluation CSVs. Writes demo/data.js. Nothing under data/ or results/ is changed.
+the frozen Config A development run, the single held-out run, the two
+evaluation CSVs and the pilot_v1 / pilot_v2 out-of-fold evaluation summaries.
+Writes demo/data.js. Nothing under data/ or results/ is changed.
 
 Run from the repository root:
     .venv/bin/python scripts/build_demo_data.py
@@ -13,9 +14,14 @@ import csv
 import json
 import os
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'src' / 'dashboard'))
+
+import comparison_data  # noqa: E402
+
 MANIFEST = ROOT / 'data/splits/manifest.csv'
 ANNOTATIONS = ROOT / 'data/annotations'
 DEV_RUN = ROOT / 'results/experiments/A_default'
@@ -24,6 +30,44 @@ OUTPUT = ROOT / 'demo/data.js'
 DEMO_DIR = OUTPUT.parent
 MEDIA_DIR = DEMO_DIR / 'media'
 MATCH_TOLERANCE_SEC = 1.0  # Default of src/evaluation/evaluate_events.py.
+LEARNED_MODE_REASON = (
+    'Learned possession outputs are out-of-fold and exist only for the development '
+    'recordings. They are shown in the Streamlit comparison dashboard '
+    '(src/dashboard/comparison_app.py). This static page shows the aggregated '
+    'out-of-fold table instead of per-clip learned timelines.'
+)
+
+
+def possession_mode_status() -> dict:
+    """Describe which possession modes this static page can show.
+
+    Per-clip outputs are embedded only for the rules mode. The learned modes are
+    marked unavailable here; their out-of-fold metrics are in learned_evaluation.
+    In-sample final models are never shown.
+    """
+    status = {'rules': {'available': True, 'reason': 'Original geometric estimator (Config A).'}}
+    for mode in comparison_data.MODE_ORDER:
+        if mode != 'rules':
+            status[mode] = {'available': False, 'reason': LEARNED_MODE_REASON}
+    return status
+
+
+def learned_evaluation() -> dict:
+    """Return the out-of-fold possession and event comparison for the learned modes."""
+    rows = comparison_data.oof_comparison()
+    if rows is None:
+        raise SystemExit('pilot_v1 or pilot_v2 evaluation summary is missing; run the evaluation scripts first')
+    return {
+        'protocol': (
+            'Out-of-fold predictions only: leave-one-recording-out over the 10 development '
+            'recordings with usable verified supervision (IMG_1599 has no tracked object '
+            'fragments and is excluded). Held-out clips were not used for training, validation '
+            'or thresholds. Final models fitted on all development recordings are in-sample '
+            'and are not reported.'
+        ),
+        'statistics': 'v1 values are one run. v2 values are mean ± sample standard deviation over seeds 0-4.',
+        'rows': rows,
+    }
 
 
 def web_path(path: Path) -> str:
@@ -152,6 +196,8 @@ def main() -> None:
     payload = {
         'config': 'Config A (frozen)',
         'match_tolerance_sec': MATCH_TOLERANCE_SEC,
+        'possession_modes': possession_mode_status(),
+        'learned_evaluation': learned_evaluation(),
         'settings': clips[0]['settings'],
         'summary': {
             'development': summarise([clip['metrics'] for clip in clips if clip['split'] == 'development']),
