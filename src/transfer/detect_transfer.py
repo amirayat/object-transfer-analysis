@@ -25,6 +25,9 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from post_rules import (apply_joined_names, join_object_names, read_object_tracks,
+                        remember_last_holder)
+
 
 def load_frames(path: Path) -> tuple[str, list[dict]]:
     frames: list[dict] = []
@@ -240,14 +243,30 @@ def main() -> None:
     parser.add_argument("--bridge-unknown-frames", type=int, default=2)
     parser.add_argument("--max-transition-sec", type=float, default=1.2)
     parser.add_argument("--cooldown-sec", type=float, default=0.6)
+    parser.add_argument("--join-names-entities", type=Path, default=None,
+                        help="EXPERIMENTAL, off by default: *_entities.jsonl used to join "
+                             "broken object IDs")
+    parser.add_argument("--remember-holder-frames", type=int, default=0,
+                        help="EXPERIMENTAL, off by default (0): keep the last holder through "
+                             "up to this many UNKNOWN frames (tested value: 60)")
     args = parser.parse_args()
     if args.min_held_frames <= 0 or args.min_unheld_frames <= 0 or args.bridge_unknown_frames < 0:
         parser.error("frame thresholds must be positive (bridge-unknown-frames may be zero)")
     if args.max_transition_sec <= 0 or args.cooldown_sec < 0:
         parser.error("max-transition-sec must be positive and cooldown-sec nonnegative")
 
+    if args.remember_holder_frames < 0:
+        parser.error("remember-holder-frames must be zero or positive")
+
     video_id, frames = load_frames(args.input)
+    joined = {}
+    if args.join_names_entities:
+        mapping = join_object_names(read_object_tracks(args.join_names_entities))
+        joined = {old: new for old, new in mapping.items() if old != new}
+        frames = apply_joined_names(frames, mapping)
     observations = get_observations(frames)
+    if args.remember_holder_frames:
+        observations = remember_last_holder(observations, args.remember_holder_frames)
     if not observations:
         print("WARNING: no objects in possession file; reporting zero events")
     events, diagnostics = build_events(video_id, observations,
@@ -273,6 +292,11 @@ def main() -> None:
         "events": events,
         "diagnostics": diagnostics,
     }
+    if args.join_names_entities or args.remember_holder_frames:
+        payload["experimental_post_rules"] = {
+            "joined_object_ids": joined,
+            "remember_holder_frames": args.remember_holder_frames,
+        }
     output_json.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     save_csv(output_csv, events)
     print(f"Read {len(frames)} frames for {video_id}")
