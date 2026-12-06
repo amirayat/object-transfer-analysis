@@ -1,12 +1,4 @@
 """Run detection -> provisional/verified IDs -> pose -> temporal events -> history on recorded clips.
-
-First check one development clip:
-    python scripts/run_batch.py --split development --limit 1
-Then process all development clips:
-    python scripts/run_batch.py --split development
-Run test clips only after setting all scenario labels and freezing thresholds:
-    python scripts/run_batch.py --split test
-
 Outputs are separated by video: results/<video_id>/tracking, interaction, transfer, history.
 """
 from __future__ import annotations
@@ -24,7 +16,7 @@ def execute(label: str, cmd: list[str], output: Path, *, dry_run: bool, force: b
         return 'skipped'
     print('  ', label, ':', ' '.join(cmd), flush=True)
     if not dry_run:
-        subprocess.run(cmd, check=True)
+        subprocess.run(cmd, check=True)  # check=True — Raises an exception if the command fails (returns a nonzero exit code).
     return 'planned' if dry_run else 'completed'
 
 
@@ -36,13 +28,13 @@ def main():
     p.add_argument('--results-dir', type=Path, default=Path('results'))
     p.add_argument('--split', choices=['development', 'test', 'all'], default='development')
     p.add_argument('--limit', type=int, default=0)
-    p.add_argument('--model', default='yolo11s.pt')
+    p.add_argument('--model', default='yolo11s.pt') #detector/tracking
     p.add_argument('--tracker', default='botsort.yaml')
     p.add_argument('--imgsz', type=int, default=960)
-    p.add_argument('--conf', type=float, default=0.15)
-    p.add_argument('--pose-model', default='yolo11n-pose.pt')
+    p.add_argument('--conf', type=float, default=0.15) #minimum detection confidence
+    p.add_argument('--pose-model', default='yolo11n-pose.pt') #pose estimation model
     p.add_argument('--pose-imgsz', type=int, default=640)
-    p.add_argument('--max-frames', type=int, default=0)
+    p.add_argument('--max-frames', type=int, default=0) #stops tracking after N frames, for debugging
     p.add_argument('--infer-unheld', action='store_true', help='Experimental provisional PUT_DOWN/PICKUP cue')
     p.add_argument('--evidence-possession', action='store_true',
                    help='Experimental Config F1 possession (motion consistency, holder continuity)')

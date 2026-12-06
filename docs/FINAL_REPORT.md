@@ -374,6 +374,16 @@ The lecturer asked for subsystem-level evaluation. The status of each subsystem 
 
 **Learned possession (TCN and hybrid, optional experiment).** A causal dilated TCN and a hybrid mode were implemented, trained in two development-only pilots (`pilot_v1`, and `pilot_v2` with five seeds), and evaluated out-of-fold on 10 development recordings. The TCN did **not** improve event F1 over the original rules. Event F1 was 0.571 for rules, 0.421 for TCN v1, 0.500 for hybrid v1, 0.404 ± 0.039 for TCN v2 and 0.484 ± 0.035 for hybrid v2. The rules value is on the same 10-recording, 15-event scope as the learned modes, so it differs from the 0.545 Config A development figure. The learned modes were not evaluated on the six held-out clips. Details and the per-recording tables: [TCN_EXPERIMENT.md](TCN_EXPERIMENT.md). The rules mode remains the default and produces the results above.
 
+**Evaluation scopes.** Four different scopes appear in this report. Do not compare numbers across rows without checking the scope.
+
+| Result | Recordings | GT events | Modes | Event F1 | Source |
+|---|---|---|---|---|---|
+| Config A, development | 11 (incl. IMG_1599) | 16 | Rules (Config A) | 0.545 (TP 6, FP 0, FN 10) | `results/development_event_evaluation.csv`, `results/failure_analysis/phase3_v1/summary.json` |
+| Learned-mode comparison, out-of-fold | 10 (IMG_1599 excluded) | 15 | Rules, TCN v1/v2, Hybrid v1/v2 | 0.571 for Rules (TP 6, FP 0, FN 9), 0.421, 0.404 ± 0.039, 0.500, 0.484 ± 0.035 | `results/tcn_experiment/pilot_v1/evaluation/event_per_video.csv`, `results/tcn_experiment/pilot_v1/evaluation/evaluation_summary.json` |
+| Held-out test, run once | 6 | 7 | Rules (Config A) only | 0.250 (TP 1, FP 0, FN 6) | `results/test_frozen_v1/test_event_evaluation.csv` |
+
+The Rules result on the 10-recording scope (0.571) and the 11-recording scope (0.545) differ by one missed event, IMG_1599, which has no tracked object and is excluded from the learned-mode scope. The learned modes were never run on the held-out clips, so no held-out comparison of Rules, TCN and Hybrid exists. Held-out results must not be combined with the development tables.
+
 **Rules vs TCN vs Hybrid (out-of-fold, development only).** Event scope: 10 recordings, 15 ground-truth events, IMG_1599 excluded. Possession scope: pooled verified cells, out-of-fold. v1 is a single run and v2 is the mean ± standard deviation over seeds 0–4. Rules is deterministic.
 
 | Mode | Event F1 | Possession HELD F1 |

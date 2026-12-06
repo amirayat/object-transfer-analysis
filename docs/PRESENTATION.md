@@ -72,12 +72,15 @@ Only the possession stage changes between modes. Tracking, the transfer detector
 
 - **The TCN did not improve event F1 over the rules.**
 - Rules and the learned modes use different scopes (10 or 11 recordings, 15 or 16 events), so do not compare the 0.545 and 0.571 figures directly.
+- Scope key: 0.545 is Config A on 11 development recordings (16 events). 0.571 is Rules on the 10-recording learned-mode scope (15 events, IMG_1599 excluded). Source: `results/tcn_experiment/pilot_v1/evaluation/event_per_video.csv`.
 - Possession HELD F1 on the out-of-fold cells (pooled, verified cells): rules 0.947, TCN v2 0.922 ± 0.009, hybrid v2 0.954 ± 0.003. Balanced accuracy is 0.956, 0.932 ± 0.007 and 0.960 ± 0.002 respectively. The hybrid does not clearly beat rules.
 - Five seeds do not establish statistical significance.
 
 ---
 
 ## 8. Held-out test (Config A only, run once)
+
+- Only the original Rules configuration (Config A) was run on the six held-out clips. TCN and Hybrid have no held-out results. Held-out numbers are not mixed with the development tables above.
 
 - TP 1, FP 0, FN 6. Precision 1.000, recall 0.143, F1 0.250.
 - Per-clip: IMG_1589 HANDOVER matched; IMG_1593, IMG_1597, IMG_1601, IMG_1606 missed; IMG_1603 (no transfer) correct.

@@ -27,7 +27,7 @@ def parse_args():
     parser.add_argument("--video", type=Path, default=None)
     parser.add_argument("--model", default="yolo11s.pt")
     parser.add_argument("--imgsz", type=int, default=1280)
-    parser.add_argument("--conf", type=float, default=0.15)
+    parser.add_argument("--conf", type=float, default=0.15) #minimum detection confidence
     parser.add_argument("--tracker", default="botsort.yaml")
     parser.add_argument("--output", type=Path, default=Path("results/tracking"))
     parser.add_argument("--classes", type=int, nargs="+", default=TARGET_CLASSES)
@@ -88,7 +88,7 @@ def main():
                     classes=args.classes,
                     conf=args.conf,
                     imgsz=args.imgsz,
-                    verbose=False,
+                    verbose=False, #Suppresses detailed console logs
                 )[0]
 
                 tracks = []
