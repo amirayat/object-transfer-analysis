@@ -26,8 +26,16 @@ python src/transfer/detect_transfer.py \
 | Development (11) | remember holder | 7 | 0 | 9 | 1.000 | 0.438 | 0.609 | 0.408 |
 | Development (11) | join names | 7 | 0 | 9 | 1.000 | 0.438 | 0.609 | 0.444 |
 | Development (11) | both | 8 | 0 | 8 | 1.000 | 0.500 | 0.667 | 0.413 |
+| Development (10, without IMG_1599) | none | 6 | 0 | 9 | 1.000 | 0.400 | 0.571 | 0.404 |
+| Development (10, without IMG_1599) | remember holder | 7 | 0 | 8 | 1.000 | 0.467 | 0.636 | 0.408 |
+| Development (10, without IMG_1599) | join names | 7 | 0 | 8 | 1.000 | 0.467 | 0.636 | 0.444 |
+| Development (10, without IMG_1599) | both | 8 | 0 | 7 | 1.000 | 0.533 | 0.696 | 0.413 |
 | Test (6), second use | none | 2 | 0 | 5 | 1.000 | 0.286 | 0.444 | 0.392 |
 | Test (6), second use | both | 4 | 1 | 3 | 0.800 | 0.571 | 0.667 | 0.483 |
+
+The 10-video rows use the recordings of the TCN/Hybrid comparison (15 events), for reference.
+They are not a direct comparison with the learned modes: these rules were designed after
+studying these recordings, while the learned modes are scored out-of-fold.
 
 The test rows come from one run on another machine with the code from `main`
 (before this branch). They are not the team's frozen test run, which reported 1 of 7.
