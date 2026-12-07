@@ -567,7 +567,7 @@ parameter was changed in response to them.
 Every v2 number above is out-of-fold. Each recording is scored only by the fold
 model that did not train on it. The `final_all_dev.pt` checkpoints are fitted
 on all ten development recordings. They are in-sample and are not evaluation
-results. They are kept as artifacts only. The dashboard and the static demo do
+results. They are kept as artifacts only. The dashboard does
 not display them, and they never enter the tables in this section.
 
 ### Comparative analysis

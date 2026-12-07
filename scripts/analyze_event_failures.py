@@ -159,7 +159,7 @@ def analyse_run(spec: RunSpec, vid: str, event_set: str, expected: list, ctx: di
                        secondary_causes="", evidence="")
         else:
             report = fc.classify_fn(run, gt, persons, objects, pred_to_gt, TOL)
-            row.update(outcome="FN", pred_event_id="", identity="no_prediction",
+            row.update(outcome="FN", pred_event_id="", identity=ev.identity_status(gt, {}, persons, objects),
                        midpoint_error_sec="", abs_start_error_sec="", abs_end_error_sec="",
                        **cause_fields(report))
         event_rows.append(row)
@@ -188,25 +188,20 @@ FP_FIELDS = ["run_label", "group", "family", "mode", "seed", "event_set", "video
 
 
 def taxonomy_rows(event_rows: list, fp_rows: list) -> list[dict]:
-    """Primary-cause counts per run label, event set, kind and cause, including causes with zero occurrences.
-
-    Event sets are kept separate: verified_v2 re-scores IMG_1605 under a different GT, so its FNs are
-    not additional misses of the protected ground truth.
-    """
+    """Primary-cause counts per run label, kind and cause, including causes with zero occurrences."""
     counts = Counter()
     for r in event_rows:
         if r["outcome"] == "FN":
-            counts[(r["run_label"], r["group"], r["seed"], r["event_set"], "FN", r["primary_cause"])] += 1
+            counts[(r["run_label"], r["group"], r["seed"], "FN", r["primary_cause"])] += 1
     for r in fp_rows:
-        counts[(r["run_label"], r["group"], r["seed"], r["event_set"], "FP", r["primary_cause"])] += 1
+        counts[(r["run_label"], r["group"], r["seed"], "FP", r["primary_cause"])] += 1
     rows = []
-    for label_key in sorted({(r["run_label"], r["group"], r["seed"], r["event_set"]) for r in event_rows + fp_rows}):
+    for label_key in sorted({(r["run_label"], r["group"], r["seed"]) for r in event_rows + fp_rows}):
         for kind in ("FN", "FP"):
             for cause, (spec, label, certainty) in sorted(fc.CAUSES.items(), key=lambda kv: (kv[1][0], kv[0])):
                 rows.append({"run_label": label_key[0], "group": label_key[1], "seed": label_key[2],
-                             "event_set": label_key[3], "kind": kind, "spec": spec, "cause": cause,
-                             "label": label, "certainty": certainty,
-                             "count": counts[(*label_key, kind, cause)]})
+                             "kind": kind, "spec": spec, "cause": cause, "label": label,
+                             "certainty": certainty, "count": counts[(*label_key, kind, cause)]})
     return rows
 
 
@@ -294,7 +289,7 @@ def main(argv=None) -> int:
     write("fn_causes.csv", [r for r in event_rows if r["outcome"] == "FN"], EVENT_FIELDS)
     write("fp_causes.csv", fp_rows, FP_FIELDS)
     tax = taxonomy_rows(event_rows, fp_rows)
-    write("taxonomy_counts.csv", tax, ["run_label", "group", "seed", "event_set", "kind", "spec", "cause", "label",
+    write("taxonomy_counts.csv", tax, ["run_label", "group", "seed", "kind", "spec", "cause", "label",
                                        "certainty", "count"])
     write("cross_check.csv", cross_checks, ["run_label", "event_set", "video_id", "computed", "saved_csv", "match"])
 
