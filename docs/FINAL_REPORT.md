@@ -477,7 +477,7 @@ Listed in priority order for the next iteration.
 
 The held-out command was run once and must not be repeated for tuning. The log and outputs are in `results/test_frozen_v1/` and `results/test_frozen_v1.log`.
 
-**Demo page.** `.venv/bin/python scripts/build_demo_data.py` reads the existing results, annotations and evaluation CSVs (it runs no models). It writes `demo/data.js` and H.264 copies of the videos in `demo/media/`. Serve `demo/` with `python3 -m http.server` to view it. Opening the page through `file://` was not tested.
+**Dashboards.** The comparison and live analysis dashboards are launched as described in the README. Held-out results are in sections 8.2 and 8.3 of this report.
 
 **Rules for reproduction.**
 
